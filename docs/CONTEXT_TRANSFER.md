@@ -19,7 +19,7 @@ Develop and evaluate an autonomous digital-human facial-behaviour framework. The
 - Continuity: maintain dated context-transfer and changelog files.
 
 ## Historical foundation
-The user's 2002 DEA mémoire, *MPEG-4 Facial Animation Generator — Programming Extension in VC++*, University of Geneva, MIRALab, is publicly available and linked from the repository README. It documents a programming extension to existing FAGen software, including PCA-related integration; FAP editing/manipulation, weighting, blending, extraction and interpolation; waveform/audio tools; eyebrow controls; synchronised playback/threading; and keyframe improvements.
+The user's 2002 DEA mémoire, *MPEG-4 Facial Animation Generator — Programming Extension in VC++*, University of Geneva, MIRALab, is publicly available according to the user. Its exact public URL/path has not yet been independently identified, so it is not currently linked from the repository README. It documents a programming extension to existing FAGen software, including PCA-related integration; FAP editing/manipulation, weighting, blending, extraction and interpolation; waveform/audio tools; eyebrow controls; synchronised playback/threading; and keyframe improvements.
 
 Preserve the author's historical framing and credit. Do not claim the author invented MPEG-4 facial animation, FAPs, PCA, FAGen or the underlying animation engine. The new AI research must not be retroactively attributed to the 2002 work.
 
@@ -89,3 +89,27 @@ A preliminary literature review and research-gap analysis is now published at `d
 5. Define a minimum viable behaviour vocabulary.
 6. Select two avatar rigs/representations with compatible licenses.
 7. Establish dataset and evaluation protocols before model development.
+
+
+## Critical literature update (2026-11-29)
+
+The pilot seed register now contains **24 studies**. Focused assessments have examined:
+- listener generation and reaction-aware systems (CustomListener, Lai et al., Active Listener, Kato et al., ReNeLiB, GLARE);
+- unified dyadic speaking/listening and state-aware generation (Learning to Listen, INFP, ARIG);
+- explicit LLM planning, profile/memory and nonverbal behaviour control (AgentAvatar, Social Agent, GenECA, personality-conditioned ECA scheduling);
+- semantic facial retargeting and rig calibration (Zhu & Joslin, Choi et al., FreeAvatar, Omens et al.).
+
+These findings substantially narrow the original thesis proposition. Context-aware generation, conversational state, motion history, profile/persona, LLM behaviour planning, gaze/gesture coordination, reaction-specific evaluation and semantic facial retargeting all have significant prior art. The project must not claim novelty for these elements individually.
+
+The remaining candidate research question is currently at the intersection of **explicit communicative action planning and validated semantic realisation across heterogeneous avatar embodiments**, including missing controls and expressive-range differences. This is only a hypothesis. It must be tested against integrated systems and cross-domain literature before being used in a PhD application.
+
+The 24 records are pilot seed studies, not 24 formally included studies. Formal eligibility screening is zero so far; PRISMA counts are not available. Some studies have only abstract/project-page evidence; supplementary materials, code, licenses and data access have not all been audited. No implementation, experiments or results are claimed.
+
+## Next research actions
+
+1. Execute documented database searches (ACM DL, IEEE Xplore, Scopus/Web of Science where access permits, SpringerLink, ScienceDirect, arXiv and relevant proceedings) using the registered protocol and exact date-stamped queries.
+2. Deduplicate and screen records against predeclared criteria; record exclusion reasons and PRISMA flow counts.
+3. Extract full-text evidence from the closest integrated systems, especially AgentAvatar, Social Agent, ARIG, INFP, GLARE, ReNeLiB and the retargeting systems.
+4. Audit code, datasets, model weights, licenses and compute requirements for the most relevant baselines.
+5. Search explicitly for integrated planner-to-rig semantic transfer systems and behaviour markup/control representations.
+6. Revise the research questions and proposal only after the evidence matrix is sufficiently complete.
