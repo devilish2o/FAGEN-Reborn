@@ -404,3 +404,52 @@ The comparison identifies substantial prior art for multimodal real-time listeni
 **Threat to novelty:** High for semantic calibration and retargeting across rig frameworks.
 
 **Further analysis:** `docs/CROSS_EMBODIMENT_FACIAL_SEMANTICS_PRIOR_ART_v0.1.md`.
+
+
+## 4. Targeted second-pass discovery log (29 November 2026)
+
+These are targeted scholarly web-discovery queries used to identify additional cross-embodiment facial-transfer work. They are not exports from Scopus, Web of Science, ACM DL or IEEE Xplore; no database result counts are inferred.
+
+| Search ID | Source | Date | Executed query | Purpose | Outcome |
+|---|---|---|---|---|---|
+| P-0005 | Scholarly web discovery | 2026-11-29 | ("semantic action" OR "communicative intent") facial animation avatar retargeting rig behaviour planning | Test whether intent-level action semantics are already mapped across avatar rigs | No definitive integrated planner-to-rig match found in this query; several retargeting papers surfaced |
+| P-0006 | Scholarly web discovery | 2026-11-29 | "Neural Face Skinning for Mesh-agnostic Facial Expression Cloning" full text method dataset code | Inspect mesh-agnostic expression transfer and reproducibility | Eurographics 2025 paper, supplementary PDF and official GitHub repository found |
+| P-0007 | Scholarly web discovery | 2026-11-29 | "A new blendshape-based retargeting for 3D facial expression" authors journal 2025 | Identify recent blendshape-based cross-avatar transfer | Lee et al. (2025) full text and dataset description surfaced |
+| P-0008 | Scholarly web discovery | 2026-11-29 | embodied conversational agent behaviour markup language BML facial animation gaze planning scheduler | Search for established behaviour-control languages and scheduling frameworks | Search results insufficient to verify a specific new source in this pass; targeted BML literature search remains open |
+
+### SEED-0025 — Neural Face Skinning for Mesh-agnostic Facial Expression Cloning (Eurographics 2025)
+
+**Citation:** Cha, S., Yoon, S., Seo, K. & Noh, J. (2025). "Neural Face Skinning for Mesh-agnostic Facial Expression Cloning." *Computer Graphics Forum*, 44(2), e70009. DOI: https://doi.org/10.1111/cgf.70009.  
+**Sources:** https://chacorp.github.io/nfs-page/ ; https://diglib.eg.org/items/3866255f-fb19-4bd6-9d7b-d0ec2f8926db ; https://github.com/chacorp/NFS  
+**Status:** Peer-reviewed Eurographics 2025 paper; official project page, repository and proceedings record inspected.
+
+**Demonstrated:** Direct expression retargeting between face meshes with different shapes and mesh structures. Uses global identity/expression codes, per-vertex skinning weights and local deformation decoding. Demonstrates expression cloning on stylised face meshes and inverse rigging into an ICT/FACS-based expression code.
+
+**Important limitations and reproducibility notes:** The project page reports that editability is tied to ICT blendshapes and does not handle head pose/neck motion; skinning-weight prediction can be inaccurate for shapes far outside the training distribution; temporal jitter is observed and a temporal module is suggested as future work. The official repository exists but its README marks installation/inference/data preparation/evaluation/pretrained weights as incomplete or TODO, and requires substantial external assets. Do not treat repository presence as turnkey reproducibility.
+
+**Threat to novelty:** Very high for mesh-agnostic facial expression cloning and expression transfer to stylised meshes. The reported temporal jitter and lack of head/neck controls may be relevant limitations for a future integrated system, but do not by themselves establish a novel gap.
+
+### SEED-0026 — A new blendshape-based retargeting for 3D facial expression (2025)
+
+**Citation:** Lee, S., Lee, H.-B., Jang, Y.-W., Kim, J.-W. & Seo, Y.-H. (2025). "A new blendshape-based retargeting for 3D facial expression." *International Journal of Computers and Applications*, 47(12), 1007–1020. DOI: https://doi.org/10.1080/1206212X.2025.2571553.  
+**Sources:** https://www.tandfonline.com/doi/full/10.1080/1206212X.2025.2571553 ; https://doi.org/10.1080/1206212X.2025.2571553  
+**Status:** Peer-reviewed journal article; full article text inspected.
+
+**Demonstrated:** A graph-convolutional variational autoencoder encodes 3D facial deformation features and predicts 51 Apple ARKit blendshape coefficients. The authors report transfer to avatars with compatible blendshapes, and use FLAME in additional experiments. Their custom data includes 10 Korean speakers with 52 blendshapes per person; they also report use of FLAME, COMA, ARKit Face and an AI-Hub speech-based 3D talking-face dataset. Runtime is reported as 66 FPS on an RTX 4090.
+
+**Threat to novelty:** High for avatar-independent expression transfer into standard blendshape interfaces and production-engine compatibility. This method's output is a fixed blendshape coefficient vector, so it does not establish autonomous conversational action selection or arbitrary rig adaptation.
+
+**Verification note:** The publisher page reports online publication on 1 December 2025, despite the article being listed in the 2025 volume. Preserve the publisher's online-first date and issue metadata accurately.
+
+### SEED-0027 — Neural Face Skinning code and reproducibility audit lead
+
+This is a linked implementation record for SEED-0025 rather than a separate scientific study.
+
+**Official repository:** https://github.com/chacorp/NFS  
+**License:** GPL-3.0 shown by the repository.  
+**Status:** Repository existence and README inspected; implementation not installed or executed.
+
+**Observed availability:** Repository README lists dependencies and Docker/CUDA environment, requires ICT and NFR assets, and lists several items (including evaluation, custom dataloader and pretrained checkpoints) as TODO/not yet uploaded in the inspected repository state. It mentions training on ICT and Multiface data. The paper/project page also provides supplementary material through the Eurographics Digital Library.
+
+**Implication:** Code availability must be coded separately from reproducibility. A public repository may still lack required weights, complete data preparation, evaluation scripts or licensed datasets. FAGEN Reborn should audit these elements individually before selecting NFS as an executable baseline.
+
