@@ -20,3 +20,6 @@
 - Added search-log, screening-log and evidence-matrix schemas.
 - Explicitly separated the exploratory literature map from the systematic review; no search completion, screening counts or findings are claimed.
 - Next: run a logged pilot search, screen primary studies and validate the extraction framework before expanding the review.
+- Conducted an exploratory pilot discovery search and added `docs/PILOT_SEARCH_LOG_AND_SEED_STUDIES_v0.1.md` with six seed records, search queries, preliminary observations, counterexamples and retrieval priorities.
+- Explicitly recorded that the pilot is not a database-complete systematic search: six seed records registered, zero formal inclusions and zero full-text extractions at this stage.
+- Narrowed the candidate contribution for testing to inspectable behavioural state, conversational behaviour selection/scheduling, multi-timescale temporal constraints, semantic embodiment adaptation and evaluation separating planning from rendering.
