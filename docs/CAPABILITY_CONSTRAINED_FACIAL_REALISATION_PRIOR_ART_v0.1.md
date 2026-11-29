@@ -104,7 +104,7 @@ The experimental design must separate planner correctness from animation fidelit
 
 ## 7. Limitations and open questions
 
-- Bevacqua's primary 2009 source has not yet been retrieved; the current evidence is the 2022 review's account.
+- Bevacqua's 2009 doctoral thesis has now been retrieved and inspected in full-text form. The code and complete lexicon have not yet been audited.
 - Kipp et al. (2010) has been inspected at full-text level, but its code and behaviour lexicon implementation have not been audited.
 - EVA, Greta, SmartBody, AsapRealizer and newer semantic retargeting systems still require targeted implementation-level comparison.
 - Robotics capability-planning literature is adjacent and cannot establish a gap in facial animation.
@@ -113,10 +113,10 @@ The experimental design must separate planner correctness from animation fidelit
 
 ## 8. Immediate next work
 
-1. Retrieve Bevacqua (2009) and the primary studies behind its multimodal feedback lexicon.
+1. Audit Bevacqua's complete backchannel lexicon, source code and AIBO mapping.
 2. Inspect EVA's full text and implementation for agent-conditioned composition and alternative realisation.
-3. Audit Greta, SmartBody and AsapRealizer for how unsupported controls, occupied channels and embodiment limitations are handled.
-4. Search Q15–Q18 across scholarly databases and record exact queries and result counts.
+3. Audit Greta, SmartBody and AsapRealizer for unsupported controls, occupied channels and embodiment limitations.
+4. Search Q15–Q22 across scholarly databases and record exact queries and result counts.
 5. Expand the competitor matrix to distinguish modality availability, channel occupancy, rig capability, control feasibility and functional-fidelity evaluation.
 6. Only after this work, decide whether the narrowed candidate is doctoral-level novelty or an engineering integration.
 
@@ -164,3 +164,22 @@ Even this is only a hypothesis. Bevacqua's system already enumerates signal comb
 5. Search for automatic rig capability inference, facial-control calibration and functional-equivalence optimisation.
 6. Treat any resulting thesis claim as a comparison with Bevacqua (2009), not as a generic new architecture.
 
+
+
+## 10. Revised position after inspecting Bevacqua (2009)
+
+The full doctoral thesis materially changes the prior-art assessment. It already implements:
+- communicative-intention-based listener behaviour planning;
+- agent-specific modality preferences and expressivity baselines;
+- generation and filtering of alternative multimodal signal combinations;
+- ranking of combinations according to the agent's modality preferences;
+- conflict resolution for signals using the same modality;
+- BML output and MPEG-4 FAP/BAP animation;
+- a shared listener system connected to Greta and AIBO;
+- an ad hoc mapping from a requested smile to AIBO tail wagging, ear movement and lights because AIBO has limited facial expressivity.
+
+This means the thesis already demonstrates a system-level pattern close to the broad FAGEN Reborn proposal. It is not sufficient to describe the intended research as a new autonomous multimodal planner, an agent with modality preferences, or a cross-embodiment signal adapter.
+
+The narrowed candidate must now be stated as a possible advance over Bevacqua's manually specified signal sets and ad hoc AIBO mapping: automatic/generalised modelling of heterogeneous facial-rig capabilities and selection among facial-specific realisations, with empirical validation of communicative-function preservation. The existence of such a gap is not established. Search Q19–Q22, code-level competitor audits and systematic database searches are required.
+
+The review protocol has been amended to v0.5 accordingly.
