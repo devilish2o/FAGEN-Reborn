@@ -125,3 +125,108 @@ This is **not yet a confirmed gap or novelty claim**. It is a sharper propositio
 All references above have publisher or DOI landing pages listed beside the citation. The pilot observations are based on accessible publisher-page metadata and abstracts/snippets, not a completed full-text appraisal. Bibliographic metadata, full author lists and issue details must be verified before final thesis citation.
 
 **Current status:** 6 seed records registered; 0 formally included studies; 0 full-text extractions completed; no PRISMA counts or systematic-review conclusions claimed.
+
+## 7. Second-pass primary-system discovery (29 November 2026)
+
+The next search pass deliberately looked beyond face-animation synthesis for listener-response and turn-taking systems. These are potentially closer competitors to the proposed behaviour-planning layer.
+
+### SEED-0007 — ReNeLiB (ICMI 2023)
+
+**Citation:** Withanage Don, D. S., Müller, P., Nunnari, F., André, E. & Gebhard, P. (2023). “ReNeLiB: Real-time Neural Listening Behavior Generation for Socially Interactive Agents.” *Proceedings of the 25th ACM International Conference on Multimodal Interaction*, 507–516.  
+**DOI:** https://doi.org/10.1145/3577190.3614133  
+**Sources:** https://daksitha.github.io/ReNeLib/ ; https://www.dfki.de/web/forschung/projekte-publikationen/publikation/14567  
+**Publication status:** Peer-reviewed conference paper; an arXiv version is also available.  
+**Pilot observations:** Integrates real-time multimodal social-cue extraction, neural listening-behaviour generation and visualisation. Supports FLAME- and ARKit-based interactive agents and includes pretrained models derived from psychotherapy sessions. The toolkit explicitly targets real-time deployment and makes code/data resources available.  
+**Importance:** This is a direct competing system for real-time listener behaviour generation, not merely a related facial-animation method. It already spans perception, learned behaviour generation and embodiment interfaces.  
+**Potential distinction to test:** Whether it has a persistent, inspectable behavioural identity/state across sessions; whether it explicitly schedules coordinated facial/gaze/head actions over multiple timescales; whether it preserves a semantic communicative-intent representation across heterogeneous photorealistic and stylised characters; and whether it evaluates decision appropriateness separately from animation quality. Do not assume these capabilities are absent until full paper/code inspection.  
+**Outstanding:** Retrieve ACM full text and inspect the underlying neural model, feature set, output representation, datasets, latency measurements, embodiment integration and evaluation.
+
+### SEED-0008 — Real-time Generation of Various Types of Nodding (ICMI 2025)
+
+**Citation:** Kato, K., Inoue, K., Lala, D., Ochi, K. & Kawahara, T. (2025). “Real-time Generation of Various Types of Nodding for Avatar Attentive Listening System.” *Proceedings of the 27th ACM International Conference on Multimodal Interaction*, 209–217.  
+**DOI:** https://doi.org/10.1145/3716553.3750764  
+**Source:** https://doi.org/10.1145/3716553.3750764  
+**Publication status:** Peer-reviewed conference paper.  
+**Pilot observations:** Extends voice activity projection (VAP) to predict timing and type of nodding continuously in real time, with multi-task learning for verbal backchannel prediction and pretraining on general dialogue data. Integrated into an avatar attentive-listening system. The abstract reports improved naturalness, attentiveness and facilitation ratings over a conventional always-nod-with-verbal-backchannel method.  
+**Importance:** Demonstrates that real-time timing and type selection for a specific nonverbal listener behaviour is already a current research topic.  
+**Potential distinction to test:** This is focused on nodding; inspect whether it handles a broader coordinated facial/gaze/head action space, persistent identity, multi-session adaptation and cross-style embodiment.  
+**Outstanding:** Retrieve full paper; extract dataset, model inputs/outputs, timing metrics, baselines, study design and participant numbers.
+
+### SEED-0009 — Active Listener (2024 preprint)
+
+**Citation:** Ghosh, B., Li, E. & Guha, T. (2024). “Active Listener: Continuous Generation of Listener's Head Motion Response in Dyadic Interactions.” arXiv:2409.20188.  
+**URL:** https://arxiv.org/abs/2409.20188  
+**Publication status:** Preprint in the retrieved record; check for a later peer-reviewed version before final citation.  
+**Pilot observations:** Frames continuous listener head-motion generation as a real-time task. Uses a graph-based cross-modal model to map speaker audio to listener head pose (roll, pitch, yaw), evaluated on dyadic IEMOCAP sessions. The abstract reports 4.5-degree overall error and real-time frame rate.  
+**Importance:** Directly relevant to continuous listener response and head-motion generation.  
+**Potential distinction to test:** The abstract describes audio-conditioned head pose; inspect whether the method includes interaction history beyond the sequence, facial/gaze coordination, explicit behavioural identity, or cross-embodiment semantic adaptation.  
+**Outstanding:** Inspect full paper, exact splits and baselines, metric definitions, latency, code and publication status.
+
+### SEED-0010 — CustomListener (CVPR 2024)
+
+**Citation:** “CustomListener: Text-guided Responsive Interaction for User-friendly Listening Head Generation.” CVPR 2024.  
+**Source:** https://openaccess.thecvf.com/content/CVPR2024/papers/Liu_CustomListener_Text-guided_Responsive_Interaction_for_User-friendly_Listening_Head_Generation_CVPR_2024_paper.pdf  
+**Publication status:** Peer-reviewed conference paper.  
+**Pilot observations:** Text-guided listener-head generation. The retrieved paper material describes additional annotations on ViCo and RealTalk, including emotion labels, activated facial action units and head-motion labels such as nodding/shaking.  
+**Importance:** Adds semantic/text conditioning to listener-head generation; a relevant competitor for semantic control and responsive behaviour.  
+**Outstanding:** Extract the full method, training and inference inputs, output space, dataset licensing, baselines, user evaluation and limitations. Do not infer persistent memory or embodiment transfer from text conditioning alone.
+
+### SEED-0011 — LLM-driven Multimodal and Multi-Identity Listening Head Generation (CVPR 2025)
+
+**Citation:** Lai et al. (2025). “LLM-driven Multimodal and Multi-Identity Listening Head Generation.” CVPR 2025.  
+**Source:** https://openaccess.thecvf.com/content/CVPR2025/papers/Lai_LLM-driven_Multimodal_and_Multi-Identity_Listening_Head_Generation_CVPR_2025_paper.pdf  
+**Publication status:** Peer-reviewed conference paper.  
+**Pilot observations:** Addresses unimodal speaker input and entanglement between listener identity and response generation. Combines speaker speech content, acoustics and emotion; separates static listener identity from dynamic facial motion to enable generation across multiple listener identities without retraining.  
+**Importance:** This is a significant counterexample for any broad claim that multimodal listener generation or identity-separated response synthesis is missing. It also creates a close comparison for identity control.  
+**Potential distinction to test:** The paper's “multi-identity” concerns controllable listener identity in generation; this must not be conflated with a persistent behavioural identity profile that governs context-sensitive decisions over extended interaction. Inspect whether it includes history/state, explicit action scheduling, gaze and broader temporal planning, and transfer across rig styles.  
+**Outstanding:** Extract the full model, identity representation, data, cross-identity protocol, temporal context, evaluation and code availability.
+
+### SEED-0012 — “From Greta's mind to her face” (2003)
+
+**Citation:** de Rosis, F., Pelachaud, C., Poggi, I., Carofiglio, V. & De Carolis, B. (2003). “From Greta's mind to her face: modelling the dynamics of affective states in a conversational embodied agent.” *International Journal of Human-Computer Studies*, 59(1–2), 81–118.  
+**DOI:** https://doi.org/10.1016/S1071-5819(03)00020-X  
+**Publication status:** Peer-reviewed journal article.  
+**Pilot observations:** Describes a real-time 3D embodied agent whose affective states are dynamically activated/deactivated during dialogue and manifested through coordinated, synchronised verbal and nonverbal signals.  
+**Importance:** Foundational counterexample to any assertion that internal state driving facial behaviour in a conversational embodied agent is a new idea. It also provides historical continuity with the user's original 2002-era facial-animation research environment.  
+**Potential distinction to test:** Compare its affective-state model and behaviour realisation with contemporary multimodal learned planners, persistent behavioural identity, multi-timescale constraints and cross-embodiment intent preservation.  
+**Outstanding:** Retrieve full paper and extract architecture, affective-state transitions, behaviour generation, timing and evaluation.
+
+## 8. Revised interpretation after second pass
+
+The second pass materially changes the risk assessment for novelty:
+
+- **ReNeLiB** already integrates real-time multimodal perception, neural listening-behaviour generation, deployment and multiple face representations.
+- **Kato et al. (2025)** already predict the timing and type of nodding in real time and evaluate an avatar system with human ratings.
+- **Active Listener** directly generates continuous listener head motion from speaker audio.
+- **CustomListener** adds text-guided responsive listener-head generation.
+- **Lai et al. (2025)** combine multimodal speaker signals and separate listener identity from dynamic response generation.
+- **Greta (2003)** demonstrates that dynamically changing internal affective state can drive coordinated verbal and nonverbal behaviour in a conversational embodied agent.
+
+Consequently, none of the following can be claimed as novel in isolation: context-sensitive listener reactions, real-time neural listening behaviour, nodding prediction, continuous listener head motion, text-conditioned listener generation, multimodal listener generation, identity-conditioned motion generation, or internal affective state driving facial expression.
+
+### More defensible candidate question
+
+The review should now test a narrower systems-level proposition:
+
+> Can a modular, inspectable, multi-timescale behaviour-planning architecture coordinate a broad set of conversational facial, gaze and head actions using both transient interaction context and a persistent, explicitly configurable behavioural profile, while maintaining communicative intent across substantially different avatar embodiments—and can its decision quality be evaluated independently of motion synthesis and rendering?
+
+This remains provisional. It may need to be narrowed further or abandoned if the full-text and code-level comparison finds a system already meeting these criteria.
+
+A useful way to operationalise the distinction is to separate:
+- **agent identity configuration:** stable, explicit design parameters (not inferred human personality);
+- **interaction state:** transient context, dialogue role, recent events and uncertainty;
+- **behavioural policy/planner:** selection, timing, intensity, duration, interruption and transitions;
+- **semantic action representation:** communicative function independent of the target rig;
+- **embodiment adapter:** mapping semantic actions into the available rig and expressive range;
+- **motion realiser:** frame-level synthesis/interpolation and runtime.
+
+These are candidate architectural abstractions, not yet validated original contributions.
+
+## 9. Updated seed-record count
+
+- Seed records registered: 12.
+- Formal eligibility decisions: 0.
+- Full-text extractions completed: 0.
+- Direct competing systems requiring detailed inspection: at least 6 (SEED-0007 to SEED-0011, plus the Greta architecture as foundational prior art).
+- Database-complete systematic searches: not yet performed.
+- PRISMA screening counts: not yet available.
