@@ -524,3 +524,47 @@ Targeted scholarly and standards discovery. Queries were run through general sch
 Detailed synthesis: `docs/BML_SAIBA_AND_BEHAVIOUR_REALISATION_PRIOR_ART_v0.1.md`.
 
 **Updated pilot seed count: 31 records.** This count includes papers, standards and platform records in the pilot register; it is not a count of formally included peer-reviewed studies. Eligibility screening and formal included-study count remain zero. No PRISMA counts are available.
+
+
+## 6. Additional prior-art search: communicative function and adaptive realisation (29 November 2026)
+
+| Search ID | Date | Executed query | Purpose | Outcome |
+|---|---|---|---|---|
+| P-0015 | 2026-11-29 | "communicative function" alternative nonverbal behavior realization embodied conversational agent avatar | Test whether communicative functions already map to alternative signals | BodyChat (1999) and EVA framework (2014) identified |
+| P-0016 | 2026-11-29 | "behavior substitution" embodied conversational agent facial expression gaze gesture | Search for explicit behaviour substitution | No conclusive exact match; broader terminology required |
+| P-0017 | 2026-11-29 | capability-aware avatar animation facial rig behavior planning action mapping | Search for rig-capability-conditioned planning | No conclusive integrated match in this pass |
+| P-0018 | 2026-11-29 | FACS communicative intent retargeting alternative facial expression rig | Search for function-preserving face-control alternatives | No conclusive exact match; semantic mappings and retargeting prior art surfaced |
+| P-0019 | 2026-11-29 | BML realizer unsupported behavior fallback alternative realization communicative intent | Verify failure/fallback semantics | BML failure rules specify drop + warning for unsupported behaviours/constraints; description-extension fallback is separate |
+
+### SEED-0032 — Fully Embodied Conversational Avatars: Making Communicative Behaviors Autonomous (1999)
+
+**Citation:** Cassell, J. & Vilhjálmsson, H. (1999). “Fully Embodied Conversational Avatars: Making Communicative Behaviors Autonomous.” *Autonomous Agents and Multi-Agent Systems*, 2, 45–64.  
+**Source:** https://secom.ru.is/publications/AAMASJournal1999.pdf  
+**Status:** Full text inspected.
+
+**Demonstrated:** Distinguishes conversational phenomena from communicative behaviours, with a layered mapping from events to conversational phenomena, then to one or more visible signals and animated geometry. Examples include feedback via gaze + nod and giving the floor via gaze + raised eyebrows followed by silence. Evaluates autonomous avatar communicative behaviour.
+
+**Threat to novelty:** Very high for function-level representation and function-to-signal composition. Cross-rig capability-aware alternative selection is not demonstrated by the inspected text, but must be searched elsewhere.
+
+### SEED-0033 — Describing and Animating Complex Communicative Verbal and Nonverbal Behavior Using Eva-Framework (2014)
+
+**Citation:** Mlakar, I., Kačič, Z. & Rojc, M. (2014). “Describing and Animating Complex Communicative Verbal and Nonverbal Behavior Using Eva-Framework.” DOI: https://doi.org/10.1080/08839514.2014.905819.  
+**Source:** https://www.tandfonline.com/doi/full/10.1080/08839514.2014.905819  
+**Status:** Publisher abstract inspected; full text blocked in this pass.
+
+**Demonstrated in the indexed abstract:** Motion templates can be guidelines rather than fixed motions. Different agents' features can affect expressive dimensions and even the core composition of behaviours. Templates can be adjusted to expressive features/personality, and the shape/dynamics of nod and gaze can be fine-tuned for different communicative functions and affective conditions.
+
+**Threat to novelty:** High to very high for agent-dependent expressive adaptation and function-conditioned changes to behaviour composition. Full-text review is mandatory before drawing conclusions about explicit rig capability and cross-embodiment semantic preservation.
+
+### SEED-0034 — AsapRealizer BML/BMLA implementation documentation
+
+**Source:** https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/BML  
+**Status:** Public implementation documentation inspected; not a separate peer-reviewed study.
+
+**Demonstrated:** Extensions to BML synchronisation, physical controllers, procedural animation, transition animations and face bindings that map lexemes to different face units, including MPEG-4 and morph controls. Documentation reports partial BML 1.0 conformance in the inspected snapshot.
+
+**Threat to novelty:** High for the generic concept of mapping abstract facial lexemes to different control systems. Does not, from the documentation inspected, establish the full proposed capability-aware alternative-action selection and evaluation.
+
+### Consequence
+
+The pilot register now contains **34 records** (papers, standards and implementation records). This is not a count of formally included peer-reviewed studies. Formal screening and PRISMA counts remain unavailable. The focused assessment is in `docs/BML_SAIBA_AND_BEHAVIOUR_REALISATION_PRIOR_ART_v0.1.md`.
