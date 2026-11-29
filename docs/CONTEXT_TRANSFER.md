@@ -167,3 +167,8 @@ The Neural Face Skinning code/reproducibility audit was renumbered RESOURCE-0001
 - Current candidate to test: explicit facial-rig capability constraints plus selection of feasible alternative facial realisations and empirical validation that communicative function is preserved across heterogeneous rigs.
 - Protocol amended to v0.4 with Q15–Q18. These are search families, not completed systematic database searches.
 - Focused assessment: docs/CAPABILITY_CONSTRAINED_FACIAL_REALISATION_PRIOR_ART_v0.1.md.
+
+
+## Critical prior-art discovery — Bevacqua (2009)
+
+Full thesis retrieved and inspected. It implements communicative-intention-based listener planning, per-modality preferences, signal-combination selection, same-modality conflict resolution, BML, MPEG-4 FAP/BAP animation and a Greta/AIBO cross-embodiment example. AIBO's limited facial expressivity is handled by an ad hoc mapping (e.g. smile to tail wag, ear movement and lights). This substantially narrows the possible novelty to automated/generalised facial-rig capability modelling and empirically validated function preservation, still unconfirmed. See docs/CAPABILITY_CONSTRAINED_FACIAL_REALISATION_PRIOR_ART_v0.1.md.
