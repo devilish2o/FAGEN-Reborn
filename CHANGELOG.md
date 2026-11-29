@@ -64,3 +64,8 @@
 
 - Added BodyChat (1999), EVA framework (2014) and AsapRealizer implementation documentation as SEED-0032 to SEED-0034. BodyChat already maps conversational functions to combinations of communicative behaviours; EVA describes agent-dependent expressive dimensions and behaviour composition; AsapRealizer documents mappings from face lexemes to MPEG-4/morph controls. These findings further weaken generic function-to-signal and abstract-to-rig mapping novelty. EVA full-text inspection remains outstanding.
 - Updated the focused prior-art assessment and context transfer. Pilot register now contains 34 records (including standards and implementation records), not formal included studies. Candidate gap remains unconfirmed and may prove non-novel or insufficiently doctoral.
+
+
+## Reference library added (2026-11-29)
+
+Added `references/fagen_reborn_references.bib` and `references/fagen_reborn_references.csv`, with a catalogue at `references/README.md`. The CSV preserves 34 seed IDs; BibTeX deduplicates to 33 unique works. Identified duplicate DOI 10.1111/cgf.15263 across SEED-0005/0022 (year conflict 2024/2025); verification remains outstanding. Renamed the Neural Face Skinning code audit to RESOURCE-0001 so it is not mistaken for a separate scientific study.
