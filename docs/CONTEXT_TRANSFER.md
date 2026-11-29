@@ -68,6 +68,7 @@ Maintain CHANGELOG.md and docs/CONTEXT_TRANSFER.md after substantial milestones.
 - README.md
 - docs/doctoral-proposal-v0.1.md
 - docs/CONTEXT_TRANSFER.md
+- docs/LITERATURE_REVIEW_AND_GAP_ANALYSIS_v0.1.md
 - CHANGELOG.md
 
 ## Current state and caveats
@@ -77,11 +78,14 @@ Maintain CHANGELOG.md and docs/CONTEXT_TRANSFER.md after substantial milestones.
 - Novelty claims are hypotheses requiring validation.
 - Dataset/model/asset licensing and ethics requirements remain to be checked.
 
+## Literature milestone (2026-11-29)
+A preliminary literature review and research-gap analysis is now published at `docs/LITERATURE_REVIEW_AND_GAP_ANALYSIS_v0.1.md`. It covers recent surveys of generative nonverbal facial behaviour and socially interactive agents, speech-driven 3D facial animation evaluation, cross-character retargeting, and behavioural identity cues. It proposes a provisional gap around an inspectable behavioural state, multimodal context, temporally constrained planning and cross-embodiment intent preservation. This is not an SLR and does not establish novelty.
+
 ## Immediate next actions
-1. Review and validate the research gap through a structured literature review.
-2. Select target doctoral programmes and potential supervisors.
-3. Inventory personal compute hardware and set a cloud-GPU budget.
-4. Define a minimum viable behaviour vocabulary.
-5. Select two avatar rigs/representations with compatible licenses.
-6. Implement a deterministic parameter/animation baseline and tests.
+1. Conduct a reproducible systematic search and screening process; build a paper-level evidence matrix.
+2. Identify and compare the closest integrated systems before finalising novelty claims.
+3. Select target doctoral programmes and potential supervisors.
+4. Inventory personal compute hardware and set a cloud-GPU budget.
+5. Define a minimum viable behaviour vocabulary.
+6. Select two avatar rigs/representations with compatible licenses.
 7. Establish dataset and evaluation protocols before model development.
