@@ -125,3 +125,42 @@ The experimental design must separate planner correctness from animation fidelit
 - Axelsson, A. A., Buschmeier, H. & Skantze, G. (2022). “Modeling Feedback in Interaction With Conversational Agents—A Review.” Frontiers in Computer Science, 4. https://doi.org/10.3389/fcomp.2022.744574
 - Kipp, M., Heloir, A., Schröder, M. & Gebhard, P. (2010). “Realizing Multimodal Behavior: Closing the gap between behavior planning and embodied agent presentation.” Proceedings of IVA 2010, 57–63. https://www.dfki.de/fileadmin/user_upload/import/5213_kipp_etal2010.pdf
 - Buehler, J. & Pagnucco, M. (2014). “A Framework for Task Planning in Heterogeneous Multi Robot Systems based on Robot Capabilities.” Proceedings of AAAI 2014. https://cdn.aaai.org/ojs/9056/9056-13-12584-1-2-20201228.pdf
+
+## 9. Critical competitor: Bevacqua (2009) doctoral thesis
+
+**Citation:** Bevacqua, E. (2009). *Computational model of listener behavior for Embodied Conversational Agents*. PhD thesis. The 2022 review cites Université Paris; the thesis front matter lists Université Paris 8 and Università degli Studi di Roma "La Sapienza". Full text: https://paris8-omekas.s3.nl-ams.scw.cloud/original/b7bff0431aef136d75aa95904c42c3f65e2a170e.pdf
+
+This is a substantially stronger competitor than the review's summary alone suggests. The full thesis describes:
+
+- **Communicative functions:** a Listener Intent Planner and backchannel lexicon represent functions such as agreement, disagreement, understanding, non-understanding, interest and related listener intentions.
+- **Agent-specific behaviour:** a baseline encodes preferences across face, head, gaze, gesture and torso, plus expressive parameters. A dynamicline combines this baseline with the current intention/state.
+- **Alternative selection:** the behaviour planner enumerates possible combinations from a behaviour set, filters combinations against mandatory signals and logical rules, then prioritises remaining combinations according to modality preferences.
+- **Temporal and resource coordination:** BML carries behaviour timing; the realiser synchronises modalities and resolves conflicts between signals using the same modality.
+- **Cross-embodiment operation:** the same listener system is connected to Greta and an AIBO robot using BML as the abstract control language.
+- **Limited expressivity:** AIBO has limited facial expressivity. The thesis says its mapping is ad hoc; a requested smile is mapped to tail wagging, ear movement and lights.
+
+This establishes prior art for much more than simple modality availability. It includes communicative-intention-driven signal selection, agent-specific modality preferences, multimodal combinations, channel-conflict handling, MPEG-4 facial/body output and a cross-embodiment mapping that compensates for limited facial expressivity.
+
+### Consequence for the candidate gap
+
+The candidate must not claim:
+- autonomous communicative-function-to-signal planning in general;
+- selection of multimodal alternatives according to agent modality preferences;
+- resolving same-modality conflicts;
+- abstract BML signal descriptions independent of a particular animation engine;
+- mapping a facial signal to another embodiment's available physical output;
+- adapting an agent's behaviour style to stable agent-specific preferences.
+
+A much narrower possible distinction remains: **automated, generalisable capability modelling and realisation selection for heterogeneous facial rigs**, as opposed to manually authored signal combinations and ad hoc mappings between a small number of embodiments. It would need to model facial controls, ranges, dependencies, saturation and incompatibilities, then show experimentally that a selected facial alternative preserves a specified communicative function across rigs.
+
+Even this is only a hypothesis. Bevacqua's system already enumerates signal combinations, filters them with logic rules, ranks them by modality preferences and demonstrates Greta/AIBO mapping. The thesis's code, full lexicon and exact AIBO implementation must be inspected before asserting that capability-aware selection is absent.
+
+### Revised next checks
+
+1. Audit the thesis's complete backchannel lexicon and selection rules (Sections 5.4, 6.4 and 7.6).
+2. Inspect the source code and repository resources referenced by the thesis, if publicly available.
+3. Determine exactly how AIBO mappings are specified, whether they are manually authored and whether any capability description is encoded.
+4. Compare against modern Greta, SmartBody, AsapRealizer, EVA and facial retargeting implementations.
+5. Search for automatic rig capability inference, facial-control calibration and functional-equivalence optimisation.
+6. Treat any resulting thesis claim as a comparison with Bevacqua (2009), not as a generic new architecture.
+
