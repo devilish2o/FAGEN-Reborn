@@ -146,3 +146,13 @@ Added SEED-0032 to SEED-0034:
 - AsapRealizer documentation describes face bindings from abstract lexemes to different face units, including MPEG-4 and morphs.
 
 This materially weakens the simplistic novelty proposition of function-to-signal mapping, agent-adaptive expression and abstract-to-rig face mapping. The only remaining question is whether explicit target-rig capability models drive selection of alternative functionally equivalent actions, and whether this is experimentally evaluated across heterogeneous rigs. It may already exist under different terminology or may not constitute sufficient doctoral novelty. No gap is established. Pilot register now contains 34 records, not formal included studies.
+
+
+## Reference-library milestone (2026-11-29)
+
+Published a reference library under `references/`:
+- `fagen_reborn_references.bib`: 33 unique works, with source links and evidence notes.
+- `fagen_reborn_references.csv`: all 34 seed IDs with citation transcription, DOI, source URLs, evidence status, notes and outstanding verification.
+- `references/README.md`: usage and metadata caveats.
+
+The Neural Face Skinning code/reproducibility audit was renumbered RESOURCE-0001 so the scientific/standards seed numbering is unique. SEED-0005 and SEED-0022 were found to share DOI 10.1111/cgf.15263; both seed IDs remain in the CSV, while the BibTeX file deduplicates them into one entry. The pilot count is therefore 34 seed IDs and 33 unique bibliographic works. The year discrepancy (2024 vs 2025) remains unresolved pending publisher verification. No claim of systematic-review inclusion is made.
