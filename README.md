@@ -38,7 +38,7 @@ Autonomy is defined operationally: selecting, scheduling and adapting observable
 
 - `docs/doctoral-proposal-v0.1.md` — research proposal and methodology.
 - `docs/CONTEXT_TRANSFER.md` — project state and decisions for continuity.
-- `docs/LITERATURE_REVIEW_AND_GAP_ANALYSIS_v0.1.md` — preliminary literature synthesis and candidate research gap.\n- `docs/SYSTEMATIC_LITERATURE_REVIEW_PROTOCOL_v0.1.md` — review protocol; screening and search execution remain in progress.\n- `docs/PILOT_SEARCH_LOG_AND_SEED_STUDIES_v0.1.md` — 24 seed records and pilot search history; not a completed systematic review.\n- `docs/FULL_TEXT_COMPETITOR_ANALYSIS_v0.1.md` — comparative analysis of direct systems.\n- `docs/GLARE_2026_PRIOR_ART_ASSESSMENT_v0.1.md` — focused assessment of GLARE.\n- `docs/DYADIC_INTERACTIVE_GENERATION_PRIOR_ART_v0.1.md` — ARIG, INFP and Learning to Listen.\n- `docs/LLM_BEHAVIOUR_PLANNING_AND_PERSONALITY_PRIOR_ART_v0.1.md` — AgentAvatar, Social Agent, GenECA and personality-conditioned scheduling.\n- `docs/CROSS_EMBODIMENT_FACIAL_SEMANTICS_PRIOR_ART_v0.1.md` — semantic facial retargeting and rig calibration.
+- `docs/LITERATURE_REVIEW_AND_GAP_ANALYSIS_v0.1.md` — preliminary literature synthesis and candidate research gap.\n- `docs/SYSTEMATIC_LITERATURE_REVIEW_PROTOCOL_v0.1.md` — review protocol; screening and search execution remain in progress.\n- `docs/PILOT_SEARCH_LOG_AND_SEED_STUDIES_v0.1.md` — 26 seed records and pilot search history; not a completed systematic review.\n- `docs/FULL_TEXT_COMPETITOR_ANALYSIS_v0.1.md` — comparative analysis of direct systems.\n- `docs/GLARE_2026_PRIOR_ART_ASSESSMENT_v0.1.md` — focused assessment of GLARE.\n- `docs/DYADIC_INTERACTIVE_GENERATION_PRIOR_ART_v0.1.md` — ARIG, INFP and Learning to Listen.\n- `docs/LLM_BEHAVIOUR_PLANNING_AND_PERSONALITY_PRIOR_ART_v0.1.md` — AgentAvatar, Social Agent, GenECA and personality-conditioned scheduling.\n- `docs/CROSS_EMBODIMENT_FACIAL_SEMANTICS_PRIOR_ART_v0.1.md` — semantic facial retargeting and rig calibration.\n- `docs/SYSTEMATIC_LITERATURE_REVIEW_PROTOCOL_v0.1.md` — amended v0.2 search coverage and extraction fields.
 - `CHANGELOG.md` — dated project history.
 - `research/` — future literature review, datasets and experiments.
 - `src/` — future implementation.
@@ -61,7 +61,7 @@ Python 3, NumPy, SciPy, PyTorch, audio tooling, OpenCV and Blender. Begin with s
 
 ## Preliminary literature
 
-The literature work has progressed from an exploratory synthesis to a pilot competitor analysis with 24 seed records and several focused prior-art assessments. The systematic search, eligibility screening, full-text extraction and formal synthesis are still in progress. No final research gap or novelty claim has been established.
+The literature work has progressed from an exploratory synthesis to a pilot competitor analysis with 26 seed records and several focused prior-art assessments. The systematic search, eligibility screening, full-text extraction and formal synthesis are still in progress. No final research gap or novelty claim has been established.
 
 ## Contributions
 
