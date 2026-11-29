@@ -310,3 +310,53 @@ The comparison identifies substantial prior art for multimodal real-time listeni
 **Potential distinction to test:** Explicit communicative action selection under persistent agent policy and semantic cross-embodiment adaptation rather than implicit sampling of a listener-motion distribution.
 
 **Further analysis:** `docs/DYADIC_INTERACTIVE_GENERATION_PRIOR_ART_v0.1.md`.
+
+
+### SEED-0017 — AgentAvatar: Disentangling Planning, Driving and Rendering for Photorealistic Avatar Agents (2023 preprint)
+
+**Citation:** Wang, D., Dai, B., Deng, Y. & Wang, B. (2023). "Disentangling Planning, Driving and Rendering for Photorealistic Avatar Agents." arXiv:2311.17465.  
+**Sources:** https://arxiv.org/abs/2311.17465 ; https://dorniwang.github.io/AgentAvatar_project/  
+**Status:** arXiv preprint in the inspected record; peer-reviewed venue not verified. Main text and project page inspected.
+
+**Demonstrated:** Explicit three-stage architecture: LLM planner, task-agnostic driving engine and neural renderer. Planner input is instruction, environment and agent profile/persona; output is detailed facial-motion text. The authors explicitly state conversation history can be appended to the agent profile as memory. The planner is evaluated on multi-turn DailyDialog and environment/persona cases. Removing memory/persona degrades planning scores.
+
+**Threat to novelty:** Very high. Planning/driving/rendering separation, profile/persona, conversational history as memory, and text as an intermediate facial-motion control interface are already prior art.
+
+**Potential distinction:** validated semantic preservation across genuinely heterogeneous photorealistic and stylised 3D rigs, with explicit action semantics and measurable adapter degradation. This is not a confirmed gap.
+
+### SEED-0018 — Social Agent: Mastering Dyadic Nonverbal Behavior Generation via Conversational LLM Agents (SIGGRAPH Asia 2025)
+
+**Citation:** Zhang, Z., Zhou, Y., Yao, H., Ao, T., Zhan, X. & Liu, L. (2025). "Social Agent: Mastering Dyadic Nonverbal Behavior Generation via Conversational LLM Agents." SIGGRAPH Asia 2025. DOI: https://doi.org/10.1145/3757377.3763879.  
+**Source:** https://arxiv.org/abs/2510.04637  
+**Status:** Peer-reviewed conference paper; main paper inspected.
+
+**Demonstrated:** LLM-based Director with Scene Designer and per-round Dynamic Controller; processes scene context, prior motion, visual pose descriptions and upcoming dialogue; predicts spatial relations, gesture synchrony (imitation/nodding) and gaze with target timing; integrates suggestions and maps them to low-level motion constraints; feedback loop into a dyadic diffusion motion generator; user evaluations of human likeness, beat matching and interaction level.
+
+**Threat to novelty:** Extremely high for LLM-driven dyadic nonverbal planning, multi-scale coordination, gaze/gesture/nodding selection, action timing, decision integration and feedback.
+
+**Potential distinction:** a typed semantic facial-action contract and validated cross-rig adaptation to both photorealistic and stylised facial embodiments, with stable per-agent policy constraints. Not a confirmed gap.
+
+### SEED-0019 — GenECA: A General-Purpose Framework for Real-Time Adaptive Multimodal Embodied Conversational Agents (Interspeech 2025)
+
+**Citation:** Patapati, S., Tatineni, A. & Srinivasan, T. (2025). "GenECA: A General-Purpose Framework for Real-Time Adaptive Multimodal Embodied Conversational Agents." Interspeech 2025.  
+**Source:** https://www.isca-archive.org/interspeech_2025/patapati25_interspeech.pdf  
+**Status:** Peer-reviewed conference paper; full short paper inspected.
+
+**Demonstrated:** Real-time webcam/microphone sensing; face/gaze/posture tracking; audio/paralinguistic analysis; dialogue history and cues passed to an LLM dialogue manager; LLM gesture selection or Behavior Markup Language; backchannel, facial expression, lip sync, TTS and Unity avatar rendering; modular and developer-configurable components.
+
+**Threat to novelty:** High for modular real-time multimodal ECA architecture, conversation-history conditioning, LLM-based gesture selection and synchronized facial/gesture execution.
+
+**Potential distinction:** explicit, portable semantic action contracts with measurable cross-rig preservation beyond a Unity rig and pre-authored animation library. Not a confirmed gap.
+
+### SEED-0020 — Expressing Personality Through Non-verbal Behaviour in Real-Time Interaction (2021)
+
+**Source:** https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.660895/full  
+**Status:** Peer-reviewed journal article; selected sections/abstract inspected.
+
+**Demonstrated:** Personality-related parameters influence emotional expression and behaviour execution. Behaviour controllers generate facial expression, posture/gesture and gaze commands. A behaviour scheduler prioritises and selects among competing requests before sending commands to the animation engine.
+
+**Threat to novelty:** Direct prior art for personality-conditioned nonverbal behaviour and priority-based scheduling across modalities.
+
+**Potential distinction:** modern multimodal, context-aware and cross-embodiment implementation with explicit, validated action semantics. Not a confirmed gap.
+
+**Further analysis:** `docs/LLM_BEHAVIOUR_PLANNING_AND_PERSONALITY_PRIOR_ART_v0.1.md`.
