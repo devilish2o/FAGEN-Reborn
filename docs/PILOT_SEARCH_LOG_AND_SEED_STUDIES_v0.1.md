@@ -80,14 +80,14 @@ The following records are seed studies for retrieval and screening. Abstract-lev
 
 ### SEED-0006 — Modeling Feedback in Interaction With Conversational Agents (2022)
 
-**Citation:** “Modeling Feedback in Interaction With Conversational Agents—A Review” (2022). *Frontiers in Computer Science*.  
+**Citation:** Axelsson, A. A., Buschmeier, H. & Skantze, G. (2022). “Modeling Feedback in Interaction With Conversational Agents—A Review.” *Frontiers in Computer Science*, 4. https://doi.org/10.3389/fcomp.2022.744574.  
 **DOI:** https://doi.org/10.3389/fcomp.2022.744574  
 **Publisher:** https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2022.744574/full  
 **Publication type:** Review.  
 **Pilot relevance:** Supporting foundation for listener feedback, gaze and head gestures.  
-**Publisher-page observations:** Discusses conversational feedback signals, including gaze and head movements, and their relationship to listener processing, turn management and conversational flow.  
-**Implication:** The behavioural ontology and context model should represent interaction roles and feedback functions, not merely expression labels.  
-**Outstanding:** Retrieve complete author metadata and inspect the review's definitions, taxonomies and primary studies.
+**Full-text observations (29 November 2026):** The review describes Bevacqua’s multimodal feedback lexicon as rules that define core behaviours, permit additional behaviours in other modalities, and take account of which modality is currently available. It explicitly describes avoiding facial feedback when the face modality is occupied by a higher-priority behaviour, selecting a signal that does not rely on facial cues instead. It also notes that signals can be synonymous or polysemous, so communicative meaning cannot be assumed from form alone. BML is discussed as a representation for describing multimodal feedback at different abstraction levels and synchronising signals.  
+**Implication:** This directly counters broad novelty claims about choosing another modality when a preferred channel is unavailable or occupied. A narrower question remains: whether explicit per-rig facial-control capability models, quantitative functional-equivalence constraints and cross-embodiment validation have been developed. The review itself highlights ambiguity between signal form and meaning, making perceptual validation essential.  
+**Outstanding:** Retrieve Bevacqua (2009) primary source and inspect the exact rule formalism, availability model, modality-conflict handling and evaluation. Verify what was implemented versus proposed; extract primary studies cited in Sections 3.4–3.6.
 
 ## 4. Pilot synthesis — what this changes
 
@@ -573,3 +573,14 @@ The pilot register now contains **34 records** (papers, standards and implementa
 ## Reference register clarification
 
 The reference library is published in `references/`. There are 34 seed IDs but 33 unique DOI/title-level works because SEED-0005 and SEED-0022 identify the same Choi et al. paper (DOI 10.1111/cgf.15263) with conflicting 2024/2025 year metadata. Both discovery records are retained for traceability. The Neural Face Skinning code audit is RESOURCE-0001, not a separate seed publication.
+
+
+### SEED-0035 — Realizing Multimodal Behavior: Closing the gap between behavior planning and embodied agent presentation (2010)
+
+**Citation:** Kipp, M., Heloir, A., Schröder, M. & Gebhard, P. (2010). “Realizing Multimodal Behavior: Closing the gap between behavior planning and embodied agent presentation.” *Proceedings of the 10th International Conference on Intelligent Virtual Agents (IVA 2010)*, Philadelphia, 57–63. Publisher: https://www.dfki.de/web/forschung/projekte-publikationen/publikation/5213
+**Full-text source:** https://www.dfki.de/fileadmin/user_upload/import/5213_kipp_etal2010.pdf
+**Publication type:** Peer-reviewed conference paper.
+**Pilot relevance:** Direct prior art for abstract behaviour representation, realisation planning, cross-platform semantics and timing constraints.
+**Full-text observations (29 November 2026):** The paper distinguishes abstract BML behaviour specifications from executable presentation scripts. It explains that a gaze behaviour can be specified independently of whether it is realised by eye movement, head turn, upper-body movement or whole-body repositioning. It introduces a realization-planning stage between behaviour planning and presentation, a behaviour lexicon, EMBRScript presentation control and formal timing-constraint solving. Reactive behaviours can bypass higher-level planners and directly control presentation.
+**Implication:** A generic semantic action layer with embodiment-specific realisation is not novel by itself. A possible remaining distinction would need to concern explicit facial-rig capability descriptors, optimisation over feasible facial realisations, quantified preservation of a specified communicative function, and evaluation across deliberately heterogeneous facial rigs. These are hypotheses requiring further prior-art search, not established gaps.
+**Outstanding:** Inspect the behaviour lexicon and realisation planner implementation; determine whether unavailable/unsupported controls are handled explicitly or only manually authored. Compare with BML realisers, Greta, SmartBody, EVA, AsapRealizer and Bevacqua’s feedback lexicon.
