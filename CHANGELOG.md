@@ -14,3 +14,9 @@
 - Refined the candidate research gap around inspectable behavioural state, multimodal context, temporally constrained planning and cross-embodiment preservation of behavioural intent.
 - Clarified that the research gap and novelty remain provisional pending a systematic search and direct comparison with integrated systems.
 - Updated README and context-transfer notes. No implementation or experimental results are claimed.
+
+## 2026-11-29 — Systematic literature review protocol
+- Added `docs/SYSTEMATIC_LITERATURE_REVIEW_PROTOCOL_v0.1.md` with review questions, eligibility criteria, information sources, search blocks, screening workflow, extraction fields, evidence appraisal and synthesis plan.
+- Added search-log, screening-log and evidence-matrix schemas.
+- Explicitly separated the exploratory literature map from the systematic review; no search completion, screening counts or findings are claimed.
+- Next: run a logged pilot search, screen primary studies and validate the extraction framework before expanding the review.
