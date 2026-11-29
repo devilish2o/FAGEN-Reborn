@@ -113,3 +113,12 @@ The 24 records are pilot seed studies, not 24 formally included studies. Formal 
 4. Audit code, datasets, model weights, licenses and compute requirements for the most relevant baselines.
 5. Search explicitly for integrated planner-to-rig semantic transfer systems and behaviour markup/control representations.
 6. Revise the research questions and proposal only after the evidence matrix is sufficiently complete.
+
+
+## Second-pass cross-embodiment update (2026-11-29)
+
+Added SEED-0025/0026: Neural Face Skinning (Eurographics 2025) and Lee et al. (2025) blendshape retargeting. Both further establish expression transfer across different meshes or compatible blendshape avatars. Neural Face Skinning's public repository was inspected: code is present, but installation/inference/evaluation/data preparation and pretrained assets are not turnkey in the inspected README; temporal jitter and lack of head/neck movement are stated project limitations.
+
+The review protocol was amended to v0.2 with BML/SAIBA/FML/SmartBody terminology, action-to-control mapping, rig capability, graceful degradation and temporal stability fields. This was an amendment prompted by pilot evidence, not a completed database search.
+
+Pilot register count is now 26. Formal screening and included-study count remain zero. The current research question must not be stated as "mesh-agnostic semantic facial transfer"; that is already established. The narrower possible question is whether communicative action intent can be explicitly mapped and gracefully degraded across rigs with unequal action vocabularies and expressive ranges, within an autonomous conversational agent. Novelty remains unconfirmed.
