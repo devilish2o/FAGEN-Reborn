@@ -66,3 +66,8 @@ The literature work has progressed from an exploratory synthesis to a pilot comp
 ## Contributions
 
 Contributions, issues and research discussion are welcome. Please distinguish verified findings from proposals and hypotheses.
+
+
+## Additional prior-art assessment
+
+- `docs/BML_SAIBA_AND_BEHAVIOUR_REALISATION_PRIOR_ART_v0.1.md` — foundational BEAT, SAIBA/FML/BML, SmartBody, Greta and Elckerlyc comparison. It narrows the provisional question to capability-aware alternative realisation that preserves communicative function across rigs. This is not yet a confirmed research gap.
