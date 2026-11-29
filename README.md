@@ -74,3 +74,12 @@ Contributions, issues and research discussion are welcome. Please distinguish ve
 
 
 The pilot register includes papers, standards and implementation records. Its 34-record count is exploratory only; formal eligibility screening and the included-study count remain zero. The review protocol has been amended through v0.3 to include communicative-function mapping, agent-adaptive expressive realisation and capability-aware alternative realisation.
+
+
+## Reference library
+
+- `references/README.md` — reference catalogue, citation workflow and evidence caveats.
+- `references/fagen_reborn_references.bib` — importable working BibTeX bibliography (33 unique works).
+- `references/fagen_reborn_references.csv` — structured register preserving all 34 seed IDs and source/evidence notes.
+
+The pilot register contains 34 seed IDs but 33 unique works after identifying the same Choi et al. DOI under SEED-0005 and SEED-0022 (year discrepancy 2024/2025). Verify publisher metadata before formal citation. RESOURCE-0001 is an implementation audit, not a publication.
