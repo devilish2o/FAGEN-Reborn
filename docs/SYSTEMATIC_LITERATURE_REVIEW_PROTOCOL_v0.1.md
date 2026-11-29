@@ -340,3 +340,30 @@ Do not frame the candidate gap as "choosing another modality when one is unavail
 Even this narrower problem is not yet confirmed as novel. Search results from robotics on capability-based planning are methodological analogues, not evidence of a facial-animation contribution. Formal novelty assessment requires primary-source and implementation-level inspection.
 
 **Status:** Protocol amendment only. Q15–Q18 have been added but not yet executed as systematic database searches.
+
+
+## Protocol amendment v0.5 — Bevacqua thesis and explicit cross-embodiment mapping (29 November 2026)
+
+The full text of Bevacqua (2009) has now been inspected. It already combines communicative-function planning, per-agent modality preferences, alternative signal-combination selection, same-modality conflict resolution, BML, MPEG-4 FAP/BAP output and an explicit Greta/AIBO embodiment comparison. The AIBO has limited facial expressivity; an ad hoc mapping maps a requested smile to tail wagging, ear movement and lights.
+
+This evidence invalidates broad novelty claims around autonomous listener planning, modality preference, multimodal alternatives, channel conflict resolution and cross-embodiment mapping. Future searches must distinguish manually authored/ad hoc mappings from automatically inferred or generalised facial-rig capability models.
+
+### Additional search families
+
+- **Q19 — Automatic facial rig capability modelling:** ("facial rig" OR blendshape OR morph target OR "facial action unit") AND (capability model OR calibration OR "control range" OR dependency OR incompatibility OR "rig analysis").
+- **Q20 — Automatic semantic mapping across heterogeneous facial rigs:** ("facial retargeting" OR "expression retargeting" OR "facial motion transfer") AND (automatic OR optimisation OR constraint OR semantic OR "communicative function") AND (heterogeneous OR cross-character OR multi-rig).
+- **Q21 — Functional equivalence after facial realisation:** ("communicative function" OR "social signal" OR "facial feedback") AND ("functional equivalence" OR perceptual validation OR "human evaluation") AND (avatar OR rig OR retargeting).
+- **Q22 — Ad hoc versus generalised embodiment adapters:** (BML OR "behavior realizer" OR "behavior realiser" OR "embodiment mapping") AND (AIBO OR robot OR avatar OR "facial rig") AND (mapping OR capability OR adaptation).
+
+### Extraction additions
+
+For every cross-embodiment system, record:
+- whether the same semantic signal is passed unchanged to every target or rewritten per target;
+- whether mapping rules are hand-authored, learned, inferred from rig metadata or optimised;
+- whether the target's expressive capabilities are described declaratively;
+- whether the system can detect a missing/unsupported facial control;
+- whether it selects an alternative facial action or substitutes another body modality;
+- whether the same communicative function is perceptually validated on each target;
+- whether the implementation is demonstrated on multiple facial rigs, a facial avatar plus a robot, or only multiple renderers for one rig.
+
+**Status:** Q19–Q22 are proposed search families only. They have not yet been run as systematic database searches.
