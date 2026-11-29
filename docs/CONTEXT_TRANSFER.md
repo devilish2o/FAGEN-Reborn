@@ -156,3 +156,14 @@ Published a reference library under `references/`:
 - `references/README.md`: usage and metadata caveats.
 
 The Neural Face Skinning code/reproducibility audit was renumbered RESOURCE-0001 so the scientific/standards seed numbering is unique. SEED-0005 and SEED-0022 were found to share DOI 10.1111/cgf.15263; both seed IDs remain in the CSV, while the BibTeX file deduplicates them into one entry. The pilot count is therefore 34 seed IDs and 33 unique bibliographic works. The year discrepancy (2024 vs 2025) remains unresolved pending publisher verification. No claim of systematic-review inclusion is made.
+
+
+## Literature review — latest update (29 November 2026)
+
+- Reference catalogue now contains 35 seed IDs / 34 unique works. SEED-0005 and SEED-0022 are duplicate records for DOI 10.1111/cgf.15263, with 2024/2025 year discrepancy unresolved.
+- Added SEED-0035: Kipp et al. (2010), full text inspected. Abstract BML gaze can be realised through eyes, head, upper body or whole-body movement.
+- Expanded SEED-0006: Axelsson, Buschmeier & Skantze (2022) full text inspected. Bevacqua feedback lexicon accounts for modality availability and can select non-facial feedback when the face channel is occupied.
+- Broad novelty claims for modality substitution and generic semantic-to-embodiment mapping are withdrawn.
+- Current candidate to test: explicit facial-rig capability constraints plus selection of feasible alternative facial realisations and empirical validation that communicative function is preserved across heterogeneous rigs.
+- Protocol amended to v0.4 with Q15–Q18. These are search families, not completed systematic database searches.
+- Focused assessment: docs/CAPABILITY_CONSTRAINED_FACIAL_REALISATION_PRIOR_ART_v0.1.md.
