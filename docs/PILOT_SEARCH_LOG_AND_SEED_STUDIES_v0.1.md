@@ -360,3 +360,47 @@ The comparison identifies substantial prior art for multimodal real-time listeni
 **Potential distinction:** modern multimodal, context-aware and cross-embodiment implementation with explicit, validated action semantics. Not a confirmed gap.
 
 **Further analysis:** `docs/LLM_BEHAVIOUR_PLANNING_AND_PERSONALITY_PRIOR_ART_v0.1.md`.
+
+
+### SEED-0021 — A Facial Motion Retargeting Pipeline for Appearance Agnostic 3D Characters (2024)
+
+**Citation:** Zhu, C. & Joslin, C. (2024). "A Facial Motion Retargeting Pipeline for Appearance Agnostic 3D Characters." *Computer Animation and Virtual Worlds*, 35(6), e70001. DOI: https://doi.org/10.1002/cav.70001.  
+**Sources:** https://pmc.ncbi.nlm.nih.gov/articles/PMC11653099/ ; https://onlinelibrary.wiley.com/doi/full/10.1002/cav.70001  
+**Status:** Peer-reviewed journal article; full-text indexed content inspected.
+
+**Demonstrated:** FACS/muscle activation interpretation and anatomy-inspired transferable muscle rig for semantic retargeting across human, human-like and nonhuman characters. Reports 35 FPS on consumer-level PC once capture and rig setup are complete.
+
+**Limitations:** shared-topology/template registration; manual patch-specific scalars; highly stylised or animal-like faces can be difficult to normalise; some actions are not captured from marker-based mocap.
+
+**Threat to novelty:** High for appearance-agnostic semantic expression transfer.
+
+### SEED-0022 — Deep-Learning-Based Facial Retargeting Using Local Patches (2025)
+
+**Citation:** Choi, Y., Lee, I., Cha, S., Kim, S., Jung, S. & Noh, J. (2025). "Deep-Learning-Based Facial Retargeting Using Local Patches." *Computer Graphics Forum*, 44(1), e15263. DOI: https://doi.org/10.1111/cgf.15263.  
+**Sources:** https://doi.org/10.1111/cgf.15263 ; https://diglib.cgv.tugraz.at/items/c006c775-7b18-4209-acc7-62da0f218af2  
+**Status:** Peer-reviewed journal article; abstract and repository metadata inspected.
+
+**Demonstrated:** Semantic local-patch facial retargeting from source performance video to stylised 3D characters with significant facial-proportion differences.
+
+**Threat to novelty:** High for semantic expression transfer to stylised characters.
+
+### SEED-0023 — FreeAvatar / Expression-driven Multi-avatar Animator (SIGGRAPH Asia 2024)
+
+**Source:** https://asia.siggraph.org/2024/presentation/?id=papers_891&sess=sess117  
+**Status:** Official conference technical-paper abstract inspected; full paper not yet extracted.
+
+**Demonstrated at abstract level:** Maps expressive semantics to facial controls for 3D avatars, maintains expression consistency with perceptual constraints, and uses dynamic identity injection for shared training across multiple avatars.
+
+**Threat to novelty:** High for multi-avatar semantic expression transfer. Full paper and implementation require inspection.
+
+### SEED-0024 — Improving Facial Rig Semantics for Tracking and Retargeting (2026)
+
+**Citation:** Omens, D., Thurman, A., Yu, J. & Fedkiw, R. (2026). "Improving Facial Rig Semantics for Tracking and Retargeting." *Computer Graphics Forum*, e70417. DOI: https://doi.org/10.1111/cgf.70417.  
+**Sources:** https://face-calibration.github.io/ ; https://doi.org/10.1111/cgf.70417  
+**Status:** Peer-reviewed journal article; official project page and publisher abstract inspected.
+
+**Demonstrated:** Calibrates facial rigs using expression sequences and regularisers, then fine-tunes tracking to produce semantically meaningful controls across different capture conditions, trackers and rig frameworks.
+
+**Threat to novelty:** High for semantic calibration and retargeting across rig frameworks.
+
+**Further analysis:** `docs/CROSS_EMBODIMENT_FACIAL_SEMANTICS_PRIOR_ART_v0.1.md`.
