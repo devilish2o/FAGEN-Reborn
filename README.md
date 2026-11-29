@@ -83,3 +83,8 @@ The pilot register includes papers, standards and implementation records. Its 34
 - `references/fagen_reborn_references.csv` — structured register preserving all 34 seed IDs and source/evidence notes.
 
 The pilot register contains 34 seed IDs but 33 unique works after identifying the same Choi et al. DOI under SEED-0005 and SEED-0022 (year discrepancy 2024/2025). Verify publisher metadata before formal citation. RESOURCE-0001 is an implementation audit, not a publication.
+
+
+### Latest literature-review development (29 November 2026)
+
+The pilot register now contains 35 seed IDs (34 unique bibliographic works; SEED-0005/0022 remain duplicate records for one DOI). SEED-0035 adds Kipp et al. (2010), whose full text describes abstract BML behaviours with alternative embodiment-specific realisations (e.g. gaze through eyes, head, upper body or whole-body movement). Full-text assessment of Axelsson et al. (2022) also confirms prior art for selecting feedback signals according to modality availability and avoiding an occupied facial channel. Consequently, modality substitution and generic semantic-to-embodiment mapping are not defensible novelty claims. The candidate question is narrowed to capability-constrained facial realisation on heterogeneous rigs and empirically validated preservation of communicative function. This remains unconfirmed; see [the focused prior-art assessment](docs/CAPABILITY_CONSTRAINED_FACIAL_REALISATION_PRIOR_ART_v0.1.md).
