@@ -279,3 +279,34 @@ Do not combine all four query families into one query. Run each against each acc
 The additional seed papers show that mesh-agnostic expression cloning and avatar-independent blendshape prediction are established. The review must therefore inspect not just whether a representation is semantic or portable, but whether it encodes *communicative function*, how that function is realised on rigs with unequal expressive capabilities, and how degradation is detected and evaluated.
 
 **Status after amendment:** This is a protocol amendment, not a completed database search. Search execution, exports, deduplication and formal screening are still outstanding.
+
+
+## Additional query families and extraction refinements (protocol amendment v0.3; 29 November 2026)
+
+These additions respond to prior-art evidence from BodyChat, EVA and AsapRealizer. They are protocol refinements, not completed systematic searches.
+
+### Additional search families
+
+**Q11 — Communicative function to behaviour mapping**
+`("communicative function" OR "conversational phenomenon" OR "social signal" OR "interaction function") AND (gaze OR facial OR gesture OR nonverbal) AND (avatar OR "embodied agent" OR character)`
+
+**Q12 — Agent-adaptive expressive realisation**
+`("expressive behavior" OR "expressive behaviour" OR "behavior realization" OR "behaviour realisation") AND (personality OR "agent features" OR "communicative function" OR affect) AND (avatar OR "embodied conversational agent")`
+
+**Q13 — Capability-aware alternative realisation**
+`("alternative realization" OR "alternative realisation" OR "behavior substitution" OR "behaviour substitution" OR "functional equivalence" OR "graceful degradation") AND (avatar OR rig OR "facial animation" OR "embodied agent")`
+
+**Q14 — Semantic face lexicon and control binding**
+`("face lexicon" OR "facial lexeme" OR "face binding" OR "action unit mapping" OR "semantic facial control") AND (MPEG-4 OR blendshape OR morph OR rig OR avatar)`
+
+### Additional extraction fields
+
+- Function-to-signal mapping: whether communicative functions map to one or multiple signals/modalities.
+- Alternative realisation repertoire: whether the system stores multiple realisations for one communicative function.
+- Agent-conditioned composition: whether expressive style, personality or agent features change the composition of a behaviour.
+- Embodiment capability awareness: whether the system explicitly represents available controls, ranges, dependencies and unsupported actions.
+- Substitution policy: whether unavailable actions are dropped, clamped, replaced by a predefined alternative, or selected through an optimisation/learning process.
+- Functional equivalence evidence: whether intended communicative function is measured by human interpretation or another validated method after substitution.
+- Cross-embodiment validation: whether the same intended function is tested on rigs with deliberately different capabilities.
+
+Protocol version 0.3 remains a living protocol. Record every later amendment and preserve the original search dates and exact queries.
