@@ -453,3 +453,74 @@ This is a linked implementation record for SEED-0025 rather than a separate scie
 
 **Implication:** Code availability must be coded separately from reproducibility. A public repository may still lack required weights, complete data preparation, evaluation scripts or licensed datasets. FAGEN Reborn should audit these elements individually before selecting NFS as an executable baseline.
 
+
+
+## 5. BML / SAIBA / behaviour-realisation discovery (29 November 2026)
+
+Targeted scholarly and standards discovery. Queries were run through general scholarly web discovery, not database exports. Search results were followed by inspection of the BML 1.0 PDF, official SmartBody documentation, the Greta public repository and the cited papers/pages. These records are pilot seeds, not formal included studies.
+
+| Search ID | Date | Executed query | Purpose | Outcome |
+|---|---|---|---|---|
+| P-0009 | 2026-11-29 | SAIBA framework Behavior Markup Language BML Function Markup Language seminal paper virtual humans facial animation | Identify intent/behaviour/realisation standards | Kopp et al. (2006), SAIBA and BML 1.0 standard identified |
+| P-0010 | 2026-11-29 | SmartBody behavior realization system BML virtual humans scheduler facial gaze gesture paper | Inspect established realiser, scheduler and retargeting | SmartBody paper and official platform documentation inspected |
+| P-0011 | 2026-11-29 | BEAT behavior expression animation toolkit multimodal behavior generation facial animation | Identify pre-SAIBA contextual behaviour generation | Cassell & Bickmore (2001) and official project overview identified |
+| P-0012 | 2026-11-29 | Greta embodied conversational agent BML behavior realization facial expressions gaze scheduler | Inspect an established and actively evolving ECA platform | Greta paper, documentation and public repository inspected |
+| P-0013 | 2026-11-29 | Elckerlyc flexible multimodal behaviour plan realizer virtual humans scheduling constraints | Test whether flexible/incremental realisation is already established | Elckerlyc flexible-plan work identified |
+| P-0014 | 2026-11-29 | graceful degradation avatar animation behaviour capability rig semantic action alternative realization | Search for capability-aware alternative action realisation | No conclusive integrated solution established; search must continue in ECA, robotics, HCI and animation literature |
+
+### SEED-0027 — Towards a Common Framework for Multimodal Generation: The Behavior Markup Language (2006)
+
+**Citation:** Kopp, S. et al. (2006). “Towards a Common Framework for Multimodal Generation: The Behavior Markup Language.” DOI: https://doi.org/10.1007/11821830_17.  
+**Sources:** https://vgl.ict.usc.edu/bibtexbrowser.php?bib=ICT.bib&key=kopp_towards_2006 ; BML 1.0 standard https://repository.cs.ru.is/attachments/download/843/bml-standard-1.pdf  
+**Status:** Foundational peer-reviewed framework paper and standards document; BML 1.0 PDF inspected.
+
+**Demonstrated:** SAIBA separates intent planning, behaviour planning and behaviour realisation. FML represents communicative intent independently of physical behaviour; BML represents physical behaviours and synchronisation. The standard defines realiser feedback, unsupported-core-behaviour warnings/exceptions and extension mechanisms. Description extensions may fall back to the core description when unsupported.
+
+**Critical distinction:** BML's extension fallback is not evidence that a realiser chooses a different action to preserve communicative function. BML explicitly leaves communicative intent outside its own concern.
+
+**Threat to novelty:** Very high for modular planning/realisation architecture, synchronisation, feedback and basic fallback. The semantic-substitution question remains open, not proven absent.
+
+### SEED-0028 — BEAT: The Behaviour Expression Animation Toolkit (2001)
+
+**Citation:** Cassell, J. & Bickmore, T. (2001). “BEAT: The behaviour expression animation toolkit.” SIGGRAPH 2001, pp. 477–486.  
+**Sources:** https://www.media.mit.edu/projects/beat-the-behavior-expression-animation-toolkit/overview/ ; https://iris.landsbokasafn.is/en/publications/beat-the-behaviour-expression-animation-toolkit/  
+**Status:** Peer-reviewed conference work; official project overview and bibliographic record inspected.
+
+**Demonstrated:** Linguistic and contextual analysis of text generates synchronised nonverbal behaviours and speech. The toolkit was designed to integrate with systems assigning personality profiles, motion characteristics, scene constraints and animation styles.
+
+**Threat to novelty:** High for context-driven nonverbal behaviour generation and integration with personality/style configuration. Its architecture and modalities differ from a modern multimodal autonomous agent.
+
+### SEED-0029 — SmartBody: Behavior Realization for Embodied Conversational Agents (2008)
+
+**Citation:** Thiebaux, M. et al. (2008). “SmartBody: Behavior Realization for Embodied Conversational Agents.”  
+**Sources:** https://www.khoury.northeastern.edu/home/marsella/publications/pdf/smartbody08.pdf ; official platform https://smartbody.ict.usc.edu/about  
+**Status:** Peer-reviewed paper and official platform documentation inspected.
+
+**Demonstrated:** BML realisation, scheduling, synchronisation and mapping to motion controllers. Official platform documentation lists online retargeting, autorigging/autoskinning and runtime behaviour transfer among characters.
+
+**Threat to novelty:** Very high for generic BML realisation, scheduling and character behaviour transfer. The precise semantic assumptions and capability representation of behaviour transfer require code-level inspection.
+
+### SEED-0030 — Greta: an interactive expressive ECA system (2009; platform updated 2025)
+
+**Citation:** Niewiadomski, R., Bevacqua, E., Mancini, M. & Pelachaud, C. (2009). “Greta: an interactive expressive ECA system.” DOI: https://doi.org/10.1145/1558109.1558314.  
+**Sources:** https://doi.org/10.1145/1558109.1558314 ; https://github.com/isir/greta ; https://greta-github.readthedocs.io/  
+**Status:** Peer-reviewed system paper, current public repository and documentation inspected.
+
+**Demonstrated:** SAIBA-based multimodal ECA with gaze, head/torso movement, facial expression and gesture. The public repository records a 2025 Greta 2.0 release with parallel SAIBA and neural frame-by-frame pipelines, LLM integration, VAP-based turn management, VAD-based backchanneling and MODIFF-8 facial-expression generation. NVBG and incremental realisation are also documented.
+
+**Threat to novelty:** Very high for an integrated ECA combining traditional behaviour planning with modern LLM/neural components. Greta should be a direct system-level competitor and possible implementation reference. Its current main branch is GPL-3.0; the separate historical LGPL branch and all dependencies/assets require license review.
+
+### SEED-0031 — Elckerlyc and flexible multimodal behaviour realisation
+
+**Citation / source:** “Behavior Generation for Interpersonal Coordination with Virtual Humans: On Specifying, Scheduling and Realizing Multimodal Virtual Human Behavior.” University of Twente research record: https://research.utwente.nl/en/publications/behavior-generation-for-interpersonal-coordination-with-virtual-h/  
+**Status:** Institutional publication record and abstract-level evidence inspected; full-text implementation audit outstanding.
+
+**Demonstrated:** A flexible multimodal plan representation that can be modified during execution while retaining timing constraints and naturalness constraints, in contrast to rigid plans with fixed timestamps.
+
+**Threat to novelty:** High for incremental replanning, interruptibility and flexible scheduling. It does not, from the evidence inspected, establish communicative-function-preserving substitution for unavailable target-rig controls.
+
+### Linked prior-art assessment
+
+Detailed synthesis: `docs/BML_SAIBA_AND_BEHAVIOUR_REALISATION_PRIOR_ART_v0.1.md`.
+
+**Updated pilot seed count: 31 records.** This count includes papers, standards and platform records in the pilot register; it is not a count of formally included peer-reviewed studies. Eligibility screening and formal included-study count remain zero. No PRISMA counts are available.
