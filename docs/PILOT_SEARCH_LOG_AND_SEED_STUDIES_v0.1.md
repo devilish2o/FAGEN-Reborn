@@ -230,3 +230,24 @@ These are candidate architectural abstractions, not yet validated original contr
 - Direct competing systems requiring detailed inspection: at least 6 (SEED-0007 to SEED-0011, plus the Greta architecture as foundational prior art).
 - Database-complete systematic searches: not yet performed.
 - PRISMA screening counts: not yet available.
+
+
+## 10. First competitor full-text comparison batch (29 November 2026)
+
+A first comparative assessment is published at `docs/FULL_TEXT_COMPETITOR_ANALYSIS_v0.1.md`.
+
+Evidence inspected in this batch:
+- **CustomListener (CVPR 2024):** main paper PDF inspected, including user-customised attributes, speaker/audio/text conditioning, Static-to-Dynamic Portrait, Past-Guided Generation, datasets and metrics. It explicitly uses past motion to maintain continuity and customised behavioural habits across segments.
+- **Lai et al. (CVPR 2025):** main paper PDF inspected, including multimodal token inputs, speech-history and prior listener-response sequence, identity-disentangled VQ-VAE, datasets, ablations and reported human preference evaluation.
+- **Active Listener:** arXiv full text inspected; final ICASSP 2025 publication record also checked. It generates continuous listener head pose from speaker audio and reports real-time operation.
+- **Kato et al. (ICMI 2025):** arXiv full text inspected and ACM proceedings record checked. It predicts nodding timing and type using VAP and backchannel-related multi-task learning and integrates the model into an avatar system.
+- **ReNeLiB (ICMI 2023):** official project page and DFKI institutional abstract inspected; full ACM paper and code audit remain outstanding.
+- **Greta (2003):** publisher abstract and bibliographic record inspected; full-paper extraction remains outstanding.
+
+The comparison identifies substantial prior art for multimodal real-time listening behaviour, text-guided customisation, past-motion continuity, multimodal listener generation, identity disentanglement, nodding timing/type prediction, and internal affective state driving coordinated verbal/nonverbal behaviour.
+
+**Important correction to novelty framing:** "persistent memory", "temporal coherence", "identity control", "multimodal context" and "cross-avatar support" cannot be treated as wholly unexplored based on this pilot. CustomListener already uses past-guided motion for continuity and habits across segments; Lai et al. include speech history and identity disentanglement; ReNeLiB supports FLAME and ARKit. Any remaining distinction must be demonstrated through precise operational definitions and direct comparisons.
+
+**Evidence limitations:** no supplementary/code audit completed; ReNeLiB full paper not yet extracted; Greta full text not yet retrieved. The inspected studies are not all formally screened under the review protocol. No systematic-review inclusion decisions or PRISMA counts are claimed.
+
+**Current status:** 12 seed records registered; 6 competitor studies comparatively assessed; 0 formal eligibility decisions; 0 completed supplementary/code audits; database-complete search still outstanding.
