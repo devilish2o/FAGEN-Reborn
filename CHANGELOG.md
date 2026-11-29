@@ -69,3 +69,8 @@
 ## Reference library added (2026-11-29)
 
 Added `references/fagen_reborn_references.bib` and `references/fagen_reborn_references.csv`, with a catalogue at `references/README.md`. The CSV preserves 34 seed IDs; BibTeX deduplicates to 33 unique works. Identified duplicate DOI 10.1111/cgf.15263 across SEED-0005/0022 (year conflict 2024/2025); verification remains outstanding. Renamed the Neural Face Skinning code audit to RESOURCE-0001 so it is not mistaken for a separate scientific study.
+
+
+## Literature-review update — capability-aware realisation (2026-11-29)
+
+Added SEED-0035 (Kipp et al., IVA 2010) after full-text inspection. Expanded SEED-0006 with full-text findings from Axelsson et al. (2022). Added protocol amendment v0.4 (Q15–Q18) to search modality availability, channel conflicts, alternative signal selection and capability-constrained facial realisation. Published a focused prior-art assessment that withdraws broad novelty claims for modality substitution and generic semantic-to-embodiment mapping. The candidate gap remains provisional.
