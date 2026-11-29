@@ -1,0 +1,67 @@
+# FAGEN Reborn
+
+**Autonomous digital humans: a multimodal AI framework for adaptive, context-aware and temporally coherent facial behaviour across photorealistic and stylised avatars.**
+
+FAGEN Reborn is a proposed doctoral research programme building on the author's 2002 DEA work at MIRALab, University of Geneva. The project moves from designer-operated facial-animation tools towards digital humans that autonomously select, schedule and adapt observable facial and head behaviour during interaction.
+
+## Historical foundation
+
+The original 2002 mémoire, *MPEG-4 Facial Animation Generator — Programming Extension in VC++*, is already publicly available:
+
+- [Original mémoire — My Mémoire.doc](https://github.com/devilish2o/FAGEN-Reborn)
+
+It documents a programming extension to the existing FAGen software. It does **not** claim invention of MPEG-4 facial animation, FAPs, PCA, FAGen, or the underlying animation engine. The historical work and its collaborators/institutional context must be credited accurately.
+
+## Research direction
+
+The proposed system combines:
+1. Multimodal perception (audio, text and interaction events).
+2. Conversational and interaction-state understanding.
+3. Persistent behavioural identity, memory and goals.
+4. A behaviour planner that selects action, timing, intensity and duration.
+5. A shared behavioural representation independent of visual style.
+6. Adapters for photorealistic and stylised 3D avatars.
+7. Runtime monitoring, temporal constraints and adaptation.
+
+Autonomy is defined operationally: selecting, scheduling and adapting observable behaviour without a human animator prescribing every movement. It does not imply consciousness, sentience or genuine emotion.
+
+## Current status
+
+- Research proposal: preliminary v0.1.
+- Implementation: not started.
+- Experiments/results: none claimed.
+- Dataset selection, licenses and ethics: to be verified.
+- Novelty: provisional and to be tested through a structured literature review.
+- Doctoral programme/supervisor: not yet selected.
+
+## Repository map
+
+- `docs/doctoral-proposal-v0.1.md` — research proposal and methodology.
+- `docs/CONTEXT_TRANSFER.md` — project state and decisions for continuity.
+- `CHANGELOG.md` — dated project history.
+- `research/` — future literature review, datasets and experiments.
+- `src/` — future implementation.
+- `tests/` — future tests.
+- `results/` — reproducible, non-sensitive results only.
+
+## Research principles
+
+- Preserve historical attribution and distinguish the 2002 engineering work from the proposed new research.
+- Treat hypotheses as hypotheses, never as results.
+- Verify dataset/model/asset licenses before use.
+- Obtain institutional ethics approval before collecting human-participant data.
+- Do not publish private participant data, restricted datasets, credentials, secrets or unlicensed assets/weights.
+- Separate behavioural decision quality from visual realism in evaluation.
+- Prefer reproducible baselines, ablations and documented experiments.
+
+## Initial technical direction
+
+Python 3, NumPy, SciPy, PyTorch, audio tooling, OpenCV and Blender. Begin with small models and lightweight assets on personal hardware; use cloud GPUs only when justified and affordable. Use C++/GPU optimisation only when profiling demonstrates a need.
+
+## Preliminary literature
+
+See the references in the doctoral proposal. The initial bibliography is a starting point, not a completed systematic review.
+
+## Contributions
+
+Contributions, issues and research discussion are welcome. Please distinguish verified findings from proposals and hypotheses.
