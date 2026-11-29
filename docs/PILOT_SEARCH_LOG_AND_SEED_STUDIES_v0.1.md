@@ -1,0 +1,127 @@
+# FAGEN Reborn — Pilot Search Log and Seed-Study Register
+
+**Version:** 0.1  
+**Date:** 29 November 2026  
+**Status:** Exploratory web-discovery pilot only; not database-complete, not screened to full-text eligibility, and not a completed evidence matrix.
+
+## 1. Important status statement
+
+This pilot tested whether the protocol's search concepts retrieve relevant and potentially competing work. It used broad web discovery and publisher/academic pages. It did **not** constitute searches of Scopus, Web of Science, IEEE Xplore, ACM Digital Library or other subscription databases. Search-engine result counts are not reliable database record counts and are not reported as systematic-review totals.
+
+The following records are seed studies for retrieval and screening. Abstract-level notes below are provisional. Full-text extraction, metadata verification and formal inclusion decisions remain outstanding.
+
+## 2. Pilot search log
+
+| Search ID | Source | Date | Executed query | Purpose | Outcome |
+|---|---|---|---|---|---|
+| P-0001 | Web scholarly discovery | 2026-11-29 | autonomous nonverbal behavior generation embodied conversational agents facial gaze head motion context-aware memory | Find behaviour planning and interaction-history systems | Retrieved 2026 surveys and relevant system leads |
+| P-0002 | Web scholarly discovery | 2026-11-29 | generative nonverbal facial behavior embodied agents survey adaptive conversational context facial expression gaze 2024 2025 2026 | Identify recent surveys and taxonomies | Retrieved Nguyen et al. (2026) |
+| P-0003 | Web scholarly discovery | 2026-11-29 | facial behavior planning conversational agents listener responses gaze head nod generation interaction history | Identify conversational contingency and listener behaviour | Retrieved review material and system leads |
+| P-0004 | Web scholarly discovery | 2026-11-29 | cross embodiment semantic facial behavior retargeting stylized character facial animation evaluation benchmark | Identify semantic retargeting and stylised transfer | Retrieved Zhu & Joslin (2024) and Choi et al. (2024) |
+
+**Search limitation:** these are natural-language discovery queries, not exact database-native Boolean queries. The formal database searches must be adapted to each database, saved verbatim, and accompanied by exported records and actual result counts.
+
+## 3. Seed-study register
+
+### SEED-0001 — Nguyen et al. (2026)
+
+**Citation:** Nguyen, T. T. et al. (2026). “A survey on generative nonverbal facial behavior for highly realistic embodied agents.” *Intelligent Service Robotics*, 19, Article 27.  
+**DOI:** https://doi.org/10.1007/s11370-025-00674-2  
+**Publisher:** https://link.springer.com/article/10.1007/s11370-025-00674-2  
+**Publication type:** Peer-reviewed review article (publisher classifies it as a review article).  
+**Pilot relevance:** Direct / critical prior art.  
+**Abstract/publisher-page observations:** Describes a perception–prediction–control architecture for nonverbal facial behaviour; covers facial representation, generative modelling and embodied platforms. Proposes a static/reactive/dynamic adaptiveness taxonomy and distinguishes explicit from implicit prediction approaches. Discusses accumulated interaction data, model-driven internal state and data-driven methods.  
+**Implication:** The proposed thesis cannot claim that a decision layer, adaptiveness taxonomy, or dynamic nonverbal behaviour is itself new. The matrix must compare concrete system capabilities, state persistence, planning horizon, temporal constraints, cross-embodiment intent preservation and evaluation.  
+**Outstanding:** Retrieve full text and inspect the cited primary systems, taxonomies, compatibility matrix and evaluation tables. Confirm full author list and bibliographic details from the publisher's citation export.
+
+### SEED-0002 — Zhang et al. (2026/2027 issue)
+
+**Citation:** Zhang, J. et al. “A systematic review of emotional nonverbal cues in embodied virtual agents for virtual environments.” *Virtual Reality*, published online 25 August 2026; Volume 31, Article 1 (2027 issue metadata).  
+**DOI:** https://doi.org/10.1007/s10055-026-01457-5  
+**Publisher:** https://link.springer.com/article/10.1007/s10055-026-01457-5  
+**Publication type:** Systematic review.  
+**Pilot relevance:** Direct for human-perception evaluation and adjacent for behaviour generation.  
+**Publisher-page observations:** Reports searches across Scopus, ACM Digital Library, IEEE Xplore, Web of Science and SpringerLink; 1,066 records and 52 included studies under PRISMA. Focuses on how nonverbal cues in embodied virtual agents influence users' affective perceptions in virtual environments.  
+**Implication:** A perception-focused SLR already exists and should be included as related evidence. FAGEN Reborn's review must clearly distinguish its system/architecture focus from this review's outcome focus. Do not duplicate its question or imply no systematic synthesis exists.  
+**Outstanding:** Inspect the full review's protocol, date coverage, included-study list, generation-method analysis and limitations. Check online-first versus volume-year citation conventions.
+
+### SEED-0003 — Withanage Don et al. (2026)
+
+**Citation:** Withanage Don, D. S. et al. “Agents Through the Ages: From Early Computational Personas to Generative Social Intelligence.” *KI - Künstliche Intelligenz* (2026).  
+**DOI:** https://doi.org/10.1007/s13218-026-00918-y  
+**Publisher:** https://link.springer.com/article/10.1007/s13218-026-00918-y  
+**Publication type:** Technical contribution / broad review.  
+**Pilot relevance:** Direct context for integrated social-agent architectures; not necessarily a primary method study.  
+**Publisher-page observations:** Reviews progression from scripted agents to generative multimodal social agents, including verbal and nonverbal behaviour generation, interaction mechanisms and evaluation. Discusses gaze, turn-taking, internal affect/personality models and risks arising from opaque or weakly grounded social simulation. The article names integrated systems and points to listener-motion and backchannel prediction work.  
+**Implication:** The evidence review must include integrated social-agent systems, not only facial-animation papers. A behaviour planner must be compared against broader multimodal agent architectures.  
+**Outstanding:** Extract relevant cited primary studies (including the cited ReNeLiB and turn-taking/backchannel work); inspect the full evaluation and limitations sections; verify full author list.
+
+### SEED-0004 — Zhu and Joslin (2024)
+
+**Citation:** Zhu, C.-A. & Joslin, C. (2024). “A review of motion retargeting techniques for 3D character facial animation.” *Computers & Graphics*, 123, Article 104037.  
+**DOI:** https://doi.org/10.1016/j.cag.2024.104037  
+**Publisher:** https://www.sciencedirect.com/science/article/pii/S0097849324001729  
+**Publication type:** Survey paper.  
+**Pilot relevance:** Direct for cross-character facial motion transfer.  
+**Publisher-page observations:** Reviews face parameterisation, motion analysis and retargeting methods. Its abstract identifies limitations in preserving semantic information and motion intensity, particularly for non-human-like or stylised characters, and limitations in generalising target-face parameterisation across proportions.  
+**Implication:** Cross-style transfer is already a researched area. FAGEN Reborn must define a stronger distinction between transferring motion and preserving communicative intent selected by an autonomous planner.  
+**Outstanding:** Extract the taxonomy, character categories, evaluation methods, and limitations from the full paper.
+
+### SEED-0005 — Choi et al. (2024)
+
+**Citation:** Choi, Y., Lee, I., Cha, S., Kim, S., Jung, S. & Noh, J. (2024). “Deep-Learning-Based Facial Retargeting Using Local Patches.” *Computer Graphics Forum*, 44(1), e15263.  
+**DOI:** https://doi.org/10.1111/cgf.15263  
+**Publisher:** https://onlinelibrary.wiley.com/doi/10.1111/cgf.15263  
+**Publication type:** Peer-reviewed original research article.  
+**Pilot relevance:** Direct primary study for stylised-character retargeting.  
+**Abstract/publisher-page observations:** Proposes a local-patch method transferring facial expressions from source performance video to a stylised 3D character. Its pipeline includes automatic patch extraction, reenactment and weight estimation. The authors state that the approach preserves semantic expression information while accommodating significant differences in facial-feature proportions.  
+**Implication:** This is a concrete counterexample to any broad claim that semantic facial expression transfer to stylised characters is unsolved. The thesis must investigate whether the proposed shared representation concerns *planned conversational intent and coordinated behaviour* beyond framewise performance transfer.  
+**Outstanding:** Inspect experimental baselines, target-character range, semantic evaluation and user/perceptual evidence.
+
+### SEED-0006 — Modeling Feedback in Interaction With Conversational Agents (2022)
+
+**Citation:** “Modeling Feedback in Interaction With Conversational Agents—A Review” (2022). *Frontiers in Computer Science*.  
+**DOI:** https://doi.org/10.3389/fcomp.2022.744574  
+**Publisher:** https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2022.744574/full  
+**Publication type:** Review.  
+**Pilot relevance:** Supporting foundation for listener feedback, gaze and head gestures.  
+**Publisher-page observations:** Discusses conversational feedback signals, including gaze and head movements, and their relationship to listener processing, turn management and conversational flow.  
+**Implication:** The behavioural ontology and context model should represent interaction roles and feedback functions, not merely expression labels.  
+**Outstanding:** Retrieve complete author metadata and inspect the review's definitions, taxonomies and primary studies.
+
+## 4. Pilot synthesis — what this changes
+
+The pilot already identifies several areas where novelty claims must be constrained:
+
+1. **Nonverbal facial behaviour generation and decision architectures are established research topics.** Nguyen et al. (2026) explicitly survey perception, prediction and control, and classify adaptive behaviour systems.
+2. **Systematic reviews already exist in adjacent domains.** Zhang et al. (2026 online publication) review emotional nonverbal cues and user perception in virtual environments. FAGEN Reborn needs a clearly differentiated review question.
+3. **Semantic retargeting to stylised characters has concrete prior art.** Choi et al. (2024) is a direct counterexample to a broad claim that semantic expression transfer to stylised characters has not been addressed.
+4. **Retargeting surveys identify unresolved generalisation and semantic-preservation problems.** These may motivate a narrower question, but do not by themselves establish the thesis gap.
+5. **Conversational feedback and multimodal social-agent architectures are relevant.** The review must include listener feedback, turn-taking and integrated systems, not just face synthesis.
+
+### Revised candidate contribution to test
+
+The candidate contribution should be tested at the intersection of:
+
+- an explicit and inspectable behavioural state that distinguishes persistent agent design parameters from transient interaction state;
+- context-sensitive selection and scheduling of coordinated facial, gaze and head behaviours for conversational roles;
+- explicit multi-timescale temporal constraints and transitions;
+- a semantic action/intent representation that can be adapted to heterogeneous embodiments;
+- evaluation that separates planner decision quality from motion/rendering quality and tests cross-embodiment preservation of communicative function.
+
+This is **not yet a confirmed gap or novelty claim**. It is a sharper proposition to test against primary systems discovered through citation chasing and database searches.
+
+## 5. Next retrieval priorities
+
+1. Extract the full Nguyen et al. survey, especially its primary-study tables and cited adaptive/dynamic systems.
+2. Retrieve the full Zhang et al. SLR and its included-study references.
+3. Follow the primary system references in Withanage Don et al., especially listener motion, ReNeLiB, backchannel and turn-taking prediction.
+4. Inspect Choi et al. and Zhu & Joslin for semantic transfer assumptions and evaluation.
+5. Retrieve the 2025 speech-driven 3D facial animation benchmark and compare its evaluation dimensions with behavioural appropriateness and temporal coherence.
+6. Only after these checks, assign stable study IDs and complete the first full-text extraction batch.
+
+## 6. References and discovery evidence
+
+All references above have publisher or DOI landing pages listed beside the citation. The pilot observations are based on accessible publisher-page metadata and abstracts/snippets, not a completed full-text appraisal. Bibliographic metadata, full author lists and issue details must be verified before final thesis citation.
+
+**Current status:** 6 seed records registered; 0 formally included studies; 0 full-text extractions completed; no PRISMA counts or systematic-review conclusions claimed.
