@@ -224,3 +224,54 @@ A potentially defensible direction remains the explicit preservation of communic
 5. Niewiadomski, R. et al. (2009). Greta: an interactive expressive ECA system. https://doi.org/10.1145/1558109.1558314
 6. Behavior Generation for Interpersonal Coordination with Virtual Humans: On Specifying, Scheduling and Realizing Multimodal Virtual Human Behavior. https://research.utwente.nl/en/publications/behavior-generation-for-interpersonal-coordination-with-virtual-h/
 7. Soul Machines Ltd. WO2023067531A1, Virtual avatar animation. https://patents.google.com/patent/WO2023067531A1/en
+
+
+## 9. Earlier communicative-function mappings and expressive adaptation
+
+### 9.1 BodyChat — Fully Embodied Conversational Avatars: Making Communicative Behaviors Autonomous (1999)
+
+Cassell, J. & Vilhjálmsson, H. (1999). “Fully Embodied Conversational Avatars: Making Communicative Behaviors Autonomous.” *Autonomous Agents and Multi-Agent Systems*, 2, 45–64.  
+Full text: https://secom.ru.is/publications/AAMASJournal1999.pdf
+
+The paper distinguishes conversational phenomena from communicative behaviours and maps a phenomenon to one or more visible behaviours and then to animated geometry. Its examples include:
+- Give feedback → looking + head nod.
+- Give floor → looking + raised eyebrows followed by silence.
+- Farewell → looking + head nod + wave.
+- Salutation → looking, head movement, eyebrows, wave and smile.
+
+It presents autonomous avatar behaviours driven by conversational events and reports an evaluation of perceived naturalness/expressiveness.
+
+**Threat to novelty:** Very high for the idea of representing communicative function separately from its observable nonverbal signals, and for mapping a function to a combination of behaviours. The work predates modern heterogeneous 3D facial rigs and does not, from the inspected text, establish capability-aware cross-rig substitution. That limitation must not be assumed to imply a novel contribution without broader review.
+
+### 9.2 EVA Framework — Describing and Animating Complex Communicative Verbal and Nonverbal Behavior (2014)
+
+Mlakar, I., Kačič, Z. & Rojc, M. (2014). “Describing and Animating Complex Communicative Verbal and Nonverbal Behavior Using Eva-Framework.” DOI: https://doi.org/10.1080/08839514.2014.905819.  
+Publisher record/abstract: https://www.tandfonline.com/doi/full/10.1080/08839514.2014.905819
+
+The publisher abstract describes motion templates as guidelines rather than fixed expressive motions. Depending on an agent's features, expressive dimensions and even the core composition of a behaviour can vary. Templates may be adjusted to expressive features and personality traits; action realisation may be fine-tuned for affective states or communicative functions. The abstract gives nod and gaze as examples whose shape and dynamics can differ with approval/disapproval or happiness/anger.
+
+**Evidence limitation:** The publisher page was not accessible for full-text inspection in this pass; this assessment is based on its indexed abstract. The full paper and related EVA publications must be retrieved before a detailed comparison.
+
+**Threat to novelty:** High to very high for agent-dependent expressive adaptation and function-conditioned variation of behaviour composition. It directly challenges a simplistic claim that the system newly adapts behaviours to an avatar's expressive features. Whether EVA models explicit rig capability manifests, detects missing controls, selects semantically equivalent alternatives and evaluates preservation across heterogeneous embodiments remains unverified.
+
+### 9.3 AsapRealizer / BMLA implementation evidence
+
+AsapRealizer extends BML synchronisation and supports physical controllers, procedural animation, transition animations and face bindings that map lexemes to different face units (including MPEG-4 and morphs). Its documentation also reports partial rather than complete BML 1.0 conformance at the time of the inspected wiki snapshot.
+
+Source: https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/BML
+
+**Implication:** mappings between abstract facial lexemes and heterogeneous low-level face-control systems are already part of ECA implementation practice. Do not claim that a semantic-to-control mapping layer is novel in itself. The open question, if any, concerns explicit capability-aware selection among alternatives and measured preservation of communicative function.
+
+## 10. Revised assessment
+
+The candidate is now substantially more constrained:
+
+- Communicative function → one or more nonverbal behaviours: established by BodyChat and older ECA work.
+- Contextual behaviour planning and scheduling: established by BEAT, SAIBA/BML and later systems.
+- Agent/personality/affect-dependent expressive variation and composition: established in EVA and other ECA literature.
+- Mapping semantic/face lexemes to different face units: documented in AsapRealizer.
+- Cross-character retargeting and behaviour transfer: documented in SmartBody and modern facial-retargeting literature.
+- Unsupported-action feedback and extension fallback: specified by BML.
+- Explicit rig capability manifests that drive selection of alternative functionally equivalent actions, with controlled evaluation across heterogeneous rigs: not demonstrated by the sources inspected, but not established as absent.
+
+**Revised conclusion:** the candidate research question is a search hypothesis only. It may be too narrow, may already exist under different terminology, or may be an engineering integration rather than a doctoral contribution. Continue searching adjacent robotics, HCI, animation, social signal processing and accessibility literature before treating it as a viable PhD gap.
