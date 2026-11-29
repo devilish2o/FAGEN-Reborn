@@ -331,3 +331,15 @@ A further prior-art assessment is published at `docs/LLM_BEHAVIOUR_PLANNING_AND_
 - **Personality-conditioned ECA scheduling (2021)** already uses personality-related parameters and a priority scheduler across facial, posture/gesture and gaze behaviours.
 
 **Research consequence:** the broad separation of planning/driving/rendering, agent profiles, history, LLM-based behaviour selection, gaze/gesture coordination and priority scheduling are all established prior art. The remaining candidate must be tested at the level of a formally specified semantic action contract, stable policy/state separation, temporal/conflict constraints and measured cross-rig semantic preservation. No novelty claim is confirmed.
+
+
+## 14. Cross-embodiment semantic facial transfer
+
+The assessment `docs/CROSS_EMBODIMENT_FACIAL_SEMANTICS_PRIOR_ART_v0.1.md` reviews several direct comparators.
+
+- **Zhu & Joslin (2024)** map marker-based motion to anatomy-inspired FACS/muscle parameters and transfer semantic facial expression to human, human-like and nonhuman characters. Their limitations include shared-topology requirements, manually tuned patch scalars and difficulty with highly stylised/animal-like faces.
+- **Choi et al. (2025)** use semantically corresponding local facial patches to transfer expressions from source performance video to stylised 3D characters with different feature proportions.
+- **FreeAvatar (SIGGRAPH Asia 2024)** describes an expression-driven multi-avatar animator mapping expressive semantics to avatar controls and using shared multi-avatar training.
+- **Omens et al. (2026)** calibrate facial rigs and trackers to produce more semantically meaningful controls across different rig frameworks.
+
+**Consequence:** Semantic expression transfer, stylised retargeting, multi-avatar expression models and rig semantic calibration are all established prior art. A potential distinction is the *joint* planning-to-realisation problem: preserving a high-level communicative action selected by an autonomous planner across different rigs, including missing controls and differing expressive ranges. This remains unverified and must be searched against integrated systems.
