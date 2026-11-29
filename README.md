@@ -61,7 +61,7 @@ Python 3, NumPy, SciPy, PyTorch, audio tooling, OpenCV and Blender. Begin with s
 
 ## Preliminary literature
 
-The literature work has progressed from an exploratory synthesis to a pilot competitor analysis with 26 seed records and several focused prior-art assessments. The systematic search, eligibility screening, full-text extraction and formal synthesis are still in progress. No final research gap or novelty claim has been established.
+The literature work has progressed from an exploratory synthesis to a pilot competitor analysis with 34 pilot records and several focused prior-art assessments. The systematic search, eligibility screening, full-text extraction and formal synthesis are still in progress. No final research gap or novelty claim has been established.
 
 ## Contributions
 
@@ -71,3 +71,6 @@ Contributions, issues and research discussion are welcome. Please distinguish ve
 ## Additional prior-art assessment
 
 - `docs/BML_SAIBA_AND_BEHAVIOUR_REALISATION_PRIOR_ART_v0.1.md` — foundational BEAT, SAIBA/FML/BML, SmartBody, Greta and Elckerlyc comparison. It narrows the provisional question to capability-aware alternative realisation that preserves communicative function across rigs. This is not yet a confirmed research gap.
+
+
+The pilot register includes papers, standards and implementation records. Its 34-record count is exploratory only; formal eligibility screening and the included-study count remain zero. The review protocol has been amended through v0.3 to include communicative-function mapping, agent-adaptive expressive realisation and capability-aware alternative realisation.
