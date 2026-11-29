@@ -1,0 +1,252 @@
+# FAGEN Reborn — Systematic Literature Review Protocol and Evidence Matrix
+
+**Protocol version:** 0.1  
+**Date initiated:** 29 November 2026  
+**Status:** Protocol and pilot extraction template; searches and screening are not yet complete  
+**Review type:** Systematic mapping review with a focused evidence synthesis
+
+## 1. Purpose
+
+This review will establish what is already known about autonomous and adaptive nonverbal behaviour in embodied conversational agents, and identify whether the proposed FAGEN Reborn contribution is genuinely distinct and experimentally tractable.
+
+The review is centred on this question:
+
+> How do computational systems select, schedule, adapt and render context-appropriate, temporally coherent nonverbal facial behaviour during interaction, and how is behavioural intent represented and evaluated across different 3D embodiments?
+
+The review will not assume that the proposed research gap is real. It will actively search for systems that may already combine the relevant capabilities and revise the thesis scope if the evidence requires it.
+
+## 2. Review questions
+
+- **SRQ1 — Behavioural autonomy:** How do systems decide which facial, gaze and head behaviours to produce, rather than merely synthesising motion from a supplied signal?
+- **SRQ2 — Context and memory:** What conversational, multimodal, social and historical context is represented, and is any state persistent across turns or sessions?
+- **SRQ3 — Temporal organisation:** How are timing, duration, transitions, co-articulation, turn-taking and longer-term behavioural consistency handled?
+- **SRQ4 — Embodiment:** How are behaviours mapped to different faces, rigs, morphologies and expressive ranges? Is intent represented independently of a particular rig?
+- **SRQ5 — Evaluation:** Which objective and human-centred methods assess appropriateness, coherence, synchronisation, identity consistency, transfer and runtime?
+- **SRQ6 — Reproducibility:** Are implementations, models, datasets, annotations, protocols and licences available for independent verification?
+
+## 3. Scope and eligibility criteria
+
+### Include
+
+A record is eligible if it is a peer-reviewed research article, full conference paper, scholarly survey/review, or a clearly identified influential technical report/preprint, and it addresses at least one of:
+
+1. Autonomous, adaptive, generative or context-aware nonverbal behaviour for embodied agents, virtual humans, conversational agents or digital humans.
+2. Facial expression, gaze, head motion or coordinated nonverbal behaviour in interactive or conversational settings.
+3. Behaviour planning, social signal generation, turn-taking, listener responses or multimodal interaction relevant to facial behaviour.
+4. Speech-driven or performance-driven 3D facial animation when it contributes to a supporting subsystem, temporal model or evaluation baseline.
+5. Facial motion retargeting, semantic/action-unit representations or cross-character transfer, especially across human-like and stylised embodiments.
+6. Evaluation methods, datasets or benchmarks relevant to the above.
+
+### Exclude
+
+- Purely static face recognition, identity recognition or biometric classification with no relevant behaviour-generation or evaluation contribution.
+- Clinical diagnosis, emotion recognition or personality inference without a clear connection to the system's observable behaviour-generation problem.
+- General LLM/agent papers with no meaningful embodied, multimodal or nonverbal behaviour component.
+- Pure rendering, mesh reconstruction or rigging work with no relevant behavioural or retargeting contribution.
+- Posters, abstracts, slides or marketing pages without enough methodological detail to extract evidence (may be retained as leads, not included studies).
+- Duplicate versions of the same study; retain the most complete version and record linked versions.
+- Non-English papers where a reliable full-text translation cannot be assessed, while recording the exclusion transparently.
+
+### Date and language
+
+Search from database inception to **29 November 2026**. English-language full text is the initial practical scope. Older foundational work is eligible; no arbitrary start year will be imposed.
+
+### Study types
+
+Keep empirical studies, datasets, benchmarks, methods papers and surveys distinguishable. A survey is useful for discovery and field mapping, but its cited primary studies must be retrieved and assessed separately wherever possible.
+
+## 4. Information sources
+
+Search the following sources where access permits:
+
+- Scopus and Web of Science Core Collection (institutional access, if available).
+- IEEE Xplore.
+- ACM Digital Library.
+- SpringerLink.
+- ScienceDirect / Elsevier.
+- Wiley Online Library.
+- Google Scholar (supplementary discovery and citation chasing; not treated as a reproducible database export).
+- Semantic Scholar and OpenAlex (supplementary metadata/discovery).
+- Crossref (bibliographic metadata and DOI verification).
+- arXiv (preprints, clearly labelled as non-peer-reviewed unless subsequently published).
+- Relevant proceedings and project pages (for code, datasets and supplementary materials).
+
+Record the actual access date, exact query, filters, result count and export limitations for every source. Database coverage and access may vary; never describe an inaccessible database as searched.
+
+## 5. Search strategy
+
+Use concept blocks and adapt syntax to each database. Preserve the exact executed query in the search log.
+
+### Block A — embodied agents and digital humans
+
+`("virtual human" OR "digital human" OR avatar OR "embodied conversational agent" OR "conversational agent" OR "social agent")`
+
+### Block B — nonverbal facial behaviour
+
+`("nonverbal behavior" OR "non-verbal behaviour" OR "facial behavior" OR "facial behaviour" OR "facial expression" OR gaze OR "eye gaze" OR "head movement" OR "listener response" OR backchannel)`
+
+### Block C — autonomy, adaptation and planning
+
+`(autonomous OR adaptive OR generative OR context-aware OR context-sensitive OR interactive OR planning OR "behaviour generation" OR "behavior generation")`
+
+### Block D — speech and facial motion synthesis
+
+`("speech-driven facial animation" OR "audio-driven facial animation" OR "talking face" OR "3D facial animation" OR "facial motion synthesis" OR "co-speech gesture")`
+
+### Block E — retargeting and embodiment transfer
+
+`("facial retargeting" OR "motion retargeting" OR "cross-character" OR "cross-embodiment" OR "style transfer" OR "stylized character" OR "stylised character" OR "semantic representation" OR "action units")`
+
+### Block F — evaluation
+
+`(evaluation OR benchmark OR metric OR perceptual OR "human evaluation" OR "user study" OR "temporal coherence" OR appropriateness)`
+
+### Initial combined searches
+
+Run several focused searches rather than one excessively restrictive query:
+
+1. A AND B AND C — autonomous/adaptive nonverbal behaviour.
+2. A AND B AND (interaction OR conversational OR social) — interaction behaviour.
+3. D AND (B OR C) — speech/facial synthesis with behaviour or context.
+4. E AND (facial OR behaviour OR character) — retargeting and embodiment.
+5. A AND (B OR D) AND F — evaluation.
+6. (gaze OR backchannel OR "listener response") AND (generation OR planning) AND (agent OR conversational) — narrower social signals.
+
+Search syntax must be adapted per platform; retain the exact version used. Do not require every concept block in every query, because that can hide relevant work using different terminology.
+
+## 6. Screening procedure
+
+1. Export or record all retrieved records with source, query and search date.
+2. Deduplicate using DOI, title, authors and year; manually inspect near-duplicates.
+3. Screen title and abstract against the eligibility criteria.
+4. Retrieve full text for potentially eligible studies.
+5. Screen full text and record one primary exclusion reason for each excluded full-text study.
+6. Use backward reference-list checking and forward citation searching on key surveys, benchmarks and highly relevant studies.
+7. Add discovered records to the log with their discovery route; do not silently mix citation-chased records with database results.
+8. Maintain counts at each stage so a PRISMA-style flow diagram can be produced. Do not report PRISMA compliance unless the procedure and records support it.
+
+For reliability, a second reviewer should independently screen a sample (ideally all full-text records and a meaningful sample of titles/abstracts) when a supervisor or collaborator is available. If this is not possible, the thesis must state that screening was conducted by one reviewer and describe safeguards such as explicit criteria, recorded decisions and an audit trail.
+
+## 7. Evidence extraction fields
+
+Each included study receives one row in the evidence matrix. Extract only what the paper supports; use **NR** (not reported), **Unclear**, or **Not applicable** rather than guessing.
+
+| Field | What to record |
+|---|---|
+| Study ID | Stable identifier, e.g. FR-0001 |
+| Full citation | Authors, year, exact title, venue, volume/pages/article number |
+| DOI / canonical URL | Verified DOI or stable publisher/project URL |
+| Publication status | Peer-reviewed, preprint, technical report, thesis, other |
+| Study type | Method, dataset, benchmark, user study, survey, system |
+| Research objective | Authors' stated problem |
+| Embodiment | 2D/3D, human-like/stylised/nonhuman, single/multiple |
+| Behaviour channels | Face, eyes/gaze, head, speech, gesture, other |
+| Input modalities | Audio, text, video, sensors, interaction events, state |
+| Behaviour decision | Scripted, rule-based, reactive, context-aware, learned planner, hybrid |
+| Context | Turn-taking, dialogue act, task, social role, affect labels, environment, etc. |
+| Memory/state | None, within-sequence, across turns, persistent sessions; details |
+| Temporal model | Frame/sequence/turn/session; timing, duration, transition constraints |
+| Representation | FAP, blendshape, AU, landmarks, mesh, latent, semantic controls, other |
+| Embodiment mapping | Rig-specific, retargeted, shared semantic layer, multiple rigs |
+| Dataset | Name, size/splits if reported, licence/access, participant/annotation details |
+| Baselines | Exact compared methods |
+| Evaluation | Objective metrics, human study, protocol, sample size |
+| Main findings | Findings actually reported, with relevant table/figure/section pointers |
+| Limitations | Authors' stated limitations and reviewer-noted limitations separately |
+| Code/model availability | Exact URL and access status checked |
+| Reproducibility | Data/code/configuration availability and missing details |
+| Relevance to FAGEN | Direct, supporting, peripheral; explain why |
+| Evidence strength | High, medium, low with explicit rationale |
+| Notes / verification | Metadata checks, uncertainty, follow-up needed |
+
+## 8. Evidence appraisal
+
+Do not reduce study quality to a single score. Appraise dimensions separately:
+
+- **Methodological clarity:** Is the task, input, output and method clearly specified?
+- **Evaluation validity:** Do the measures actually test the authors' claims?
+- **Baseline adequacy:** Are comparisons fair and reasonably current?
+- **Data suitability:** Are dataset provenance, splits, annotations and limitations described?
+- **Reproducibility:** Are code, models, data, settings and protocols accessible?
+- **Generalisability:** Are multiple contexts, identities, characters or embodiments tested?
+- **Human evidence:** If subjective claims are made, is the participant sample and procedure adequate and reported?
+
+Use High / Medium / Low / Unclear per dimension, with a short justification. A technically strong method paper may still have limited ecological validity; a user study may have strong perception evidence but limited reproducibility.
+
+## 9. Specific comparison framework for integrated systems
+
+For each highly relevant system, explicitly code whether it supports:
+
+- multimodal conversational context;
+- turn-taking and speaker/listener roles;
+- facial expression, gaze and head behaviour jointly;
+- behaviour selection/planning rather than only motion synthesis;
+- persistent or interaction-history state;
+- stable, configurable behavioural identity;
+- temporal constraints and transition management;
+- shared semantic representation independent of a target rig;
+- transfer across photorealistic and stylised embodiments;
+- separate evaluation of decision quality and animation fidelity;
+- real-time operation;
+- open code, models and reproducible evaluation.
+
+Use Yes / Partial / No / Unclear and cite the exact paper section, figure, table or supplementary source. This comparison is central to testing the candidate research gap.
+
+## 10. Synthesis plan
+
+1. Descriptive mapping: publication year, venue, study type, behaviour channels, modalities, embodiments and datasets.
+2. Method synthesis: rules, state machines, probabilistic models, neural sequence models, generative models and hybrid planners.
+3. Context/memory synthesis: what information is used, how long it persists and how it changes decisions.
+4. Temporal synthesis: planning horizons, timing, transition handling and coherence measures.
+5. Embodiment synthesis: representations, retargeting assumptions and evidence of intent preservation.
+6. Evaluation synthesis: objective/perceptual measures, human-study design and reproducibility.
+7. Gap analysis: identify combinations that are genuinely underexplored, supported by the included evidence and counterexamples.
+8. Research-design implications: revise RQs, hypotheses, baselines and scope based on the evidence.
+
+Do not conduct a meta-analysis unless studies report sufficiently comparable outcomes and methods. Narrative synthesis and evidence mapping are expected to be more appropriate initially.
+
+## 11. Search log template
+
+| Search ID | Source/database | Date | Exact query | Filters | Results | Exported | Notes |
+|---|---|---|---|---|---:|---|---|
+| S-0001 | Pending | Pending | Pending | None recorded | NR | No | Pilot search not yet executed |
+
+## 12. Screening log template
+
+| Record ID | Citation / title | Discovery source | DOI | Title/abstract decision | Full-text decision | Exclusion reason | Reviewer | Notes |
+|---|---|---|---|---|---|---|---|---|
+| R-0001 | Pending | Pending | Pending | Pending | Pending | — | Pending | Template row |
+
+## 13. Evidence matrix status
+
+No study should be marked as fully extracted until the full text has been inspected. The exploratory review in `LITERATURE_REVIEW_AND_GAP_ANALYSIS_v0.1.md` is a discovery map, not a substitute for this process.
+
+The first pilot batch should validate the search terms and extraction fields across:
+- recent surveys of generative nonverbal facial behaviour;
+- integrated embodied conversational-agent systems;
+- speech-driven 3D facial animation benchmarks;
+- semantic and cross-character facial retargeting;
+- datasets combining facial expression, gaze and head movement.
+
+After the pilot, revise the protocol transparently, record the version change and then conduct the main search. The final thesis should report the actual databases searched, dates, exact queries, record counts, screening decisions, limitations and deviations from this protocol.
+
+## 14. Research integrity and interpretation safeguards
+
+- A paper's use of the word *autonomous* does not establish autonomy under FAGEN Reborn's operational definition. Inspect what decisions the system actually makes.
+- Speech-to-face synthesis is not automatically conversational behaviour planning.
+- Emotion or personality labels are annotations or observer perceptions, not ground truth about an individual's internal state.
+- Do not infer user traits or sensitive attributes from facial behaviour.
+- Distinguish authors' claims, measured results and this reviewer's interpretation.
+- Verify bibliographic metadata against publisher or DOI records before citing in the thesis.
+- Respect dataset licences, consent restrictions, institutional ethics requirements and participant privacy.
+- Never present search counts, included-study counts, effect sizes or experimental outcomes until they have been recorded and verified.
+
+## 15. Immediate next actions
+
+1. Run and log a small pilot search across accessible scholarly sources.
+2. Retrieve and screen the key primary studies identified by the exploratory review.
+3. Extract the first 10–15 full-text studies to test the matrix.
+4. Refine the categories and protocol based on observed literature.
+5. Only then expand to the full evidence set and assess the candidate research gap.
+
+**Current conclusion:** the protocol is prepared; the systematic search, screening and evidence extraction remain outstanding.
