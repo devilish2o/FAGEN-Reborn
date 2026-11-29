@@ -251,3 +251,23 @@ The comparison identifies substantial prior art for multimodal real-time listeni
 **Evidence limitations:** no supplementary/code audit completed; ReNeLiB full paper not yet extracted; Greta full text not yet retrieved. The inspected studies are not all formally screened under the review protocol. No systematic-review inclusion decisions or PRISMA counts are claimed.
 
 **Current status:** 12 seed records registered; 6 competitor studies comparatively assessed; 0 formal eligibility decisions; 0 completed supplementary/code audits; database-complete search still outstanding.
+
+
+### SEED-0013 — GLARE: Generating Listening Heads with Appropriate Reactions (2026 preprint)
+
+**Citation:** Liao, Z., Suh, Y., Ouyang, Y., Lee, Y.-L., Tsai, Y.-H. & Yin, Z. (2026). "GLARE: Generating Listening Heads with Appropriate Reactions." arXiv:2609.40317.  
+**URL:** https://arxiv.org/abs/2609.40317  
+**Status:** arXiv preprint posted 30 September 2026; peer-reviewed publication status not established in this assessment.  
+**Relevance:** Critical direct competitor for reaction-aware listener-head generation, event-level annotations, temporal reaction evaluation and human evaluation.
+
+**Full-text observations:** Curates 107,149 paired speaker-audio/listener-video samples (~147 hours) from RealTalk and Seamless Interaction, with 64,557 reaction instances in six categories: nodding, head shaking, smiling, laughing, frowning and surprised. Proposes an audio-driven flow-matching transformer with prosody conditioning and temporal reaction loss. Inputs include speaker audio, audio-derived emotion/prosody, listener reference/identity context and previous audio/motion context. Metrics include R-F1, R-tIoU, R-ATD and R-FID. Human evaluation samples 100 generated videos and 165 reaction events, rated by 23 participants for naturalness, contextual appropriateness and timing plausibility.
+
+**Important annotation qualification:** the reaction detector generates dense framewise labels from visual cues, followed by manual verification. These annotations are not equivalent to 64,557 independently hand-labelled judgements of communicative intent. The evaluation also compares predictions to reference events although the authors acknowledge that multiple reactions can be valid.
+
+**Threat to novelty:** very high for claims that event-level reaction labels, reaction timing/type generation, reaction-specific evaluation or human assessment of reaction appropriateness are absent.
+
+**Potential distinction to test:** explicit stable agent configuration vs transient interaction state; long-horizon interaction memory; broader coordination of gaze, blink, facial expression, head pose and turn-management actions; semantic action selection among multiple plausible responses; and intent-preserving transfer across heterogeneous photorealistic/stylised rigs. These are not confirmed gaps.
+
+**Feasibility:** reported training uses 4× NVIDIA L40S GPUs, 650 epochs, 512×512 video, batch size 256. It is an important comparator, not an appropriate wholesale reproduction target for the initial personal-compute prototype.
+
+**Source and full assessment:** https://arxiv.org/abs/2609.40317 ; `docs/GLARE_2026_PRIOR_ART_ASSESSMENT_v0.1.md`. Full arXiv text and appendices inspected; code audit, independent data/licence verification and peer-review status check remain outstanding.
