@@ -271,3 +271,42 @@ The comparison identifies substantial prior art for multimodal real-time listeni
 **Feasibility:** reported training uses 4× NVIDIA L40S GPUs, 650 epochs, 512×512 video, batch size 256. It is an important comparator, not an appropriate wholesale reproduction target for the initial personal-compute prototype.
 
 **Source and full assessment:** https://arxiv.org/abs/2609.40317 ; `docs/GLARE_2026_PRIOR_ART_ASSESSMENT_v0.1.md`. Full arXiv text and appendices inspected; code audit, independent data/licence verification and peer-review status check remain outstanding.
+
+
+### SEED-0014 — ARIG: Autoregressive Interactive Head Generation for Real-time Conversations (ICCV 2025)
+
+**Citation:** Guo, Y., Liu, X., Zhen, C., Yan, P. & Wei, X. (2025). "ARIG: Autoregressive Interactive Head Generation for Real-time Conversations." ICCV 2025, 12956–12965.  
+**Source:** https://openaccess.thecvf.com/content/ICCV2025/papers/Guo_ARIG_Autoregressive_Interactive_Head_Generation_for_Real-time_Conversations_ICCV_2025_paper.pdf  
+**Status:** Peer-reviewed conference paper; main paper inspected.
+
+**Demonstrated:** Frame-wise continuous autoregressive interactive head generation; dual-track user/agent and dual-modal audio/visual motion inputs; an Interactive Behaviour Understanding module with short-range summarisation and long-range context cache; a Conversation States Understanding module for speaking/listening, interruptions, feedback, waiting and thinking pauses; progressive motion prediction conditioned on context, state, audio and previous motion. Reports 31 FPS inference and trains on more than 200 hours of data with conversational-state annotations.
+
+**Threat to novelty:** Very high for context-aware, state-aware, real-time conversational head generation and temporal continuity. This is a direct systems-level competitor.
+
+**Potential distinction to test:** Explicit, user-configurable stable behavioural policy separated from transient conversational state; transparent semantic action scheduling; and intent-preserving adaptation across heterogeneous photorealistic/stylised rigs. These are not confirmed omissions.
+
+### SEED-0015 — INFP: Audio-Driven Interactive Head Generation in Dyadic Conversations (CVPR 2025)
+
+**Citation:** Zhu, Y., Zhang, L., Rong, Z., Hu, T., Liang, S. & Ge, Z. (2025). "INFP: Audio-Driven Interactive Head Generation in Dyadic Conversations." CVPR 2025, 10667–10677. DOI: https://doi.org/10.1109/CVPR52734.2025.00997.  
+**Source:** https://openaccess.thecvf.com/content/CVPR2025/papers/Zhu_INFP_Audio-Driven_Interactive_Head_Generation_in_Dyadic_Conversations_CVPR_2025_paper.pdf  
+**Status:** Peer-reviewed conference paper; main paper inspected.
+
+**Demonstrated:** Unified generation of speaking and listening head behaviours without explicit role switching; dual-track audio from agent and partner; appearance-independent motion latent representation; interactive motion guider with learnable memory banks; temporal continuity using the previous 10 motion frames; multi-turn dyadic data and a reported >200-hour DyConv dataset; real-time and person-generic generation.
+
+**Threat to novelty:** Very high for unified speaker/listener generation, learned motion memory and appearance-independent facial/head motion representation.
+
+**Potential distinction to test:** Explicit behavioural policy/state separate from motion memory, and semantic communicative-intent preservation across different rig systems and stylised embodiments. Not a confirmed gap.
+
+### SEED-0016 — Learning to Listen: Modeling Non-Deterministic Dyadic Facial Motion (CVPR 2022)
+
+**Citation:** Ng, E., Joo, H., Hu, L., Li, H., Darrell, T., Kanazawa, A. & Ginosar, S. (2022). "Learning to Listen: Modeling Non-Deterministic Dyadic Facial Motion." CVPR 2022, 20395–20405.  
+**Source:** https://openaccess.thecvf.com/content/CVPR2022/papers/Ng_Learning_To_Listen_Modeling_Non-Deterministic_Dyadic_Facial_Motion_CVPR_2022_paper.pdf  
+**Status:** Peer-reviewed conference paper; main paper inspected.
+
+**Demonstrated:** Multimodal speaker input (facial motion and audio), motion-audio cross-attention, VQ-VAE listener-motion representation, autoregressive generation of multiple plausible listener motion sequences, long-horizon motion generation with reduced drift, a 72-hour in-the-wild dyadic dataset and human-observer evaluation.
+
+**Threat to novelty:** High for multimodal listener response, non-deterministic motion generation and long-horizon autoregressive listener motion.
+
+**Potential distinction to test:** Explicit communicative action selection under persistent agent policy and semantic cross-embodiment adaptation rather than implicit sampling of a listener-motion distribution.
+
+**Further analysis:** `docs/DYADIC_INTERACTIVE_GENERATION_PRIOR_ART_v0.1.md`.
