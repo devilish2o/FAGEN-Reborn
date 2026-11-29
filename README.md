@@ -38,6 +38,7 @@ Autonomy is defined operationally: selecting, scheduling and adapting observable
 
 - `docs/doctoral-proposal-v0.1.md` — research proposal and methodology.
 - `docs/CONTEXT_TRANSFER.md` — project state and decisions for continuity.
+- `docs/LITERATURE_REVIEW_AND_GAP_ANALYSIS_v0.1.md` — preliminary literature synthesis, candidate research gap, refined questions and experimental implications.
 - `CHANGELOG.md` — dated project history.
 - `research/` — future literature review, datasets and experiments.
 - `src/` — future implementation.
@@ -60,7 +61,7 @@ Python 3, NumPy, SciPy, PyTorch, audio tooling, OpenCV and Blender. Begin with s
 
 ## Preliminary literature
 
-See the references in the doctoral proposal. The initial bibliography is a starting point, not a completed systematic review.
+See `docs/LITERATURE_REVIEW_AND_GAP_ANALYSIS_v0.1.md` for the first structured synthesis and candidate research gap. This is an exploratory scoping review, not a completed systematic review; novelty remains provisional.
 
 ## Contributions
 
