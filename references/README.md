@@ -6,14 +6,14 @@
 
 ## Files
 
-- [BibTeX bibliography](fagen_reborn_references.bib) — 33 unique bibliographic works, with source links and research notes.
-- [CSV reference register](fagen_reborn_references.csv) — all 34 seed IDs, preserving the duplicated Choi et al. record so its metadata discrepancy remains visible.
+- [BibTeX bibliography](fagen_reborn_references.bib) — 34 unique bibliographic works, with source links and research notes.
+- [CSV reference register](fagen_reborn_references.csv) — all 35 seed IDs, preserving the duplicated Choi et al. record so its metadata discrepancy remains visible.
 - [Pilot search log and annotated seed register](../docs/PILOT_SEARCH_LOG_AND_SEED_STUDIES_v0.1.md) — full provenance, observations, implications and outstanding checks.
 
 ## Reference accounting
 
-- **34 seed IDs** are transcribed in the pilot register.
-- **33 unique DOI/title-level works** are represented in the deduplicated BibTeX bibliography.
+- **35 seed IDs** are transcribed in the pilot register.
+- **34 unique DOI/title-level works** are represented in the deduplicated BibTeX bibliography.
 - SEED-0005 and SEED-0022 point to the same DOI (10.1111/cgf.15263) and title, but list 2024 and 2025 respectively. Both rows are retained in the CSV for traceability and combined into one BibTeX entry pending publisher-metadata verification.
 - RESOURCE-0001 is the Neural Face Skinning implementation/reproducibility audit, not a separate scientific publication; it is documented in the pilot Markdown register but not counted as a bibliography entry.
 
@@ -30,3 +30,8 @@ Some entries have incomplete author lists, venue details, publication years or p
 3. Resolve the Choi et al. 2024/2025 discrepancy before citing it.
 4. Record later peer-reviewed versions of preprints without deleting their original discovery history.
 5. Keep formal screening decisions and exclusion reasons in a separate review log.
+
+
+## Latest prior-art assessment
+
+See [Capability-Constrained Facial Realisation: Prior-Art Assessment](../docs/CAPABILITY_CONSTRAINED_FACIAL_REALISATION_PRIOR_ART_v0.1.md). The broad ideas of modality substitution and generic abstract-to-embodiment mapping are established prior art; the narrower facial-rig capability and functional-fidelity question remains unconfirmed.
