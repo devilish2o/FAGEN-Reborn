@@ -343,3 +343,12 @@ The assessment `docs/CROSS_EMBODIMENT_FACIAL_SEMANTICS_PRIOR_ART_v0.1.md` review
 - **Omens et al. (2026)** calibrate facial rigs and trackers to produce more semantically meaningful controls across different rig frameworks.
 
 **Consequence:** Semantic expression transfer, stylised retargeting, multi-avatar expression models and rig semantic calibration are all established prior art. A potential distinction is the *joint* planning-to-realisation problem: preserving a high-level communicative action selected by an autonomous planner across different rigs, including missing controls and differing expressive ranges. This remains unverified and must be searched against integrated systems.
+
+
+## 15. Additional cross-embodiment systems: NFS and blendshape retargeting
+
+- **Neural Face Skinning (Eurographics 2025)** directly retargets expression between different face meshes, including stylised examples, using global identity/expression codes and per-vertex skinning weights. Its project page reports temporal jitter, no head/neck motion and reduced performance outside the training shape distribution. The public repository is incomplete in the inspected state, with several TODOs for inference, evaluation, data preparation and checkpoints.
+- **Lee et al. (2025)** predict 51 Apple ARKit blendshape coefficients from 3D facial deformation features, with FLAME experiments and claimed avatar transfer where compatible blendshapes are available. They report 66 FPS on an RTX 4090.
+- These works further weaken broad claims around mesh-agnostic expression transfer or portable blendshape-level output. They do not, based on inspected material, establish autonomous communicative action selection or a general action-level policy that adapts when a rig lacks a control. That distinction remains a hypothesis, not a confirmed gap.
+
+See `docs/CROSS_EMBODIMENT_FACIAL_SEMANTICS_PRIOR_ART_v0.1.md` and SEED-0025/0026 in the pilot register.
