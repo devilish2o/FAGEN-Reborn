@@ -122,3 +122,17 @@ Added SEED-0025/0026: Neural Face Skinning (Eurographics 2025) and Lee et al. (2
 The review protocol was amended to v0.2 with BML/SAIBA/FML/SmartBody terminology, action-to-control mapping, rig capability, graceful degradation and temporal stability fields. This was an amendment prompted by pilot evidence, not a completed database search.
 
 Pilot register count is now 26. Formal screening and included-study count remain zero. The current research question must not be stated as "mesh-agnostic semantic facial transfer"; that is already established. The narrower possible question is whether communicative action intent can be explicitly mapped and gracefully degraded across rigs with unequal action vocabularies and expressive ranges, within an autonomous conversational agent. Novelty remains unconfirmed.
+
+
+## BML / SAIBA and behaviour-realisation milestone (2026-11-29)
+
+Published `docs/BML_SAIBA_AND_BEHAVIOUR_REALISATION_PRIOR_ART_v0.1.md` and added SEED-0027 to SEED-0031 (BML/SAIBA, BEAT, SmartBody, Greta and Elckerlyc) to the pilot register. Pilot register now contains 31 records; this is not a formal included-study count.
+
+Key correction to the novelty hypothesis:
+- SAIBA already separates intent planning, behaviour planning and realisation.
+- BML already specifies unsupported-behaviour feedback and extension fallback. The latter is fallback from an unsupported description extension to a core description, not proof of communicative-intent-preserving alternative-action selection.
+- SmartBody's official documentation already lists online retargeting and runtime behaviour transfer.
+- Elckerlyc already addresses flexible real-time multimodal plan modification.
+- Greta 2.0's public repository documents a 2025 hybrid SAIBA/neural pipeline with LLM, turn-management and facial-expression components.
+
+The candidate gap is therefore narrowed to capability-aware selection and validation of alternative realisations that preserve a communicative function when a target avatar lacks the required controls or expressive range. This is a research hypothesis only. It must be tested against code-level behaviour lexicons, retargeting implementations, social-signal ontologies and adjacent robotics/HCI/animation literature. No novelty is established.
