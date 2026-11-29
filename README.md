@@ -8,7 +8,7 @@ FAGEN Reborn is a proposed doctoral research programme building on the author's 
 
 The original 2002 mémoire, *MPEG-4 Facial Animation Generator — Programming Extension in VC++*, is already publicly available:
 
-- [Original mémoire — My Mémoire.doc](https://github.com/devilish2o/FAGEN-Reborn)
+- Original mémoire: the user confirms that a public copy already exists. Its exact file URL/path has not yet been independently identified, so it is not linked here pending verification.
 
 It documents a programming extension to the existing FAGen software. It does **not** claim invention of MPEG-4 facial animation, FAPs, PCA, FAGen, or the underlying animation engine. The historical work and its collaborators/institutional context must be credited accurately.
 
