@@ -1,7 +1,7 @@
 # FAGEN Reborn — Systematic Literature Review Protocol and Evidence Matrix
 
-**Protocol version:** 0.1  
-**Date initiated:** 29 November 2026  
+**Protocol version:** 0.2 (amendment to v0.1)  
+**Date initiated:** 29 November 2026  \n**Amendment date:** 29 November 2026  
 **Status:** Protocol and pilot extraction template; searches and screening are not yet complete  
 **Review type:** Systematic mapping review with a focused evidence synthesis
 
@@ -250,3 +250,32 @@ After the pilot, revise the protocol transparently, record the version change an
 5. Only then expand to the full evidence set and assess the candidate research gap.
 
 **Current conclusion:** the protocol is prepared; the systematic search, screening and evidence extraction remain outstanding.
+
+
+## 16. Protocol amendment v0.2 — additional terminology and search coverage
+
+The pilot identified an under-covered terminology area: established behaviour description/markup and animation scheduling systems. Future searches must include **Behavior Markup Language (BML)**, **SmartBody**, **SAIBA**, **FML (Function Markup Language)**, **realizer**, **behaviour scheduler**, **facial action units**, **blendshape semantics**, **rig mapping**, **semantic retargeting**, **mesh-agnostic facial animation**, and **cross-character expression transfer**. These terms are added to the strategy to reduce the risk of missing older ECA/animation work that does not use modern "LLM planner" terminology.
+
+### Additional query families (execute and log separately)
+
+- **Q7 — Behaviour representation and scheduling:** ("Behavior Markup Language" OR BML OR SAIBA OR "Function Markup Language" OR FML OR SmartBody) AND (facial OR gaze OR gesture OR scheduler OR realizer OR "nonverbal behavior").
+- **Q8 — Semantic action-to-rig mapping:** ("facial action unit" OR FACS OR blendshape OR "facial control") AND (semantic OR mapping OR retargeting OR calibration) AND (avatar OR character OR rig).
+- **Q9 — Mesh-agnostic and stylised retargeting:** ("mesh-agnostic" OR "appearance agnostic" OR "stylized character" OR "stylised character" OR "nonhuman character") AND ("facial expression" OR "facial motion") AND (retargeting OR cloning OR transfer).
+- **Q10 — Integrated agent-to-animation pipeline:** (conversational OR social OR embodied OR digital human) AND (planner OR planning OR policy OR "action selection") AND (facial OR gaze OR head) AND (avatar OR character OR animation).
+
+Do not combine all four query families into one query. Run each against each accessible database, adapt field syntax, record filters and result counts, and export records. Search-engine discovery results remain supplementary.
+
+### New extraction fields (add to matrix)
+
+- **Action ontology:** named action vocabulary and whether actions are communicative/functional or purely kinematic.
+- **Action-to-control mapping:** explicit mapping from action semantics to rig parameters, rules, learned mapping or manual authoring.
+- **Rig capability model:** whether missing controls, range limits, incompatible controls and action substitutions are represented.
+- **Graceful degradation:** whether the system preserves intent when a target rig cannot express the full action.
+- **Behaviour description standard:** BML/FML/other formal language or proprietary representation.
+- **Temporal jitter and stability:** whether jitter, latency, transitions and long-horizon drift are measured separately.
+
+### Amendment rationale
+
+The additional seed papers show that mesh-agnostic expression cloning and avatar-independent blendshape prediction are established. The review must therefore inspect not just whether a representation is semantic or portable, but whether it encodes *communicative function*, how that function is realised on rigs with unequal expressive capabilities, and how degradation is detected and evaluated.
+
+**Status after amendment:** This is a protocol amendment, not a completed database search. Search execution, exports, deduplication and formal screening are still outstanding.
