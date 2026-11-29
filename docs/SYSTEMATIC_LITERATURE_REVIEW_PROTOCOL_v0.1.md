@@ -310,3 +310,33 @@ These additions respond to prior-art evidence from BodyChat, EVA and AsapRealize
 - Cross-embodiment validation: whether the same intended function is tested on rigs with deliberately different capabilities.
 
 Protocol version 0.3 remains a living protocol. Record every later amendment and preserve the original search dates and exact queries.
+
+
+## Protocol amendment v0.4 — modality availability, resource conflicts and alternative realisation (29 November 2026)
+
+The full text of Axelsson, Buschmeier & Skantze (2022) adds an important prior-art constraint. Their review describes a multimodal feedback lexicon whose rules combine core behaviours with optional behaviours in other modalities and account for which modality is available. It further describes selecting a feedback signal that does not rely on facial cues when the face channel is occupied by a higher-priority behaviour. Kipp et al. (2010) describe abstract gaze behaviour that may be realised through eyes, head, upper body or whole-body movement. These are direct counterexamples to broad claims about modality substitution or abstract behaviour-to-embodiment mapping.
+
+### Additional search families
+
+- **Q15 — Modality availability and resource conflicts:** ("modality available" OR "modality availability" OR "modality conflict" OR "channel conflict" OR "resource conflict") AND (feedback OR "behavior generation" OR "behaviour generation" OR "embodied agent").
+- **Q16 — Alternative signal / behaviour realisation:** ("alternative signal" OR "alternative behavior" OR "alternative behaviour" OR "signal substitution" OR "behavior lexicon" OR "behaviour lexicon") AND (communicative OR feedback OR avatar OR agent).
+- **Q17 — Realisation under embodiment constraints:** ("behavior realization" OR "behaviour realisation" OR "behavior realizer" OR "behaviour realiser") AND (capability OR constraint OR unavailable OR unsupported OR rig OR embodiment).
+- **Q18 — Facial control feasibility and functional preservation:** ("facial rig" OR blendshape OR "facial action unit" OR "facial control") AND (capability OR feasibility OR constraint OR "functional equivalence" OR communicative OR semantics).
+
+### Additional extraction fields
+
+- **Channel availability:** Are modalities represented as available/unavailable, busy/occupied, degraded, or merely assumed present?
+- **Resource contention:** Can concurrent actions compete for the same channel/control? Is priority or arbitration defined?
+- **Alternative signal selection:** Are alternatives manually specified, rule-selected, optimised or learned?
+- **Embodiment-specific capability:** Are actual controls and ranges represented per rig, including dependencies and unsupported controls?
+- **Semantic fidelity:** Is communicative function preserved by alternative realisation, and how is that tested?
+- **Failure behaviour:** Does the system drop, clamp, delay, replace or re-plan an infeasible action?
+- **Evidence level:** Is the mechanism a conceptual proposal, implemented system, or experimentally validated method?
+
+### Updated interpretation
+
+Do not frame the candidate gap as "choosing another modality when one is unavailable." That mechanism is established prior art. The review should now test a narrower technical problem: **capability-constrained selection among facial realisations on heterogeneous rigs, with explicit modelling of control availability/range/dependencies and empirical measurement of whether the intended communicative function survives.**
+
+Even this narrower problem is not yet confirmed as novel. Search results from robotics on capability-based planning are methodological analogues, not evidence of a facial-animation contribution. Formal novelty assessment requires primary-source and implementation-level inspection.
+
+**Status:** Protocol amendment only. Q15–Q18 have been added but not yet executed as systematic database searches.
