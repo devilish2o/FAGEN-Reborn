@@ -74,3 +74,8 @@ Added `references/fagen_reborn_references.bib` and `references/fagen_reborn_refe
 ## Literature-review update — capability-aware realisation (2026-11-29)
 
 Added SEED-0035 (Kipp et al., IVA 2010) after full-text inspection. Expanded SEED-0006 with full-text findings from Axelsson et al. (2022). Added protocol amendment v0.4 (Q15–Q18) to search modality availability, channel conflicts, alternative signal selection and capability-constrained facial realisation. Published a focused prior-art assessment that withdraws broad novelty claims for modality substitution and generic semantic-to-embodiment mapping. The candidate gap remains provisional.
+
+
+## Critical prior-art discovery — Bevacqua (2009) (2026-11-29)
+
+Added SEED-0036 after retrieving and inspecting the full doctoral thesis. The thesis already demonstrates communicative-function-driven multimodal listener planning, per-agent modality preferences, alternative signal-combination selection, modality-conflict resolution, BML, MPEG-4 FAP/BAP output and Greta/AIBO cross-embodiment adaptation. AIBO's limited facial expressivity is addressed with an ad hoc mapping (e.g. smile to tail wag, ear movement and lights). This withdraws broad claims around autonomous multimodal planning and cross-embodiment substitution. The only remaining candidate is automated/generalised capability modelling and empirical function preservation for heterogeneous facial rigs, still unconfirmed.
