@@ -1,0 +1,127 @@
+# FAGEN Reborn — Capability-Constrained Facial Realisation: Prior-Art Assessment v0.1
+
+**Date:** 29 November 2026  
+**Status:** Targeted full-text assessment; exploratory, not a completed systematic review.  
+**Purpose:** Reassess the candidate novelty around alternative realisation when an embodiment cannot express a preferred behaviour.
+
+## 1. Executive finding
+
+The broad proposition that an embodied agent should select an alternative signal when a modality is unavailable or occupied is **not novel**.
+
+Two important prior-art findings directly constrain the proposal:
+
+1. Axelsson, Buschmeier and Skantze (2022) review a multimodal feedback lexicon in which rules specify core behaviours, allow additional behaviours in other modalities, and account for which modality is available. They explicitly describe avoiding facial feedback when the face modality is occupied by a higher-priority behaviour, selecting a signal that does not rely on facial cues instead.
+2. Kipp et al. (2010) describe abstract BML behaviours and a realisation-planning layer that maps them to executable presentation. Their example of gaze is explicitly independent of whether it is realised by eye movement, head turn, upper-body movement or whole-body repositioning.
+
+Therefore, FAGEN Reborn must not claim novelty for selecting another modality when a channel is unavailable or occupied; representing communicative behaviour abstractly and realising it on a concrete embodiment; mapping a gaze intent to different physical channels; or multimodal feedback lexicons and behaviour scheduling in general.
+
+## 2. Evidence inspected
+
+### 2.1 Axelsson, Buschmeier & Skantze (2022)
+
+**Citation:** Axelsson, A. A., Buschmeier, H. & Skantze, G. (2022). “Modeling Feedback in Interaction With Conversational Agents—A Review.” Frontiers in Computer Science, 4. DOI: https://doi.org/10.3389/fcomp.2022.744574
+
+**Evidence:** Full publisher text inspected, particularly Sections 3.4–3.6.
+
+The review describes Bevacqua's multimodal feedback lexicon: a rule captures core behaviours for a feedback function; additional behaviours on other modalities may be added; the model accounts for which modality is currently available; and if the face modality is already occupied by a higher-priority behaviour, the system should choose feedback that does not rely on facial cues.
+
+The review also reports that signals can be synonymous or polysemous: multiple signal forms may express a similar function, while one form may be interpreted in different ways. Replacing one signal with another therefore cannot be assumed to preserve communicative meaning without evidence.
+
+The authors identify the choice of feedback function and form as less understood than timing, and call for stronger integration with language understanding, dialogue state and dialogue management.
+
+**Interpretation:** Direct counterexample to broad modality-availability and alternative-feedback novelty claims. The inspected sections do not establish a general per-rig facial capability model or a quantitative optimisation method for choosing among facial-control configurations.
+
+### 2.2 Kipp et al. (2010)
+
+**Citation:** Kipp, M., Heloir, A., Schröder, M. & Gebhard, P. (2010). “Realizing Multimodal Behavior: Closing the gap between behavior planning and embodied agent presentation.” Proceedings of IVA 2010, 57–63.
+
+**Evidence:** Full paper PDF inspected.
+
+The paper distinguishes abstract BML behaviour specifications from executable presentation scripts. It describes a realisation-planning stage, behaviour lexicons, timing-constraint solving and a concrete presentation layer. Its gaze example explicitly permits different physical realisations: eyes, head, upper body or whole-body repositioning.
+
+**Interpretation:** Direct counterexample to claims that abstract behaviour representations and embodiment-specific alternative realisation are new. Further code-level inspection is needed to determine whether the implementation models control capabilities and constraints declaratively or relies on manually authored mappings.
+
+### 2.3 Capability-based planning in robotics
+
+Buehler and Pagnucco (AAAI 2014), “A Framework for Task Planning in Heterogeneous Multi Robot Systems based on Robot Capabilities,” provides an adjacent methodological precedent for platform-independent capability models used in planning across heterogeneous robots.
+
+This is not direct facial-animation prior art. It demonstrates that capability-aware planning is an established general AI/robotics concept, so a thesis cannot claim capability-aware planning in the abstract as new. The contribution, if any, must be specific to facial behaviour, communicative semantics, constraints and validated realisation.
+
+## 3. Revised candidate research question
+
+> Can a facial behaviour realiser select feasible, embodiment-specific alternatives for a specified communicative function across heterogeneous facial rigs, while maintaining measurable communicative-function fidelity and temporal coherence?
+
+This is a **question to investigate**, not a novelty claim.
+
+Potential technical elements to test:
+1. A per-rig capability descriptor covering available controls, semantic meaning, ranges, dependencies, conflicts, update rate and known limitations.
+2. A repertoire of candidate facial realisations linked to a communicative function, not merely to an emotion label or animation clip.
+3. A feasibility evaluator that checks whether a candidate can be expressed on a target rig.
+4. A selection method that balances functional fidelity, perceptual clarity, naturalness, identity/style constraints and temporal cost.
+5. A monitor that detects unavailable controls, saturation, conflicts and failed realisation.
+6. A validation protocol that tests whether observers infer the intended communicative function across rigs with deliberately different capabilities.
+
+Do not assume these elements are novel individually. Their combination and evaluation must be compared against prior systems and primary implementations.
+
+## 4. Distinctions that must be maintained
+
+| Concept | Established prior art | Potential remaining question |
+|---|---|---|
+| Modality availability | Bevacqua feedback lexicon, as described by Axelsson et al. (2022) | Does availability include detailed per-rig facial control capability and dependencies? |
+| Channel conflict | Review describes face channel occupied by higher-priority behaviour | Are facial-control conflicts and range saturation modelled beyond modality-level arbitration? |
+| Abstract behaviour to embodiment | BML/SAIBA and Kipp et al. (2010) | Is there a general declarative facial capability model and automated selection among feasible alternatives? |
+| Alternative physical realisation | Gaze through eyes, head, upper body or whole body in Kipp et al. | What is distinctive about facial-specific alternatives across rigs with different expressive affordances? |
+| Semantic preservation | Communicative function and signal meaning are studied; signal forms may be ambiguous | Can functional equivalence be operationalised and measured across heterogeneous facial embodiments? |
+| Capability-based planning | Established in robotics | Does the facial domain require a new representation, objective or evaluation method? |
+
+## 5. What would constitute a meaningful contribution?
+
+A credible contribution would need to go beyond a lookup table that maps an unavailable control to a substitute.
+
+A stronger hypothesis is a capability-constrained facial realisation model with:
+- a machine-readable representation of rig capabilities and constraints;
+- candidate realisations semantically linked to communicative functions;
+- automatic feasibility checking and selection;
+- explicit handling of partial capability, saturation, conflicts and missing controls;
+- a measurable functional-fidelity objective;
+- temporal and identity/style constraints;
+- comparative evaluation against fixed mappings, simple fallback rules and rig-specific authored baselines.
+
+The key empirical test is not whether the animation can be rendered. It is whether people interpret the alternative realisation as communicating the intended function, and whether that interpretation remains stable across substantially different rigs.
+
+## 6. Required experiments if the gap survives
+
+1. **Capability-profile construction:** Create several target rigs with controlled differences in available controls, range, coupling and expressive resolution. Document descriptors and calibration.
+2. **Function/repertoire definition:** Select a small, defensible set of conversational functions (e.g. acknowledgement, uncertainty, turn-yielding, clarification initiation). Avoid claiming universal emotional ground truth.
+3. **Baseline comparison:** Compare direct mapping, clamp/drop behaviour, hand-authored fallback, and capability-aware selection.
+4. **Feasibility metrics:** Measure unsupported-control requests, constraint violations, saturation, fallback frequency, latency and runtime cost.
+5. **Temporal metrics:** Measure transition discontinuity, jitter, overlap/conflict and completion within timing constraints.
+6. **Human evaluation:** Test intended-function recognition, ambiguity, appropriateness and naturalness across rigs. Use a preregistered protocol and appropriate ethics review.
+7. **Cross-embodiment analysis:** Hold the communicative function constant while varying rig capabilities, then test whether function recognition remains stable.
+8. **Ablations:** Remove capability descriptors, functional-fidelity scoring, conflict handling and temporal constraints one at a time.
+
+The experimental design must separate planner correctness from animation fidelity and rendering quality.
+
+## 7. Limitations and open questions
+
+- Bevacqua's primary 2009 source has not yet been retrieved; the current evidence is the 2022 review's account.
+- Kipp et al. (2010) has been inspected at full-text level, but its code and behaviour lexicon implementation have not been audited.
+- EVA, Greta, SmartBody, AsapRealizer and newer semantic retargeting systems still require targeted implementation-level comparison.
+- Robotics capability-planning literature is adjacent and cannot establish a gap in facial animation.
+- No systematic database search has yet been completed for the new Q15–Q18 query families.
+- No formal included-study count, PRISMA flow or final novelty conclusion is available.
+
+## 8. Immediate next work
+
+1. Retrieve Bevacqua (2009) and the primary studies behind its multimodal feedback lexicon.
+2. Inspect EVA's full text and implementation for agent-conditioned composition and alternative realisation.
+3. Audit Greta, SmartBody and AsapRealizer for how unsupported controls, occupied channels and embodiment limitations are handled.
+4. Search Q15–Q18 across scholarly databases and record exact queries and result counts.
+5. Expand the competitor matrix to distinguish modality availability, channel occupancy, rig capability, control feasibility and functional-fidelity evaluation.
+6. Only after this work, decide whether the narrowed candidate is doctoral-level novelty or an engineering integration.
+
+## References
+
+- Axelsson, A. A., Buschmeier, H. & Skantze, G. (2022). “Modeling Feedback in Interaction With Conversational Agents—A Review.” Frontiers in Computer Science, 4. https://doi.org/10.3389/fcomp.2022.744574
+- Kipp, M., Heloir, A., Schröder, M. & Gebhard, P. (2010). “Realizing Multimodal Behavior: Closing the gap between behavior planning and embodied agent presentation.” Proceedings of IVA 2010, 57–63. https://www.dfki.de/fileadmin/user_upload/import/5213_kipp_etal2010.pdf
+- Buehler, J. & Pagnucco, M. (2014). “A Framework for Task Planning in Heterogeneous Multi Robot Systems based on Robot Capabilities.” Proceedings of AAAI 2014. https://cdn.aaai.org/ojs/9056/9056-13-12584-1-2-20201228.pdf
