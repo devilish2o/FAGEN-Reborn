@@ -136,3 +136,13 @@ Key correction to the novelty hypothesis:
 - Greta 2.0's public repository documents a 2025 hybrid SAIBA/neural pipeline with LLM, turn-management and facial-expression components.
 
 The candidate gap is therefore narrowed to capability-aware selection and validation of alternative realisations that preserve a communicative function when a target avatar lacks the required controls or expressive range. This is a research hypothesis only. It must be tested against code-level behaviour lexicons, retargeting implementations, social-signal ontologies and adjacent robotics/HCI/animation literature. No novelty is established.
+
+
+## Additional search correction (2026-11-29): communicative function and expressive adaptation
+
+Added SEED-0032 to SEED-0034:
+- BodyChat (1999) already separates conversational phenomena from communicative behaviours and maps functions such as feedback and turn-yielding to combinations of visible signals.
+- EVA framework (2014) describes agent-dependent expressive dimensions and even variations in behaviour composition, conditioned by agent features, personality and communicative function. Publisher abstract only; full-text inspection remains outstanding.
+- AsapRealizer documentation describes face bindings from abstract lexemes to different face units, including MPEG-4 and morphs.
+
+This materially weakens the simplistic novelty proposition of function-to-signal mapping, agent-adaptive expression and abstract-to-rig face mapping. The only remaining question is whether explicit target-rig capability models drive selection of alternative functionally equivalent actions, and whether this is experimentally evaluated across heterogeneous rigs. It may already exist under different terminology or may not constitute sufficient doctoral novelty. No gap is established. Pilot register now contains 34 records, not formal included studies.
