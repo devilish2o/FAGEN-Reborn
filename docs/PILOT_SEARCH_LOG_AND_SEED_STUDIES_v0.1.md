@@ -441,7 +441,7 @@ These are targeted scholarly web-discovery queries used to identify additional c
 
 **Verification note:** The publisher page reports online publication on 1 December 2025, despite the article being listed in the 2025 volume. Preserve the publisher's online-first date and issue metadata accurately.
 
-### SEED-0027 — Neural Face Skinning code and reproducibility audit lead
+### RESOURCE-0001 — Neural Face Skinning code and reproducibility audit lead
 
 This is a linked implementation record for SEED-0025 rather than a separate scientific study.
 
