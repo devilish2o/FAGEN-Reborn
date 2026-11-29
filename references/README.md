@@ -6,14 +6,14 @@
 
 ## Files
 
-- [BibTeX bibliography](fagen_reborn_references.bib) — 34 unique bibliographic works, with source links and research notes.
-- [CSV reference register](fagen_reborn_references.csv) — all 35 seed IDs, preserving the duplicated Choi et al. record so its metadata discrepancy remains visible.
+- [BibTeX bibliography](fagen_reborn_references.bib) — 35 unique bibliographic works, with source links and research notes.
+- [CSV reference register](fagen_reborn_references.csv) — all 36 seed IDs, preserving the duplicated Choi et al. record so its metadata discrepancy remains visible.
 - [Pilot search log and annotated seed register](../docs/PILOT_SEARCH_LOG_AND_SEED_STUDIES_v0.1.md) — full provenance, observations, implications and outstanding checks.
 
 ## Reference accounting
 
-- **35 seed IDs** are transcribed in the pilot register.
-- **34 unique DOI/title-level works** are represented in the deduplicated BibTeX bibliography.
+- **36 seed IDs** are transcribed in the pilot register.
+- **35 unique DOI/title-level works** are represented in the deduplicated BibTeX bibliography.
 - SEED-0005 and SEED-0022 point to the same DOI (10.1111/cgf.15263) and title, but list 2024 and 2025 respectively. Both rows are retained in the CSV for traceability and combined into one BibTeX entry pending publisher-metadata verification.
 - RESOURCE-0001 is the Neural Face Skinning implementation/reproducibility audit, not a separate scientific publication; it is documented in the pilot Markdown register but not counted as a bibliography entry.
 
@@ -35,3 +35,8 @@ Some entries have incomplete author lists, venue details, publication years or p
 ## Latest prior-art assessment
 
 See [Capability-Constrained Facial Realisation: Prior-Art Assessment](../docs/CAPABILITY_CONSTRAINED_FACIAL_REALISATION_PRIOR_ART_v0.1.md). The broad ideas of modality substitution and generic abstract-to-embodiment mapping are established prior art; the narrower facial-rig capability and functional-fidelity question remains unconfirmed.
+
+
+## Critical competitor added
+
+SEED-0036 records Bevacqua's 2009 doctoral thesis. It is a major direct competitor: communicative-function planning, per-agent modality preferences, alternative signal-combination selection, modality conflict resolution, BML/FAP/BAP realisation and Greta/AIBO cross-embodiment mapping are all described. Its AIBO mapping is ad hoc, which leaves only a narrow, unconfirmed question around automated/generalised capability modelling and empirical facial-function preservation across heterogeneous rigs.
