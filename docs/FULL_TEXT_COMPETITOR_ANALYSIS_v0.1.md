@@ -367,3 +367,16 @@ The foundational comparison must include BEAT (2001), SAIBA/BML (2006), SmartBod
 | Elckerlyc | Flexible, incrementally modifiable multimodal plans with timing/naturalness constraints | Does not establish cross-embodiment semantic substitution from inspected evidence |
 
 Do not claim novelty for modular ECA architecture, context-aware nonverbal generation, BML scheduling, unsupported-behaviour feedback, generic character retargeting, behaviour transfer, flexible scheduling or LLM integration. Candidate question remains capability-aware alternative realisation with measured preservation of communicative function. The current evidence is insufficient to claim that this has not been done.
+
+
+### Additional foundational and adaptive-realisation competitors
+
+BodyChat (Cassell & Vilhjálmsson, 1999) already models conversational phenomena separately from communicative behaviours and maps a function to multiple visible signals. EVA (Mlakar et al., 2014; abstract-level evidence only in this pass) describes adapting expressive dimensions and even behaviour composition to agent features, personality and communicative function. AsapRealizer documentation describes face-lexeme bindings to MPEG-4 and morph controls.
+
+These systems mean the project must not claim novelty for:
+- representing communicative functions separately from signals;
+- mapping a communicative function to a combination of gaze/head/face behaviours;
+- varying expressive dimensions or composition according to agent characteristics;
+- abstract face lexeme mappings to different facial control systems.
+
+The unresolved question is much narrower: explicit target-rig capability modelling that drives selection among alternative realisations while preserving a specified communicative function, evaluated across heterogeneous rigs. Evidence is insufficient to claim absence. EVA full text, BodyChat implementation details, AsapRealizer code and adjacent-domain literature remain to be reviewed.
