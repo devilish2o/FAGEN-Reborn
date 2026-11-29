@@ -47,6 +47,10 @@ Legend: **Y** = explicitly demonstrated/described; **P** = partial or narrower a
 | INFP (CVPR 2025) | Y: dual-track agent and partner audio | Unified speaking/listening head motion and interactive feedback | P: appearance-independent motion latent; person-generic portrait conditioning | Y: learnable motion memory banks and previous 10 generated frames | Y: real-time generation claimed | P: person-generic portrait/video; stylised rig transfer not established | Main paper inspected; supplement/code and licence audit outstanding |
 | ARIG (ICCV 2025) | Y: dual-track audio and visual motion | Unified frame-wise interactive head generation | NR: explicit stable agent policy not identified | Y: long-range context cache and previous motion | Y: 31 FPS reported | P: head motion coefficients and optical-flow rendering; cross-rig semantic transfer not demonstrated | Main paper inspected; supplement/code audit outstanding |
 | Learning to Listen (CVPR 2022) | Y: speaker facial motion and speech audio | Non-deterministic autoregressive listener facial motion | NR | Y: autoregressive long-horizon motion; manifold intended to prevent drift | U | P: 3D facial motion with optional photorealistic rendering | Main paper inspected; code/data audit outstanding |
+| AgentAvatar (2023 preprint) | P: instruction, environment, agent profile/persona, dialogue history | LLM-planned facial motion descriptions | Y: agent profile/persona | Y: conversation history explicitly used as memory | U | P: task-agnostic text-to-motion driver; photorealistic renderer | Main arXiv text and project page inspected; code audit outstanding |
+| Social Agent (SIGGRAPH Asia 2025) | Y: dyadic audio, transcripts, scene context, previous motion descriptions and visual pose descriptions | LLM-directed gaze, gesture synchrony, nodding, spatial relations + dyadic motion | P: character settings/relationship and scene configuration | Y: previous-round motion/context and continuous feedback | P: round-based generation; low-latency real-time not established in inspected sections | P: full-body dyadic motion and MetaHuman facial animation; stylised facial rig transfer not demonstrated | Main paper inspected; code/supplementary audit outstanding |
+| GenECA (Interspeech 2025) | Y: audio, video, facial/gaze/posture and paralinguistic features | Dialogue, gestures, backchannels, facial animation and lip sync | P: developer-configurable dialogue policies and avatar | Y: conversation history included in LLM prompt | Y: real-time framework described | P: Unity rigged avatar/blendshapes; cross-rig semantic transfer not demonstrated | Main paper inspected; code audit outstanding |
+| Personality ECA scheduler (2021) | P: real-time user sensing including gesture/position | Facial, posture/gesture and gaze behaviour commands | Y: personality-related parameters | U | Y: real-time interaction system | P: animation engine with multimodal controls | Selected paper text/abstract inspected; full methodological extraction outstanding |
 
 **Important:** "NR" means not identified in the inspected material. It does not mean the original authors did not implement the capability.
 
@@ -315,3 +319,15 @@ A targeted extension beyond listener-only generation is documented in `docs/DYAD
 - **Learning to Listen (CVPR 2022)** already generates multiple plausible listener motions autoregressively from multimodal speaker input and reports long-horizon generation without motion drift.
 
 **Research consequence:** The candidate thesis must distinguish state estimation and motion synthesis from an explicit, inspectable behavioural policy/planner that selects communicative actions under stable agent configuration and maps their semantic intent across heterogeneous embodiments. This remains unproven as a gap.
+
+
+## 13. LLM planning, agent profiles and behaviour scheduling
+
+A further prior-art assessment is published at `docs/LLM_BEHAVIOUR_PLANNING_AND_PERSONALITY_PRIOR_ART_v0.1.md`.
+
+- **AgentAvatar (2023 preprint)** explicitly separates LLM planning, task-agnostic driving and rendering; takes instruction, environment and agent profile/persona; and explicitly permits conversation history to be appended as agent memory.
+- **Social Agent (SIGGRAPH Asia 2025)** uses an LLM-based Director/Dynamic Controller to plan dyadic gaze, gesture synchrony, nodding and spatial relations, integrates decisions and maps them to low-level motion constraints with a feedback loop.
+- **GenECA (Interspeech 2025)** combines real-time multimodal sensing, conversation history, LLM dialogue management, LLM gesture selection, facial/backchannel animation and Unity rendering.
+- **Personality-conditioned ECA scheduling (2021)** already uses personality-related parameters and a priority scheduler across facial, posture/gesture and gaze behaviours.
+
+**Research consequence:** the broad separation of planning/driving/rendering, agent profiles, history, LLM-based behaviour selection, gaze/gesture coordination and priority scheduling are all established prior art. The remaining candidate must be tested at the level of a formally specified semantic action contract, stable policy/state separation, temporal/conflict constraints and measured cross-rig semantic preservation. No novelty claim is confirmed.
