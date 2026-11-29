@@ -352,3 +352,18 @@ The assessment `docs/CROSS_EMBODIMENT_FACIAL_SEMANTICS_PRIOR_ART_v0.1.md` review
 - These works further weaken broad claims around mesh-agnostic expression transfer or portable blendshape-level output. They do not, based on inspected material, establish autonomous communicative action selection or a general action-level policy that adapts when a rig lacks a control. That distinction remains a hypothesis, not a confirmed gap.
 
 See `docs/CROSS_EMBODIMENT_FACIAL_SEMANTICS_PRIOR_ART_v0.1.md` and SEED-0025/0026 in the pilot register.
+
+
+## BML / SAIBA / realiser comparison update (29 November 2026)
+
+The foundational comparison must include BEAT (2001), SAIBA/BML (2006), SmartBody (2008), Greta (2009; current 2025 update) and Elckerlyc. See `docs/BML_SAIBA_AND_BEHAVIOUR_REALISATION_PRIOR_ART_v0.1.md` for the detailed assessment.
+
+| System / standard | Established capability relevant to FAGEN Reborn | Remaining question |
+|---|---|---|
+| BEAT | Linguistic/contextual nonverbal generation; integration with personality/style/scene constraints | No evidence here of capability-aware cross-rig semantic substitution |
+| SAIBA / FML / BML | Explicit intent → behaviour planning → realisation separation; timing, feedback, unsupported-behaviour warnings and extension fallback | Does not define communicative intent-preserving substitution across target rigs |
+| SmartBody | BML realisation, scheduling, online retargeting, runtime behaviour transfer | Does transfer use explicit action semantics and target capability constraints? |
+| Greta | Modular socio-emotional ECA; 2025 hybrid SAIBA/neural, LLM, turn-management and facial-expression pipeline | Does its lexicon/realiser perform validated semantic substitution for missing target controls? |
+| Elckerlyc | Flexible, incrementally modifiable multimodal plans with timing/naturalness constraints | Does not establish cross-embodiment semantic substitution from inspected evidence |
+
+Do not claim novelty for modular ECA architecture, context-aware nonverbal generation, BML scheduling, unsupported-behaviour feedback, generic character retargeting, behaviour transfer, flexible scheduling or LLM integration. Candidate question remains capability-aware alternative realisation with measured preservation of communicative function. The current evidence is insufficient to claim that this has not been done.
