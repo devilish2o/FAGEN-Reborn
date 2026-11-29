@@ -568,3 +568,8 @@ Detailed synthesis: `docs/BML_SAIBA_AND_BEHAVIOUR_REALISATION_PRIOR_ART_v0.1.md`
 ### Consequence
 
 The pilot register now contains **34 records** (papers, standards and implementation records). This is not a count of formally included peer-reviewed studies. Formal screening and PRISMA counts remain unavailable. The focused assessment is in `docs/BML_SAIBA_AND_BEHAVIOUR_REALISATION_PRIOR_ART_v0.1.md`.
+
+
+## Reference register clarification
+
+The reference library is published in `references/`. There are 34 seed IDs but 33 unique DOI/title-level works because SEED-0005 and SEED-0022 identify the same Choi et al. paper (DOI 10.1111/cgf.15263) with conflicting 2024/2025 year metadata. Both discovery records are retained for traceability. The Neural Face Skinning code audit is RESOURCE-0001, not a separate seed publication.
