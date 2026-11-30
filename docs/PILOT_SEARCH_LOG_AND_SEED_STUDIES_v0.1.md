@@ -1,7 +1,7 @@
 # FAGEN Reborn — Pilot Search Log and Seed-Study Register
 
 **Version:** 0.1  
-**Date:** 29 November 2026  
+**Date:** 30 November 2026  
 **Status:** Exploratory web-discovery pilot only; not database-complete, not screened to full-text eligibility, and not a completed evidence matrix.
 
 ## 1. Important status statement
@@ -595,3 +595,110 @@ The reference library is published in `references/`. There are 34 seed IDs but 3
 **Full-text observations (29 November 2026):** The thesis defines a backchannel lexicon and a Listener Intent Planner. Its agent baseline encodes per-modality preference (face, head, gaze, gesture, torso) and expressive parameters; a dynamicline combines baseline and current communicative intention. The behaviour planner enumerates signal combinations, rejects combinations that violate mandatory signals or logic rules, ranks the remaining combinations using modality preference, and emits BML. The realiser synchronises behaviours and resolves conflicts among signals using the same modality. The system is SAIBA-compliant and outputs MPEG-4 FAP/BAP animation for Greta. It is also connected to an AIBO robot: the same BML-level signal is mapped to robot mechanics, with an explicit example in which a requested smile is represented by tail wagging, ear movement and lights because AIBO has limited facial expressivity. The thesis describes this AIBO mapping as ad hoc.  
 **Implication:** This is a very strong counterexample to broad claims of autonomous communicative behaviour planning, agent-specific modality preferences, multimodal alternative selection, modality conflict resolution, or transfer of communicative signals to a differently embodied platform with limited facial expression. The only potentially defensible remaining distinction is whether FAGEN Reborn can automate and generalise the capability model and mapping process for heterogeneous facial rigs, rather than relying on hand-authored signal rules and ad hoc embodiment mappings, and whether it can empirically validate function preservation across many rigs. This distinction remains unproven.  
 **Outstanding:** Inspect the complete backchannel lexicon, selection rules, source code and AIBO mapping; determine whether the ad hoc mapping is exhaustive or extensible; compare the 2009 implementation with current Greta, BML and retargeting systems; inspect the thesis's perception experiments and limitations.  
+
+
+## 11. Modern interactive-agent prior-art discovery (30 November 2026)
+
+### Search log additions
+
+| Search ID | Source | Date | Executed query | Purpose | Outcome |
+|---|---|---|---|---|---|
+| P-0020 | Scholarly web discovery and primary project pages | 2026-11-30 | 2025 2026 conversational embodied agent nonverbal behavior planning long-term interaction memory temporal coherence facial expression turn-taking Greta 2.0 | Find modern integrated interactive-agent competitors | Identified Greta 2.0/2.1, Social Agent, GenECA, SCORE, MindFlow and Echo as close competitors; several primary full texts inspected. |
+| P-0021 | Scholarly web discovery and proceedings | 2026-11-30 | 2024 2025 2026 virtual agent behavioural identity personality consistency nonverbal facial behaviour across repeated interactions avatar user study | Test whether persistent persona and cross-session behavioural consistency are open research gaps | Identified Sonlu et al. (2021), RealAct (2021), joint personality-emotion framework (2025), earlier global-coherence work and a 2026 identity-continuity thesis. |
+| P-0022 | Scholarly web discovery and primary papers | 2026-11-30 | uncertainty calibration abstention embodied conversational agent nonverbal behavior generation facial expression planning ambiguous multimodal input | Test uncertainty-aware behaviour as a possible contribution | Identified RUTH (2007), UIST 2024 nonverbal uncertainty generation and additional work on uncertainty communication. This is not a novel direction by itself. |
+
+### SEED-0037 — Greta 2.0: Social Interactive Agent system, optimized for neural network integration
+
+**Citation:** Saga, T., Galland, L., Younsi, N. & Pelachaud, C. (2025). *Proceedings of the 25th ACM International Conference on Intelligent Virtual Agents*. DOI: https://doi.org/10.1145/3717511.3747082.  
+**Evidence:** Abstract and current public repository README inspected.  
+**Finding:** Greta 2.0 integrates SAIBA and neural frame-by-frame behaviour generation, ASR, LLM, VAP turn management, VAD backchannels and MODIFF-8 facial expression generation. Current repository documentation describes Greta 2.1 with Sam VAP and MODIFF VQ-VAE continuous facial dynamics.  
+**Implication:** Hybrid symbolic/neural conversational behaviour, LLM integration, turn-taking and neural facial generation are not novel as a general architecture.  
+**Outstanding:** Full paper and current Greta 2.1 runtime audit.
+
+### SEED-0038 — Social Agent: Mastering Dyadic Nonverbal Behavior Generation via Conversational LLM Agents
+
+**Citation:** Zhang, Z. et al. (2025). *SIGGRAPH Asia 2025 Conference Papers*. DOI: https://doi.org/10.1145/3757377.3763879. https://arxiv.org/abs/2510.04637  
+**Evidence:** Full arXiv text and project page inspected.  
+**Finding:** LLM Director reasons about conversational phases and social intentions, controls a dual-person diffusion generator, and periodically observes interlocutors to infer intentions and update nonverbal behaviour in a feedback loop.  
+**Implication:** LLM-guided social behaviour planning and continuous multimodal feedback are established.  
+**Outstanding:** Code release status and full reproduction audit.
+
+### SEED-0039 — MindFlow: Harmonizing Cognitive Semantics and Acoustic Dynamics for Facial Animation Generation in Dyadic Conversations
+
+**Citation:** Chen, H. et al. (2026). ECCV 2026; arXiv:2606.27779. https://arxiv.org/abs/2606.27779  
+**Evidence:** Full arXiv text inspected; project page identified.  
+**Finding:** Chunk-level audio semantics, a streaming Chain-of-State that aggregates historical chunks for temporal consistency, and high-frequency audio-conditioned facial motion with speaking/listening-aware gating.  
+**Implication:** Context-aware evolving facial state and temporally coherent streaming facial animation are not safe novelty claims.  
+**Outstanding:** Verify final proceedings metadata, code/data and compute.
+
+### SEED-0040 — How Does a Virtual Agent Decide Where to Look? Symbolic Cognitive Reasoning for Embodied Head Rotation
+
+**Citation:** Hwang, J. et al. (2025). *SIGGRAPH Asia 2025 Conference Papers*. DOI: https://doi.org/10.1145/3757377.3763849. https://arxiv.org/abs/2508.08930  
+**Evidence:** Full arXiv text inspected.  
+**Finding:** SCORE derives cognitive drivers from a VR study, uses VLM/LLM reasoning for time-stamped head-pose plans, retains bounded context memory and validates planned actions online.  
+**Implication:** Cognitive context-aware head planning, memory and online validation are established.  
+**Outstanding:** Supplementary, code and evaluation audit.
+
+### SEED-0041 — GenECA: A General-Purpose Framework for Real-Time Adaptive Multimodal Embodied Conversational Agents
+
+**Citation:** Patapati, S., Tatineni, A. & Srinivasan, T. (2025). *Interspeech 2025*, pp. 3541–3542. https://www.isca-archive.org/interspeech_2025/patapati25_interspeech.pdf  
+**Evidence:** Full paper and ISCA archive page inspected.  
+**Finding:** Multimodal audio/video sensing, dialogue history, LLM dialogue management and real-time synchronized speech, gestures and backchannel facial animation.  
+**Implication:** A general context-aware real-time multimodal ECA framework is already explicitly proposed.  
+**Outstanding:** Implementation, data, baselines and user-study audit.
+
+### SEED-0042 — Echo: Enhancing Conversational Behavior Generation via Hierarchical Semantic Comprehension with Large Language Models
+
+**Citation:** Xue, H., Fan, Y., Wang, X. & Wu, Z. (2025). *SIGGRAPH Asia 2025 Conference Papers*. DOI: https://doi.org/10.1145/3757377.3763998.  
+**Evidence:** Bibliographic and venue records inspected; full paper not retrieved.  
+**Finding:** Close LLM-based hierarchical semantic conversational behaviour-generation competitor.  
+**Implication:** No novelty claim around hierarchical LLM semantic comprehension until full comparison is complete.  
+**Outstanding:** Retrieve full text, inspect method, datasets, baselines, evaluation and code.
+
+### SEED-0043 — A Joint Personality-Emotion Framework for Personality-Consistent Conversational Agents
+
+**Citation:** Kovacevic, N., Holz, C., Gross, M. & Wampfler, R. (2025). *Proceedings of the 25th ACM International Conference on Intelligent Virtual Agents*, Article 12, pp. 1–9. DOI: https://doi.org/10.1145/3717511.3747070.  
+**Evidence:** Publisher full text inspected.  
+**Finding:** P-GEM warps valence-arousal emotion space using personality traits to modulate emotion trajectories over time; reports a measurable personality-consistency/emotion-adherence trade-off.  
+**Implication:** Personality-consistent emotional trajectories in conversational agents are already directly addressed.  
+**Outstanding:** Inspect supplementary and human-perception validation; determine whether the model drives nonverbal facial behaviour.
+
+### SEED-0044 — Natural Expression of a Machine Learning Model's Uncertainty Through Verbal and Non-Verbal Behavior of Intelligent Virtual Agents
+
+**Citation:** Schmidt, S., Rolff, T., Voigt, H., Offe, M. & Steinicke, F. (2024). *UIST 2024*, Article 130, pp. 1–15. DOI: https://doi.org/10.1145/3654777.3676454.  
+**Evidence:** Abstract and bibliographic metadata inspected; full paper not retrieved.  
+**Finding:** Collects and annotates verbal/nonverbal uncertainty cues, transfers them to virtual-agent videos, and trains a model to generate uncertainty behaviour.  
+**Implication:** Nonverbal uncertainty communication and learned uncertainty expression are not novel.  
+**Outstanding:** Full-paper inspection of cues, datasets, model and evaluation.
+
+### SEED-0045 — Understanding RUTH: Creating Believable Behaviors for a Virtual Human under Uncertainty
+
+**Citation:** Oh, I. & Stone, M. (2007). In *Digital Human Modeling*, pp. 443–452. DOI: https://doi.org/10.1007/978-3-540-73321-8_51.  
+**Evidence:** Full paper PDF and proceedings metadata located; detailed evaluation extraction pending.  
+**Finding:** Implements facial/nonverbal cues for different levels of uncertainty on the RUTH ECA and evaluates human recognition of uncertainty levels.  
+**Implication:** Uncertainty expression through facial/nonverbal behaviour predates current LLM systems.  
+**Outstanding:** Extract full signal inventory, annotations, experimental design and limitations.
+
+### SEED-0046 — One soul, many forms: the impact of identity continuity on rapport, emotional connectedness, and credibility in virtual agents
+
+**Citation:** Jin, Y. (2026). Master's thesis, University of Canterbury. DOI: https://doi.org/10.26021/16462.  
+**Evidence:** Institutional abstract and metadata inspected; full thesis not inspected.  
+**Finding:** A between-subjects VR study with 26 participants compares continuity of one agent identity across changing forms with discontinuous identities, reporting higher rapport, emotional connectedness and credibility for identity continuity.  
+**Implication:** Cross-embodiment identity continuity is an existing research topic; any new contribution must isolate a genuinely unaddressed nonverbal-behaviour layer.  
+**Outstanding:** Read the full thesis and determine whether facial/head behaviour continuity was measured.
+
+### SEED-0047 — A Conversational Agent Framework with Multi-modal Personality Expression
+
+**Citation:** Sonlu, S., Güdükbay, U. & Durupinar, F. (2021). *ACM Transactions on Graphics*, 40(1), Article 7. DOI: https://doi.org/10.1145/3439795.  
+**Evidence:** Institutional/publisher abstract inspected.  
+**Finding:** Multimodal personality expression using OCEAN traits, including facial expression, body movement and verbal behaviour.  
+**Implication:** Personality-conditioned facial/body expression and multimodal personality representation are established.  
+**Outstanding:** Full-paper review, control architecture and temporal consistency evaluation.
+
+## 12. Updated pilot accounting and interpretation
+
+The CSV now contains 47 seed IDs (SEED-0001 through SEED-0047, with one duplicated DOI/title record retained for traceability). The deduplicated BibTeX file contains 46 bibliographic works. These remain pilot seed records, not formally screened included studies.
+
+The modern search materially weakens the broad proposal. Context-aware LLM planning, continuous feedback, memory/state, temporal facial generation, adaptive user profiles, personality consistency, uncertainty expression and cross-embodiment identity continuity all have direct prior art.
+
+**Current decision:** Do not claim novelty for the combined integrated framework. Keep the doctoral proposal provisional. A problem-first pivot is required, and the possible longitudinal nonverbal identity-continuity direction remains only a hypothesis pending full-text review and systematic database searches.
