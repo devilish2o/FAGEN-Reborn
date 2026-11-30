@@ -739,3 +739,113 @@ The modern search materially weakens the broad proposal. Context-aware LLM plann
 **Implication:** Greta 2.1 already implements real-time interlocutor-conditioned facial response and a separate reactive turn-taking module. The inspected MODIFF facial pipeline does not yet establish semantic dialogue-act-conditioned facial planning because the dialog-act input is a zero placeholder. This limitation is a comparison target, not proof of a new gap.
 
 **Outstanding:** Build/run Greta, inspect model training data and evaluation, verify the actual dialog-act conditioning path and compare with MindFlow/Echo. No reproduction was attempted.
+
+
+## 13. Full-duplex avatar and benchmark prior-art search (30 November 2026)
+
+### Search log additions
+
+| Search ID | Source | Date | Query | Purpose | Outcome |
+|---|---|---|---|---|---|
+| P-0023 | Scholarly web discovery, arXiv and CVF proceedings | 2026-11-30 | 2026 full duplex avatar nonverbal cues during user speaking listener facial animation real-time 3D avatar | Identify full-duplex avatar generation competitors | Identified Moshi-Face, BASE, EmbodiedHead, FacePlex, Avatar Forcing, EvolvingAvatar and AV-Flow. |
+| P-0024 | Benchmark and dataset discovery | 2026-11-30 | benchmark full duplex vision speech capabilities conversational agents nonverbal dynamics facial behavior generation | Identify evaluation resources | Identified VideoFDB, Seamless Interaction, TurnBench and GENEA Challenge evaluation resources. |
+
+### SEED-0048 — VideoFDB: Evaluating Full-Duplex Vision-Speech Capabilities in Conversational Agents
+
+**Citation:** Mazumdar, A. et al. (2026). arXiv:2605.30256. https://arxiv.org/abs/2605.30256  
+**Evidence:** NVIDIA project page, arXiv abstract and dataset card inspected.  
+**Finding:** 237 expert-annotated dyadic clips, 11 conversational dynamics, separate perception/generation taxonomy, 0–5 rubrics and timing metrics.  
+**Implication:** Full-duplex audiovisual conversational evaluation is already benchmarked.  
+**Outstanding:** Dataset access is gated; inspect licence, data protocol and evaluation space.
+
+### SEED-0049 — FacePlex: Full-Duplex Joint Speech-Facial Motion Generation for Conversational Avatars
+
+**Citation:** Lim, H. et al. (2026). arXiv:2606.30145. https://arxiv.org/abs/2606.30145  
+**Evidence:** Project page and arXiv metadata/abstract inspected.  
+**Finding:** Joint streaming speech/facial generation, anticipatory articulation, SemReact dataset aligning dialogue context/reaction semantics/facial motion, and semantic behaviour router for speaking/listening; reports 122 ms latency.  
+**Implication:** Semantic nonverbal routing during full-duplex avatar interaction is direct prior art.  
+**Outstanding:** Project page lists code/data as TBD; full-text and reproducibility audit.
+
+### SEED-0050 — Integrating Facial Generation into Full-Duplex Spoken Dialogue Systems (Moshi-Face)
+
+**Citation:** Jiang, J., Ohashi, A. & Higashinaka, R. (2026). arXiv:2606.21970. https://arxiv.org/abs/2606.21970  
+**Evidence:** arXiv abstract inspected.  
+**Finding:** VQ-VAE 3D face codec plus Face Transformer, jointly processing user audio/facial input and generating synchronized speech/facial motion in real time.  
+**Implication:** Full-duplex speech-plus-3D-face generation is established.  
+**Outstanding:** Full-text, code, dataset and evaluation audit.
+
+### SEED-0051 — Avatar Forcing: Real-Time Interactive Head Avatar Generation for Natural Conversation
+
+**Citation:** Ki, T. et al. (2026). CVPR 2026, pp. 18074–18084. https://openaccess.thecvf.com/content/CVPR2026/html/Ki_Avatar_Forcing_Real-Time_Interactive_Head_Avatar_Generation_for_Natural_Conversation_CVPR_2026_paper.html  
+**Evidence:** CVPR paper and official GitHub README inspected.  
+**Finding:** Real-time user audio/motion-conditioned head-avatar motion, diffusion forcing, preference optimization, ~500 ms reported latency.  
+**Implementation caveat:** Public repo offers minimal inference; its README explicitly excludes live conversation demos. Model weights are external and reported real-time configuration uses H100 14 GB.  
+**Implication:** Interactive head-avatar reaction to verbal/nonverbal user cues is established.  
+**Outstanding:** Build/run, licence, model and compute audit.
+
+### SEED-0052 — EvolvingAvatar: Interactive 3D Head Generation That Adapts as Conversations Unfold
+
+**Citation:** Chen, J. et al. (2026). arXiv:2609.35616. https://arxiv.org/abs/2609.35616  
+**Evidence:** Project page and arXiv abstract inspected.  
+**Finding:** Causal test-time adaptation from user face video and dyadic audio, persistent fast weights, transient jaw adaptation, and 455.95-hour InterHead-Bench.  
+**Implication:** Within-conversation adaptation and speaking/listening motion are established.  
+**Outstanding:** Code/data release not confirmed; full paper and benchmark protocol review.
+
+### SEED-0053 — BASE: A Backend-Agnostic Streaming Embodiment Layer for Full-Duplex Conversational Avatars
+
+**Citation:** Yang, C., Jiang, J. & Liao, S. (2026). arXiv:2611.30388. https://arxiv.org/abs/2611.30388  
+**Evidence:** arXiv abstract inspected; paper posted 23 November 2026.  
+**Finding:** Backend-agnostic audio-driven embodiment layer for speaking/listening/idling/barge-in/proactive turns; streaming body gesture inference via sliding windows and drift-aware history perturbation.  
+**Scope limitation:** Body motion only; user semantic content is not read.  
+**Implication:** Generic streaming embodiment and conversation-state management are established.  
+**Outstanding:** Full-text review, user-study details and implementation reproducibility.
+
+### SEED-0054 — AV-Flow: Transforming Text to Audio-Visual Human-like Interactions
+
+**Citation:** Chatziagapi, A. et al. (2025). ICCV 2025, pp. 14270–14282. DOI: https://doi.org/10.1109/ICCV51701.2025.01324  
+**Evidence:** Full CVF paper inspected.  
+**Finding:** Text-driven 4D avatar generation jointly produces speech, facial motion and head pose; dyadic mode creates an always-on avatar that actively listens and reacts to user audio-visual input.  
+**Implication:** Always-on dyadic avatar listening and expressive facial reaction predate 2026 systems.  
+**Outstanding:** Implementation and dataset audit.
+
+### SEED-0055 — Seamless Interaction: Dyadic Audiovisual Motion Modeling and Large-Scale Dataset
+
+**Citation:** Agrawal, V. et al. (2025). arXiv:2506.22554. https://arxiv.org/abs/2506.22554  
+**Evidence:** Meta project page, GitHub README and Hugging Face dataset card inspected.  
+**Finding:** 4,000+ hours, 4,000+ participants, 65,000+ interactions, 5,000+ annotations, 1,300+ prompts; models generate dyadic body motion and facial expressions from speech and interlocutor visual behaviour, with 2D/3D integrations.  
+**Resource/licence:** CC-BY-NC 4.0; full corpus ~27 TB. A single example is ~100 MB and a sample set ~1 GB.  
+**Implication:** Large-scale dyadic facial/body motion datasets and generation models exist. A budget-conscious prototype should use a small sample, not the full corpus.  
+**Outstanding:** Inspect paper's model details, split definitions, data rights and feature coverage.
+
+### SEED-0056 — TurnBench: A Multi-Domain Benchmark for Turn-Taking Dynamics in Spoken Dialogue
+
+**Citation:** Jiang, F. et al. (2026). arXiv:2608.25218; accepted to IEEE SLT 2026. https://arxiv.org/abs/2608.25218  
+**Evidence:** arXiv paper, project README and leaderboard inspected.  
+**Finding:** 30-hour triple-annotated dyadic speech corpus, 154 dialogues, six conversation types, 104-hour training set and 14 turn-taking systems.  
+**Scope limitation:** Audio turn-taking benchmark, not facial animation. Code MIT; dataset has separate non-commercial terms prohibiting voice cloning.  
+**Implication:** Turn-taking timing and interruption detection have standardized benchmark resources.  
+**Outstanding:** Inspect dataset card and exact train/dev/test access terms.
+
+### SEED-0057 — Evaluating Gesture Generation in a Large-scale Open Challenge: The GENEA Challenge 2022
+
+**Citation:** Kucherenko, T. et al. (2024). *ACM Transactions on Graphics*, 43(3), Article 32. DOI: https://doi.org/10.1145/3656374.  
+**Evidence:** Full paper and evaluation sections inspected.  
+**Finding:** Large-scale crowdsourced evaluation compares gesture-generation systems using common motion data, embodiment and evaluation methodology; objective metrics correlate poorly with human-likeness except FGD, and synthetic gestures remain less appropriate to speech than motion capture.  
+**Implication:** Human evaluation and metric validity are central research issues; a new study needs to distinguish semantic appropriateness from motion similarity.  
+**Outstanding:** Review data availability and challenge protocol for reuse.
+
+### SEED-0058 — Exploring the Effectiveness of Evaluation Practices for Computer-Generated Nonverbal Behaviour
+
+**Citation:** Wolfert, P., Henter, G. E. & Belpaeme, T. (2024). *Applied Sciences*, 14(4), 1460. DOI: https://doi.org/10.3390/app14041460.  
+**Evidence:** Full open-access paper/abstract inspected.  
+**Finding:** Six user studies compare direct ratings and questionnaires for gesture and subtle listening behaviour; direct ratings are preferred for human-likeness/appropriateness, while subtle listening cues remain difficult to judge.  
+**Implication:** Evaluation of subtle listener behaviour requires carefully designed human studies; simple questionnaires may be insufficient.  
+**Outstanding:** Extract exact scales, protocols and limitations for a future study.
+
+## 14. Updated pilot accounting and decision
+
+The CSV now contains 56? (see current register) seed IDs after this batch; verify count after publication. These are pilot seed records, not formally screened included studies. No PRISMA count is available.
+
+The full-duplex audit closes generic novelty claims around full-duplex avatar generation, speaking/listening facial motion, semantic reaction routing, online conversational adaptation and generic evaluation benchmarks.
+
+The remaining hypothesis is cross-embodiment functional equivalence for full-duplex nonverbal behaviour across heterogeneous photorealistic and stylised facial rigs. This remains unproven and needs systematic searches for semantic retargeting, perceptual equivalence and behavioural identity/style preservation.
