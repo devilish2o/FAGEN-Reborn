@@ -367,3 +367,50 @@ For every cross-embodiment system, record:
 - whether the implementation is demonstrated on multiple facial rigs, a facial avatar plus a robot, or only multiple renderers for one rig.
 
 **Status:** Q19–Q22 are proposed search families only. They have not yet been run as systematic database searches.
+
+
+## Protocol amendment v0.6 — topology-agnostic rig semantics and function-preserving realisation
+
+**Amendment date:** 30 November 2026  
+**Reason:** Full-text review of STEER, ROSE, Zhu & Joslin (2024) and Omens et al. (2026) shows that several proposed gaps—dyadic facial generation, semantic controls, shared cross-embodiment motion, nonhuman retargeting and rig semantic calibration—already have direct prior art.
+
+### Revised review question
+
+> What methods automatically infer, calibrate, represent and use the semantic capabilities and constraints of heterogeneous facial rigs, and how do they validate preservation of communicative or perceptual function when facial actions are transferred or adapted across characters with different topology, control spaces and expressive limits?
+
+The broad autonomous-agent architecture is now treated as context and application domain, not the presumed research contribution.
+
+### Q23–Q27 — targeted search families
+
+- **Q23 — Topology-agnostic facial rig calibration:** ("facial rig" OR "face rig" OR blendshape OR morph target OR "muscle-based rig") AND (calibration OR auto-calibration OR "automatic rigging" OR parameterization OR parameterisation) AND (topology OR topology-agnostic OR stylized OR stylised OR nonhuman).
+- **Q24 — Facial control capability inference:** ("facial animation" OR "facial rig") AND (capability OR affordance OR "control space" OR "action space" OR "control discovery" OR "rig semantics") AND (inference OR learning OR optimization OR optimisation OR automatic).
+- **Q25 — Semantic facial action transfer under constraints:** ("facial expression retargeting" OR "facial motion transfer" OR "action unit retargeting") AND (semantic OR FACS OR "communicative function" OR "social signal") AND (constraint OR incompatible OR missing OR limited OR adaptation).
+- **Q26 — Functional/perceptual equivalence across embodiments:** ("facial expression" OR "social signal" OR "communicative function") AND ("cross-embodiment" OR cross-character OR heterogeneous OR robot OR avatar) AND ("human evaluation" OR perception OR recognition OR equivalence).
+- **Q27 — Nonhuman and highly stylized facial animation:** (nonhuman OR stylized OR stylised OR creature OR cartoon OR animal) AND ("facial rig" OR facial animation OR expression retargeting) AND (semantic OR automatic OR calibration OR generalization OR generalisation).
+
+### Updated extraction fields
+
+In addition to the earlier extraction fields, record:
+- target representation: mesh topology, skeletal controls, blendshapes, FACS/AUs, muscle activations, latent coefficients, actuators or rendered pixels;
+- whether source and target must share topology, model family, parameterization or control vocabulary;
+- whether calibration is manual, supervised, self-supervised, optimization-based or learned;
+- number and type of calibration probes/expressions and required capture hardware;
+- whether capability ranges, dependencies, saturation, antagonistic controls and temporal limits are represented;
+- how unsupported actions are handled (drop, clip, approximate, substitute, or report infeasible);
+- whether preservation is evaluated geometrically, through parameter error, semantic labels, human recognition, naturalness or task success;
+- whether identity, style and character-specific expressivity are evaluated separately;
+- generalization across unseen rigs and out-of-distribution stylization;
+- runtime, GPU/CPU requirements, authoring time and reproducibility.
+
+### Search and screening discipline
+
+Searches already performed in web discovery are exploratory only. They do not count as formal database searches. The formal review must:
+1. Execute each search family in each selected scholarly database and record the exact database, interface, date, query, filters and hit count.
+2. Export records in RIS/BibTeX/CSV and deduplicate using DOI, title and author/year.
+3. Screen titles/abstracts, then full text, using two independent reviewers where feasible; if a solo review is unavoidable, document the limitation and use a second reviewer for a sample.
+4. Record inclusion/exclusion decisions and reasons.
+5. Perform backward and forward citation chasing on all included studies and the closest competitor papers.
+6. Publish PRISMA-style flow counts only after the database exports and screening are complete.
+7. Keep exploratory seed records separate from formally included studies.
+
+**Current status:** amendment approved as protocol guidance; Q23–Q27 have not yet been executed as formal database searches. No PRISMA counts or included-study totals are claimed.
