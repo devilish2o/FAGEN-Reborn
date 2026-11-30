@@ -6,14 +6,14 @@
 
 ## Files
 
-- [BibTeX bibliography](fagen_reborn_references.bib) — 57 unique bibliographic works, with source links and research notes.
-- [CSV reference register](fagen_reborn_references.csv) — all 58 seed IDs, preserving the duplicated Choi et al. record so its metadata discrepancy remains visible.
+- [BibTeX bibliography](fagen_reborn_references.bib) — 61 unique bibliographic works, with source links and research notes.
+- [CSV reference register](fagen_reborn_references.csv) — all 62 seed IDs, preserving the duplicated Choi et al. record so its metadata discrepancy remains visible.
 - [Pilot search log and annotated seed register](../docs/PILOT_SEARCH_LOG_AND_SEED_STUDIES_v0.1.md) — full provenance, observations, implications and outstanding checks.
 
 ## Reference accounting
 
-- **58 seed IDs** are transcribed in the pilot register.
-- **57 unique DOI/title-level works** are represented in the deduplicated BibTeX bibliography.
+- **62 seed IDs** are transcribed in the pilot register.
+- **61 unique DOI/title-level works** are represented in the deduplicated BibTeX bibliography.
 - SEED-0005 and SEED-0022 point to the same DOI (10.1111/cgf.15263) and title, but list 2024 and 2025 respectively. Both rows are retained in the CSV for traceability and combined into one BibTeX entry pending publisher-metadata verification.
 - RESOURCE-0001 is the Neural Face Skinning implementation/reproducibility audit, not a separate scientific publication; it is documented in the pilot Markdown register but not counted as a bibliography entry.
 
@@ -57,3 +57,8 @@ See [Modern Interactive-Agent Prior-Art Audit](../docs/MODERN_INTERACTIVE_AGENT_
 ## Full-duplex avatar and benchmark references — 30 November 2026
 
 SEED-0048 through SEED-0058 add VideoFDB, FacePlex, Moshi-Face, Avatar Forcing, EvolvingAvatar, BASE, AV-Flow, Seamless Interaction, TurnBench, GENEA Challenge 2022 and Wolfert et al. (2024). See [Full-Duplex Avatar Prior-Art Audit](../docs/FULL_DUPLEX_AVATAR_PRIOR_ART_v0.1.md).
+
+
+## Cross-embodiment facial references — 30 November 2026
+
+SEED-0059 through SEED-0062 add ROSE, avatar retargeting effects on conversational communication, automatic range-of-motion facial retargeting and pose-based FACS facial retargeting. See [Full-Duplex Avatar Prior-Art Audit](../docs/FULL_DUPLEX_AVATAR_PRIOR_ART_v0.1.md).
