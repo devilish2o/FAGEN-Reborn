@@ -211,3 +211,11 @@ New document: docs/MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md.
 - Updated SEED-0042 with source-level evidence and limitations.
 - P-GEM full text and the expanded ETH dissertation were checked: text-based LLM personality/emotion modulation, classifier-based evaluation, no human believability ratings, and future work on multimodal inputs/user studies.
 - No code was built or executed; no model or dataset licence has been accepted for reuse.
+
+
+## 2026-11-30 — Greta 2.1 source-code audit
+
+- Inspected the current Greta MODIFF VQ-VAE real-time facial pipeline. It receives 17 OpenFace client AUs, predicts therapist/avatar AUs with a VQ-VAE/E3 transformer, and streams output back to Greta. Optional Wav2Vec2 audio features, 18-frame chunks and an eight-chunk context window are documented.
+- The source explicitly states dialog acts are a zero placeholder and Mistral integration is pending. A separate Sam VAP module handles turn-taking/backchannels; its checkpoints are not in Git.
+- Model weights are present in the repository; master is GPL-3.0, with an older LGPL branch. No build/run was performed.
+- Updated SEED-0037 and both competitor audits.
