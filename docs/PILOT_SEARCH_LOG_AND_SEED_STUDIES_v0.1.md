@@ -844,7 +844,7 @@ The modern search materially weakens the broad proposal. Context-aware LLM plann
 
 ## 14. Updated pilot accounting and decision
 
-The CSV now contains 56? (see current register) seed IDs after this batch; verify count after publication. These are pilot seed records, not formally screened included studies. No PRISMA count is available.
+The CSV now contains 58 seed IDs (SEED-0001 through SEED-0058, with one duplicate DOI/title record retained for traceability). The deduplicated BibTeX contains 57 bibliographic works. These are pilot seed records, not formally screened included studies. No PRISMA count is available.
 
 The full-duplex audit closes generic novelty claims around full-duplex avatar generation, speaking/listening facial motion, semantic reaction routing, online conversational adaptation and generic evaluation benchmarks.
 
