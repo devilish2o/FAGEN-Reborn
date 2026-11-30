@@ -1063,3 +1063,25 @@ ProAct is a direct competitor to the broad autonomous digital-human architecture
 The review question is narrowed to methods that infer/calibrate heterogeneous facial-rig capabilities, realise semantic facial actions under constraints and validate communicative/perceptual function across target embodiments. Q23–Q27 are specified in protocol amendment v0.6. These searches remain **not yet executed as formal database searches**.
 
 **No formal inclusion decision, PRISMA count or novelty conclusion follows from these targeted web/full-text audits.**
+
+
+## 22. Topology-agnostic rigging, stylized retargeting and constrained expression transfer — 30 November 2026
+
+| Search ID | Source | Date | Executed query / action | Purpose | Outcome |
+|---|---|---|---|---|---|
+| P-0016 | arXiv full text and TopoRig project page | 2026-11-30 | TopoRig topology-agnostic facial rigging FACS-conditioned deformations | Determine whether topology-agnostic rigging remains an open gap | Direct counterexample found; full text and limitations inspected |
+| P-0017 | Wiley full text | 2026-11-30 | Deep-learning-based facial retargeting using local patches stylized 3D characters range of motion | Test stylized semantic retargeting and target ROM | Direct counterexample found; full article and limitations inspected |
+| P-0018 | Frontiers full text | 2026-11-30 | Automated capture and transfer human facial expressions humanoid robot limited actuators human evaluation | Test automated constrained facial transfer and perceptual validation | Direct counterexample found; full article inspected, including 40-participant study and actuator mapping |
+| P-0019 | Targeted scholarly search | 2026-11-30 | facial expression capability constrained robot actuator mapping alternative signals function preservation | Find prior art for online function-preserving fallback | Axelsson et al. review and Bevacqua already establish modality alternatives/conflict handling; no absence established |
+
+### New findings
+
+- TopoRig (arXiv:2609.15746) directly predicts FACS-conditioned deformations on unseen mesh topologies while preserving original mesh connectivity. It reports 3,496 generated identities and 45 non-gaze controls. It evaluates individual AUs; compound expressions are not systematically evaluated, and its transferred targets are not independent artist-authored ground truth. Stylized examples are qualitative only.
+- Choi et al. (2024/2025 issue) use local-patch transfer for semantic expression retargeting to stylized characters and exploit target range of motion. Their limitations include unique nonhuman anatomy, required target ROM coverage, target rig constraints, incomplete eye closure and head-pose handling.
+- Blanco i Ribera et al. (2017) already align source/target blendshape motion spaces automatically for semantic transfer to stylized characters.
+- Schwarz et al. (2026) map MediaPipe blendshape values to 13 Ameca actuators with simulation-in-the-loop optimization and validate emotion recognition with 40 participants across human, avatar and robot conditions. Dynamic speech improves recognition; subtle emotions are poorly recognized on the limited-actuation robot.
+- The 2022 Axelsson et al. feedback review explicitly describes selecting a non-facial signal when the face modality is occupied by a higher-priority behaviour. Bevacqua (2009) is the primary underlying system.
+
+### Decision update
+
+Reject topology-agnostic rigging, generic stylized retargeting, target range-of-motion alignment and generic constrained actuator mapping as standalone novelty claims. The only remaining candidate is dialogue-level communicative-function preservation with online facial feasibility, arbitration and context-appropriate cross-modal fallback during live interaction. This candidate is under severe prior-art pressure from Bevacqua and the Axelsson review; it is not a confirmed gap.
