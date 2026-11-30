@@ -73,7 +73,7 @@ SEED-0068 adds Crook et al. on affect-aware barge-in; SEED-0070 through SEED-007
 
 ## Dyadic listener and controllable avatar references — 30 November 2026
 
-SEED-0064 through SEED-0067 add DIM, DiTaiListener, MagicPose and STEER. STEER is the closest current competitor to the remaining cross-rig hypothesis.
+SEED-0070 through SEED-0073 add DIM, DiTaiListener, MagicPose and STEER. STEER is the closest current competitor to the remaining cross-rig hypothesis.
 
 
 ## Proactive embodied-agent reference — 30 November 2026
