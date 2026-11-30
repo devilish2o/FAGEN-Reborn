@@ -136,3 +136,11 @@ Added SEED-0036 after retrieving and inspecting the full doctoral thesis. The th
 - Added ROSE (2026), Pose-Based Facial Animation Retargeting (2026), Facial Retargeting with Automatic Range of Motion Alignment (2017), and The Impact of Avatar Retargeting on Pointing and Conversational Communication (2025).
 - Narrowed the remaining candidate to full-duplex conversational facial behaviour transfer across heterogeneous rigs with preservation of communicative function, timing and perceived identity.
 - Updated the full-duplex, modern prior-art, competitor and pilot search documents.
+
+
+## 2026-11-30 — Direct facial-interruption prior art
+- Inspected Cafaro et al. (2019), which models and perceptually evaluates multimodal nonverbal reactions to user interruptions, including facial smile/eyebrow controls, using Greta and FML/BML.
+- Inspected Kim et al. (SIGGRAPH Asia 2024), which uses gesture phases and retraction transitions for interruption recovery in an LLM-driven conversational agent.
+- Inspected Reidsma et al. (2011) on continuous multimodal adaptation while speaking and Crook et al. (2010) on affect-aware social-dialogue barge-in.
+- Revised the candidate gap: generic interruption-aware facial reaction, gesture recovery, and continuous adaptation are established. Cross-rig communicative-function preservation under interruption remains only an unproven intersection hypothesis.
+- Expanded docs/MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md. No positive novelty claim is established.
