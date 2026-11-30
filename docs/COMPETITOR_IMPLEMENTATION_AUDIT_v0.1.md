@@ -133,3 +133,10 @@ Crucially, the code's own header says dialog acts are currently a zero placehold
 The repository README reports GPL-3.0 for master and a prior LGPL-3.0 master-lgpl branch. Java 8 and Windows-oriented setup plus external speech/rendering dependencies affect reproduction. No build/run was performed.
 
 This narrows the possible comparison: a semantically grounded facial response planner might add something beyond the current AU-conditioned listener pipeline, but MindFlow, Echo and other modern systems must be compared at full-text and implementation level first. This is not yet a novelty claim.
+
+
+## 17. Cross-embodiment facial prior-art update
+
+ROSE (2026) learns a shared facial-motion latent space across human, digital-human and robot observations, with text/audio-conditioned motion and robot actuation. Pose-Based Facial Animation Retargeting (2026) transfers FACS pose weights across source and target rigs without requiring target animation data. Blanco i Ribera et al. (2017) automatically preserve semantic facial-expression meaning when retargeting from real actors to stylized characters. Nyatsanga et al. (2025) empirically show that avatar retargeting can affect functional and social communication.
+
+Therefore, generic cross-embodiment facial representations, FACS-based retargeting, semantic facial transfer to stylized characters and human evaluation of retargeted communication are already prior art. The remaining hypothesis is limited to their intersection with full-duplex conversational facial behaviour, temporal appropriateness and perceived agent identity. This is not yet a proven gap.
