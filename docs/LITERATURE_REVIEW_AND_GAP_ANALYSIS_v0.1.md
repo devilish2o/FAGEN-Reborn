@@ -286,3 +286,14 @@ A second-stage search identified direct contemporary systems that overlap with m
 A possible narrow direction is longitudinal nonverbal behavioural identity continuity across avatar appearance/embodiment changes. This is not yet a demonstrated gap: earlier work on global coherence across episodes and recent identity-continuity studies are important counterexamples. The next phase must inspect these works and conduct systematic database searches before any proposal revision.
 
 See [Modern Interactive-Agent Prior-Art Audit](MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md).
+
+
+## 17. Full-duplex avatar prior-art update — 30 November 2026
+
+Direct competitors now include FacePlex (full-duplex speech/facial generation with SemReact and semantic reaction routing), Moshi-Face (full-duplex speech and 3D face tokens), Avatar Forcing (real-time user audio/motion-conditioned head avatars), EvolvingAvatar (within-conversation test-time adaptation), AV-Flow (always-on dyadic 4D avatar) and BASE (backend-agnostic streaming body embodiment).
+
+Evaluation resources include VideoFDB, Seamless Interaction and TurnBench, with GENEA Challenge 2022 and Wolfert et al. (2024) informing human evaluation design.
+
+**Updated conclusion:** the broad integrated autonomous digital-human framework is not a defensible novelty claim. A possible remaining research hypothesis is cross-embodiment functional equivalence for full-duplex nonverbal behaviour across heterogeneous photorealistic and stylised facial rigs. This remains unproven; the next stage must search semantic retargeting, perceptual equivalence, and behavioural identity/style preservation systematically.
+
+See [Full-Duplex Avatar Prior-Art Audit](FULL_DUPLEX_AVATAR_PRIOR_ART_v0.1.md).
