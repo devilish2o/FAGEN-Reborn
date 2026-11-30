@@ -414,3 +414,45 @@ Searches already performed in web discovery are exploratory only. They do not co
 7. Keep exploratory seed records separate from formally included studies.
 
 **Current status:** amendment approved as protocol guidance; Q23–Q27 have not yet been executed as formal database searches. No PRISMA counts or included-study totals are claimed.
+
+
+## Protocol amendment v0.7 — online constrained conversational facial realisation
+
+**Amendment date:** 30 November 2026  
+**Reason:** TopoRig establishes topology-agnostic FACS-conditioned deformation; Choi et al. establish semantic local-patch retargeting to stylized characters with target range-of-motion exploitation; Blanco i Ribera et al. establish automatic range-of-motion alignment. The previous candidate of topology-agnostic rigging or generic stylized semantic retargeting is therefore rejected.
+
+### Revised review question
+
+> In live embodied interaction, how do systems detect when a requested facial action is unavailable, incompatible, saturated or temporally unsafe on the current embodiment, select or construct an alternative that preserves the intended communicative function, and validate that preservation over time?
+
+### Q28–Q31 — online feasibility, fallback and function preservation
+
+- **Q28 — Facial action feasibility and control constraints:** ("facial animation" OR "facial rig" OR blendshape OR FACS OR "action unit") AND (feasibility OR constraint OR saturation OR incompatibility OR "range of motion" OR "control limit").
+- **Q29 — Online facial behaviour fallback and substitution:** ("facial expression" OR "facial behavior" OR "facial behaviour" OR "nonverbal behavior" OR "nonverbal behaviour") AND (fallback OR substitution OR alternative OR adaptation OR "graceful degradation" OR unavailable OR conflict) AND (avatar OR robot OR agent OR rig).
+- **Q30 — Communicative-function preservation under embodiment constraints:** ("communicative function" OR "social signal" OR backchannel OR feedback OR "listener response") AND (facial OR gaze OR expression) AND (capability OR constraint OR unavailable OR embodiment OR modality) AND (perception OR recognition OR human evaluation).
+- **Q31 — Temporal safety and interruption in facial realisation:** (facial OR gaze OR expression OR "head movement") AND (interruption OR overlap OR conflict OR scheduling OR "temporal constraint" OR incremental) AND (realizer OR realiser OR animation OR avatar OR robot).
+
+### Scope and construct definitions
+
+The review must distinguish:
+- **geometric feasibility:** the target mesh can be deformed without unacceptable artifacts;
+- **control feasibility:** the requested rig parameters exist and can be driven within their legal ranges;
+- **temporal feasibility:** the action can be executed without violating latency, continuity, synchronisation or safety constraints;
+- **semantic feasibility:** the resulting movement can plausibly convey the intended communicative function;
+- **perceptual preservation:** observers actually recognise the intended function in context.
+
+A method that predicts plausible geometry does not automatically solve semantic feasibility. A method that maps an AU does not automatically preserve a conversational function. A system that substitutes a different body modality is relevant prior art but must be distinguished from facial-only alternatives.
+
+### New extraction requirements
+
+Record:
+- whether the system detects unavailable or saturated controls at runtime;
+- whether it models dependencies, antagonistic controls, control priorities or temporal locks;
+- whether it has explicit alternative candidates for the same communicative function;
+- whether it selects alternatives before execution or repairs motion after failure;
+- whether fallback changes facial action, gaze, head movement, gesture, speech or another modality;
+- whether a fallback is context-dependent and partner-aware;
+- whether function preservation is tested by human recognition in interaction context;
+- whether the system evaluates transition continuity, latency and recovery from interrupted actions.
+
+**Status:** Q28–Q31 are proposed search families only. No formal scholarly database search has yet been executed. TopoRig has been added as SEED-0074; Choi et al. and Blanco i Ribera et al. were already represented in the seed register.
