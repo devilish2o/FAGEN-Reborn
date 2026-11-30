@@ -983,7 +983,7 @@ Together with ROSE (SEED-0059), these sources further narrow the possible inters
 |---|---|---|---|---|---|
 | P-0026 | CVF, ECCV proceedings, PMLR and project/code pages | 2026-11-30 | dyadic interaction modeling listener facial motion diffusion high fidelity listener video generation semantic dyadic head avatar controls identity-aware facial retargeting | Identify closest listener-generation and avatar-bridge competitors | Identified DIM (ECCV 2024), DiTaiListener (ICCV 2025), MagicPose (ICML 2024) and STEER (2026). |
 
-### SEED-0064 — DIM: Dyadic Interaction Modeling for Social Behavior Generation
+### SEED-0070 — DIM: Dyadic Interaction Modeling for Social Behavior Generation
 
 **Citation:** Tran, M., Chang, D., Siniukov, M. & Soleymani, M. (2024). *ECCV 2024*, LNCS 15095, pp. 484–503. DOI: https://doi.org/10.1007/978-3-031-72913-3_27.  
 **Evidence:** Full ECCV paper and project page inspected.  
@@ -991,7 +991,7 @@ Together with ROSE (SEED-0059), these sources further narrow the possible inters
 **Implication:** Dyadic context representation and 3D listener facial generation are established.  
 **Outstanding:** Inspect code, dataset licence, training compute and user evaluation.
 
-### SEED-0065 — DiTaiListener: Controllable High Fidelity Listener Video Generation with Diffusion
+### SEED-0071 — DiTaiListener: Controllable High Fidelity Listener Video Generation with Diffusion
 
 **Citation:** Siniukov, M. et al. (2025). *ICCV 2025*, pp. 11991–12001. DOI: https://doi.org/10.1109/ICCV51701.2025.01115.  
 **Evidence:** Full CVF paper, supplementary and project page inspected.  
@@ -999,7 +999,7 @@ Together with ROSE (SEED-0059), these sources further narrow the possible inters
 **Implication:** High-fidelity partner-conditioned listener behaviour and long-form continuity are established.  
 **Outstanding:** Inspect code/checkpoint release, compute and user-study instruments.
 
-### SEED-0066 — MagicPose: Realistic Human Poses and Facial Expressions Retargeting with Identity-aware Diffusion
+### SEED-0072 — MagicPose: Realistic Human Poses and Facial Expressions Retargeting with Identity-aware Diffusion
 
 **Citation:** Chang, D. et al. (2024). *Proceedings of the 41st International Conference on Machine Learning*, PMLR 235, pp. 6263–6285.  
 **Evidence:** Full PMLR paper/abstract inspected; code link available from publisher.  
@@ -1007,7 +1007,7 @@ Together with ROSE (SEED-0059), these sources further narrow the possible inters
 **Implication:** Identity-preserving facial-expression retargeting is established, although the work is 2D and not a 3D rig capability model.  
 **Outstanding:** Inspect code, data, evaluation and limitations for 3D transfer.
 
-### SEED-0067 — STEER: Steerable Dyadic Head Avatars
+### SEED-0073 — STEER: Steerable Dyadic Head Avatars
 
 **Citation:** Teotia, K., Rhodin, H., Kim, H., Habermann, M. & Theobalt, C. (2026). arXiv:2607.23840. https://arxiv.org/abs/2607.23840  
 **Evidence:** Full paper PDF, project page and official GitHub README inspected.  
