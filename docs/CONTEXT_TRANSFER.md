@@ -191,3 +191,15 @@ Key findings:
 
 New audit document: docs/COMPETITOR_IMPLEMENTATION_AUDIT_v0.1.md.
 Expanded assessment: docs/CAPABILITY_CONSTRAINED_FACIAL_REALISATION_PRIOR_ART_v0.1.md.
+
+
+## 2026-11-30 — Modern interactive-agent prior art
+
+The second-stage modern competitor search materially narrows the project:
+- Greta 2.0/2.1, Social Agent (2025), MindFlow (2026), SCORE (2025) and GenECA (2025) already combine various forms of conversational context, multimodal sensing, LLM/VLM reasoning, interaction state/memory, feedback, temporal facial/head motion and turn-taking.
+- Personality consistency and nonverbal uncertainty communication also have substantial prior art.
+- The current FAGEN Reborn framework feature list is not itself a defensible PhD contribution.
+- A possible hypothesis around longitudinal nonverbal behavioural identity continuity across avatar transformations remains unproven and must be checked against prior global-coherence and identity-continuity research.
+- The doctoral proposal has deliberately not been rewritten; a problem-first pivot is required after systematic searches and direct comparison.
+
+New document: docs/MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md.
