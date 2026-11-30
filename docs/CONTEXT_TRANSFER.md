@@ -219,3 +219,12 @@ New document: docs/MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md.
 - The source explicitly states dialog acts are a zero placeholder and Mistral integration is pending. A separate Sam VAP module handles turn-taking/backchannels; its checkpoints are not in Git.
 - Model weights are present in the repository; master is GPL-3.0, with an older LGPL branch. No build/run was performed.
 - Updated SEED-0037 and both competitor audits.
+
+
+## 2026-11-30 — Full-duplex avatar prior-art audit
+
+Direct competitors now include FacePlex, Moshi-Face, Avatar Forcing, EvolvingAvatar, AV-Flow and BASE. Evaluation resources include VideoFDB (237 clips/11 dynamics), Seamless Interaction (4,000+ hours, CC-BY-NC 4.0, ~27 TB full corpus) and TurnBench (30-hour turn-taking corpus). GENEA Challenge 2022 and Wolfert et al. (2024) provide important evaluation-method guidance.
+
+**Updated decision:** do not claim a general full-duplex autonomous avatar, semantic reaction router, speaking/listening facial generation, online adaptation or benchmark as novel. The only remaining hypothesis to investigate is cross-embodiment functional equivalence for full-duplex nonverbal behaviour across heterogeneous photorealistic/stylised rigs. This is not a proven gap.
+
+New document: docs/FULL_DUPLEX_AVATAR_PRIOR_ART_v0.1.md.
