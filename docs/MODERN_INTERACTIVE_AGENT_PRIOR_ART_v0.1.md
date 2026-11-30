@@ -461,3 +461,113 @@ The official repository states that it includes real-time interaction and stream
 ## Additional direct competitors
 
 DIM (ECCV 2024) jointly models speaker/listener motion and generates 3D listener facial motion. DiTaiListener (ICCV 2025) generates high-fidelity partner-conditioned listener video with long-form temporal refinement and human evaluation. MagicPose (ICML 2024) performs identity-aware facial-expression retargeting. STEER (2026) combines partner-aware speaking/listening motion, explicit gaze/head/emotion controls, causal generation and a learned FLAME-to-Gaussian-avatar bridge at 25 fps. STEER is the closest current competitor; the remaining possible distinction is arbitrary heterogeneous/stylized rig generalization with validated communicative-function and identity preservation, not yet a proven gap.
+
+
+## 18. Full-text audit: STEER, ROSE, facial semantic retargeting
+
+### 18.1 STEER — strongest conversational facial-behaviour competitor
+
+**Primary source:** Teotia et al., *STEER: Steerable Dyadic Head Avatars* (2026), full paper PDF: https://kartik-teotia.github.io/STEER/assets/paper/STEER_arxiv.pdf. Project and code: https://kartik-teotia.github.io/STEER/ and https://github.com/Kartik-Teotia/STEER.
+
+Full-text sections inspected: system overview, method, experiments, live deployment, limitations and future work.
+
+**Established capabilities**
+- Conditions target generation on partner audio, partner motion and target audio.
+- Provides explicit semantic controls: gaze (contact/avert), head rhythm (still/nod/shake/tilt) and seven emotion classes.
+- Builds pseudo-labels from dyadic video using tracking and annotation.
+- Uses a causal flow-matching transformer for partner-aware target motion.
+- Connects 61-D FLAME motion to a Universal Gaussian Head-Avatar Prior through a learned translator.
+- Reports 10,555 filtered clips: 9,790 training and 765 held out.
+- Reports a live interactive pipeline at 25 fps on one NVIDIA RTX 5090.
+- Offers identity swap, view control and semantic control overrides.
+
+**Authors' explicit limitations**
+- The semantic control axes are discrete and do not cover the continuous space of human expressive variation.
+- The full avatar pipeline depends on a high-end GPU.
+- In live mode, tokens are committed before future context arrives, potentially causing high-frequency head motion absent offline.
+- Desired semantic controls are supplied externally; the authors explicitly identify a higher-level planner driven by conversational content, dialogue state, partner cues or user intent as future work.
+- The training uses a single corpus, with demographic coverage and annotation/tracking biases.
+- Subject-specific behaviour is captured only over short windows; online personalization is future work.
+- Full-body coupling is future work.
+
+**Research implication:** STEER already implements partner-aware dyadic generation, semantic gaze/head/emotion controls, causal temporal modelling, a photorealistic avatar bridge and live interaction. A proposed planner that simply supplies STEER-like controls would be an integration, not a demonstrated scientific contribution. Possible open problems include robust continuous semantic control, causal late-context correction, long-horizon personalization and generalization beyond one corpus, but each requires comparison with other systems and a precise measurable hypothesis.
+
+### 18.2 ROSE — shared cross-embodiment facial representation
+
+**Primary source:** Fu et al., *ROSE: A Shared Cross-Embodiment Facial-Motion Latent Space for Humanoid Robot Expression* (arXiv:2611.20950, 16 November 2026). https://arxiv.org/abs/2611.20950
+
+Full arXiv HTML text inspected, including architecture and evaluation.
+
+**Established capabilities**
+- ROSE-VAE learns an identity-independent shared facial-motion latent across human, digital-human and robot observations.
+- ROSE-Flow generates motion trajectories conditioned on text, audio or both.
+- ROSE-ACT maps shared latents directly to constrained robot actuator commands, avoiding intermediate video reconstruction.
+- The physical face uses 34 tendon-sheath actuators in a 19.5 cm biomimetic head.
+- Training data include 32,021 clips across human, digital-human and robot observations; ROSE-Act uses 129,431 synchronized robot image/actuator frames.
+- Evaluations include cross-identity motion representation, video quality, expression/pose distributions, lip synchronisation, robot landmark error, frame rate and a user-satisfaction question.
+
+**Research implication:** a shared human/digital-human/robot facial-motion latent and direct constrained actuator execution are already proposed. Generic cross-embodiment facial latent representation is therefore not novel. ROSE is a very recent preprint; its peer-review status, full reproducibility, code/data access, licences and the exact extent of semantic communicative-function supervision still need verification. Its reported experiments do not, by themselves, establish equivalence of conversational functions across heterogeneous stylised 3D avatar rigs.
+
+### 18.3 Zhu & Joslin (2024) — important direct counterexample to stylized/nonhuman retargeting
+
+**Primary source:** https://pmc.ncbi.nlm.nih.gov/articles/PMC11653099/ ; DOI 10.1002/cav.70001.
+
+Full text inspected, including limitations.
+
+**Established capabilities**
+- Converts marker-based motion capture into FACS action units and intensities.
+- Automatically parameterizes target faces with an anatomy-inspired transferable muscle rig.
+- Reports semantically accurate and visually plausible retargeting to human, human-like and nonhuman characters.
+- Provides blendshape-free quantitative evaluation.
+
+**Explicit limitations reported by the authors**
+- Marker-based capture does not yet provide enough information for actions such as cheek puff and lip suck.
+- Patch-specific scalars for different facial structures are assigned manually; automatic optimization is future work.
+- The muscle rig normalizes target faces to the template topology. Highly stylized or animal-like faces may be difficult to normalize and parameterize.
+- The authors identify optimization using geometric warping as possible future refinement.
+
+**Research implication:** it is incorrect to claim that semantic facial retargeting to nonhuman or stylized characters is absent. A narrower candidate may concern automated, robust calibration/parameterization for highly heterogeneous or stylized rigs without topology normalization and manual patch scalars, with explicit measurement of semantic accuracy. This remains a candidate, not a confirmed gap.
+
+### 18.4 Omens et al. (2026) — facial rig semantic calibration
+
+**Primary source:** Omens, Thurman, Yu & Fedkiw, *Improving Facial Rig Semantics for Tracking and Retargeting*, *Computer Graphics Forum* (first published 15 April 2026), DOI 10.1111/cgf.70417. https://face-calibration.github.io/
+
+Full publisher abstract and project description inspected.
+
+The method calibrates rigs using a designed set of Simon-Says expressions and regularizers, then fine-tunes the tracker so its controls become more semantically meaningful. It uses the same rig framework for tracking and animation, including different capture conditions, trackers and rig frameworks. This is close prior art for rig calibration and semantic control quality.
+
+**Research implication:** automated rig calibration and semantic-control improvement are not novel by themselves. A possible remaining question would need to address a demonstrably different setting, such as topology-agnostic capability inference or conversational-function preservation on rigs that do not share a common control framework. The paper's use of a common rig framework is a scope boundary, not proof that such a gap is open.
+
+## 19. Revised competitor comparison and gap status
+
+| Research dimension | Closest prior art | Status for FAGEN Reborn |
+|---|---|---|
+| Autonomous multimodal behaviour planning | Bevacqua; SAIBA/BML; ProAct | Established; not a novelty claim |
+| Persistent context and proactive dual-timescale reasoning | ProAct; CTEM | Established; not a novelty claim |
+| Dyadic speaker/listener facial behaviour | DIM; DiTaiListener; STEER | Established |
+| Explicit gaze, head rhythm and emotion control | STEER | Established |
+| Shared human/digital-human/robot facial latent | ROSE | Established as a recent preprint |
+| Facial semantic transfer to nonhuman characters | Zhu & Joslin | Established |
+| Rig semantic calibration | Omens et al. | Established |
+| Identity-aware expression retargeting | MagicPose | Established in 2D |
+| Cross-rig semantic equivalence under arbitrary rig topology, controls and constraints | No conclusive absence established | Open question; search required |
+| Automated discovery of facial rig capabilities without shared topology or manual calibration | Zhu & Joslin and Omens are close | Open question; search required |
+| Human-validated preservation of conversational function across heterogeneous rigs and interaction contexts | Bevacqua, ROSE and STEER are partial/adjacent | Open question; search required |
+
+**Important distinction:** a paper's limitations section identifies its authors' scope, not a research gap by itself. An open question becomes a defensible doctoral contribution only after a reproducible search shows that no equivalent solution exists and a feasible experiment can falsify the proposed hypothesis.
+
+## 20. Interim research direction — do not freeze
+
+The most promising problem family is now **robust semantic facial control across heterogeneous character rigs**, not a new autonomous-agent architecture.
+
+A testable candidate formulation:
+
+> How can conversationally meaningful facial behaviours be represented and realised across heterogeneous 3D character rigs with different topology, control spaces and expressive capabilities, while preserving perceptual communicative intent and character identity?
+
+Possible research questions:
+1. Can a rig's effective facial capabilities be inferred or calibrated from controlled probes without requiring a shared topology, hand-authored per-rig semantic map or extensive manual rigging?
+2. Can a semantic behaviour be realised as a feasible, temporally coherent control sequence on rigs with different and incomplete control sets?
+3. Can human observers reliably identify the intended conversational function across realistic and stylised embodiments, including when the target rig cannot reproduce the source expression literally?
+4. How do automatic calibration, semantic fidelity, identity preservation, naturalness, latency and authoring effort trade off against manual mappings and existing retargeting baselines?
+
+This candidate must be stress-tested against further prior art in facial rig auto-rigging, FACS/AU transfer, topology-agnostic deformation, differentiable rig calibration, facial action unit retargeting, expressive nonhuman character animation, and human-robot facial expression mapping. No novelty claim is approved at this stage.
