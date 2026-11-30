@@ -93,3 +93,9 @@ The pilot register now contains 35 seed IDs (34 unique bibliographic works; SEED
 ### Critical prior-art discovery — Bevacqua (2009)
 
 The full doctoral thesis is now in the pilot reference catalogue as SEED-0036. It already implements communicative-function-driven multimodal behaviour selection, per-agent modality preferences, signal-combination filtering/ranking, same-modality conflict resolution, BML, MPEG-4 FAP/BAP output and an ad hoc mapping to AIBO to accommodate limited facial expressivity. This is a major competitor. Generic autonomous behaviour planning, modality substitution and cross-embodiment mapping are not defensible novelty claims. The remaining candidate is limited to automated/generalised capability modelling and validated facial-function preservation across heterogeneous rigs; this is unproven. See [the focused prior-art assessment](docs/CAPABILITY_CONSTRAINED_FACIAL_REALISATION_PRIOR_ART_v0.1.md).
+
+
+## Latest research audit
+
+- [Competitor implementation audit v0.1](docs/COMPETITOR_IMPLEMENTATION_AUDIT_v0.1.md)
+- [Capability-constrained facial realisation prior-art assessment](docs/CAPABILITY_CONSTRAINED_FACIAL_REALISATION_PRIOR_ART_v0.1.md)
