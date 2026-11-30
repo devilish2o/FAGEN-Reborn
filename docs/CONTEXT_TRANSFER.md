@@ -257,3 +257,13 @@ New document: docs/CROSS_EMBODIMENT_FUNCTIONAL_EQUIVALENCE_AUDIT_v0.1.md.
 - Therefore, generic interruption-aware facial reactions, gesture recovery and continuous adaptation are not defensible novelty claims.
 - The possible intersection—communicative-function preservation under interruption across heterogeneous facial rigs—remains unproven and may be too narrow. It must be searched systematically before any proposal pivot.
 - Updated `docs/MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md`. The central doctoral proposal remains unchanged. No code, experiments or systematic database searches have been completed.
+
+
+## 2026-11-30 — ROSE cross-embodiment facial-motion discovery
+
+- Inspected ROSE (arXiv:2611.20950, submitted 16 November 2026) at full HTML text level.
+- ROSE learns a shared identity-independent facial-motion latent space across human, digital-human and robot observations; supports text/audio-conditioned facial motion; and maps directly to constrained robot actuator commands.
+- This closes broad novelty claims for shared cross-embodiment facial-motion representation, multimodal text/audio generation in that space and direct robot execution.
+- ROSE's inspected evaluation does not establish autonomous conversational dialogue-state planning or human-validated preservation of specific communicative functions after interruption. This remains only a possible evaluation/problem intersection, not a research gap.
+- Updated `docs/MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md`. Do not revise the central doctoral proposal until database searches and a full competitor matrix are complete.
+- ROSE is currently an arXiv preprint; no code build, reproduction or independent evaluation was performed.
