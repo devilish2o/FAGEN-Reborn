@@ -1,0 +1,198 @@
+# FAGEN Reborn — Full-Duplex Avatar Prior-Art Audit v0.1
+
+**Date:** 30 November 2026  
+**Status:** Targeted primary-source/project audit; not a systematic review.
+
+## Executive verdict
+
+The broad FAGEN Reborn idea is now directly challenged by multiple 2025–2026 systems that already produce interactive, dyadic, full-duplex avatar behaviour. Several generate facial motion while listening, not only while speaking. Others adapt during the conversation, use semantic reaction routing, or provide full-duplex benchmarks.
+
+Therefore, the following are not defensible standalone novelty claims:
+- full-duplex avatar generation;
+- speaking-and-listening facial animation;
+- real-time reactions to user audio and visual behaviour;
+- semantic reaction routing during both speaking and listening;
+- online adaptation as conversations unfold;
+- full-duplex 3D avatar embodiment layers;
+- generic benchmark creation for turn-taking or audiovisual nonverbal behaviour.
+
+The most plausible remaining hypothesis is narrower: **preserving communicative function, temporal appropriateness and avatar-specific behavioural identity when full-duplex nonverbal behaviour is rendered across heterogeneous facial rigs and visual styles.** No novelty claim is made; the intersection must be searched systematically.
+
+## 1. Direct full-duplex avatar competitors
+
+### 1.1 FacePlex (2026)
+
+**Paper:** Lim et al., “FacePlex: Full-Duplex Joint Speech-Facial Motion Generation for Conversational Avatars.” arXiv:2606.30145. [Paper](https://arxiv.org/abs/2606.30145) · [Project page](https://hahminlew.github.io/faceplex/).
+
+FacePlex:
+- jointly generates speech and facial-motion tokens in a streaming pass;
+- uses a shared streaming timeline and Gaussian-splatting avatar rendering;
+- predicts short speech continuation to anticipate upcoming facial articulation;
+- introduces SemReact, a dataset aligning dialogue context, reaction semantics and facial motion;
+- uses a semantic behaviour router for context-dependent nonverbal behaviour during both speaking and listening;
+- reports 122 ms end-to-end avatar interaction latency.
+
+**Code/data status:** the project page labels code and data as TBD at the time inspected.
+
+**Implication:** dialogue-grounded semantic facial reaction routing, continuous speaking/listening behaviour and low-latency full-duplex facial animation are already direct prior art. FacePlex is the closest contemporary competitor to any proposal built around those features.
+
+### 1.2 Moshi-Face (2026)
+
+**Paper:** Jiang, Ohashi & Higashinaka, “Integrating Facial Generation into Full-Duplex Spoken Dialogue Systems.” arXiv:2606.21970. [Paper](https://arxiv.org/abs/2606.21970).
+
+Moshi-Face extends a full-duplex speech dialogue model with:
+- a VQ-VAE face codec that converts 3D head meshes into discrete face tokens;
+- a Face Transformer that generates face tokens non-autoregressively;
+- joint processing of user audio and facial input while generating synchronized speech and facial motion in real time.
+
+**Implication:** adding 3D facial generation to a full-duplex speech model is already an explicit research direction. It is a direct competitor to a general speech-plus-face interaction architecture.
+
+### 1.3 Avatar Forcing (CVPR 2026)
+
+**Paper:** Ki et al., “Avatar Forcing: Real-Time Interactive Head Avatar Generation for Natural Conversation.” CVPR 2026, pp. 18074–18084. [Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Ki_Avatar_Forcing_Real-Time_Interactive_Head_Avatar_Generation_for_Natural_Conversation_CVPR_2026_paper.html) · [Official code](https://github.com/TaekyungKi/AvatarForcing) · [Project](https://taekyungki.github.io/AvatarForcing/).
+
+Avatar Forcing conditions interactive head-avatar motion on real-time user audio and motion, including reactions to speech, nods and laughter. It uses diffusion forcing and preference optimization with synthetic negative samples. The paper reports approximately 500 ms latency and over 80% preference against its baseline.
+
+**Implementation caveat:** the public repository describes a minimal PyTorch inference pipeline using a reference image, avatar audio and user video. It explicitly says real-time conversation demos are not included. Model weights must be downloaded separately; the project page reports a single H100 GPU with 14 GB memory for its low-latency setup.
+
+**Implication:** real-time user-conditioned head-avatar reactions and preference-optimized expressive motion are not novel as general capabilities. A fully reproducible live application is not provided by the public repository.
+
+### 1.4 EvolvingAvatar (2026)
+
+**Paper:** Chen et al., “EvolvingAvatar: Interactive 3D Head Generation That Adapts as Conversations Unfold.” arXiv:2609.35616. [Paper](https://arxiv.org/abs/2609.35616) · [Project page](https://blog.evolving-avatar.com/).
+
+EvolvingAvatar:
+- generates both speaking and listening motion from user face video and dyadic audio;
+- uses causal test-time training with a dyadic context-prediction objective;
+- accumulates persistent fast-weight updates within each conversation, alongside transient jaw adaptation;
+- introduces InterHead-Bench, a 455.95-hour benchmark;
+- reports improved conversational motion statistics as the conversation unfolds, including an 11.1% reduction in mismatch on its hardest out-of-distribution split.
+
+**Code/data status:** the project page says code and data will be publicly released; release was not confirmed during this audit.
+
+**Implication:** online adaptation, persistent within-conversation behavioural learning and speaking/listening generation are already direct prior art.
+
+### 1.5 AV-Flow (ICCV 2025)
+
+**Paper:** Chatziagapi et al., “AV-Flow: Transforming Text to Audio-Visual Human-like Interactions.” ICCV 2025, pp. 14270–14282. DOI: https://doi.org/10.1109/ICCV51701.2025.01324. [Paper](https://openaccess.thecvf.com/content/ICCV2025/papers/Chatziagapi_AV-Flow_Transforming_Text_to_Audio-Visual_Human-like_Interactions_ICCV_2025_paper.pdf).
+
+AV-Flow jointly generates speech, facial motion and head pose for photorealistic 4D avatars from text. In dyadic conversations it demonstrates an always-on avatar that actively listens and reacts to the user's audio-visual input, including expression backchannels.
+
+**Implication:** always-on dyadic 4D avatars with active listening and reactive facial behaviour predate the 2026 full-duplex papers.
+
+### 1.6 BASE (November 2026)
+
+**Paper:** Yang, Jiang & Liao, “BASE: A Backend-Agnostic Streaming Embodiment Layer for Full-Duplex Conversational Avatars.” arXiv:2611.30388, 23 November 2026. [Paper](https://arxiv.org/abs/2611.30388).
+
+BASE separates a dialogue model from its avatar embodiment. It uses only the emitted speech as its dialogue-model interface and a conversation-state manager to handle speaking, listening, idling, barge-in and proactive turns. It reformulates an offline two-second flow-matching gesture model into sliding-window streaming inference and introduces Drift-Aware History Perturbation to reduce accumulated motion-history errors. It reports FGD 0.342 on BEAT2, comparable to MIBURI's 0.333, and 82% forced-choice preference over MIBURI body motion.
+
+**Scope limitation:** BASE is an audio-driven body-motion embodiment layer, not a facial-behaviour generator. Its listening behaviour does not yet respond to the semantic content of what the user says. The reported user preference study is small and body-only.
+
+**Implication:** backend-agnostic streaming embodiment, speaking/listening state management and real-time body gesture streaming are also established. The audio-only interface trades away semantic understanding of user content.
+
+## 2. Full-duplex evaluation and datasets
+
+### 2.1 VideoFDB (2026)
+
+**Paper:** Mazumdar et al., “VideoFDB: Evaluating Full-Duplex Vision-Speech Capabilities in Conversational Agents.” arXiv:2605.30256. [Paper](https://arxiv.org/abs/2605.30256) · [Project/leaderboard](https://research.nvidia.com/labs/amri/projects/video-fdb/) · [Dataset](https://huggingface.co/datasets/nvidia/video-full-duplex-benchmark).
+
+VideoFDB provides:
+- 237 expert-annotated dyadic clips from natural video calls;
+- 11 conversational dynamics, including turn-taking, backchannels, gaze aversion, adaptors and affect displays;
+- separate perception and generation taxonomies;
+- 0–5 rubric scores and timing metrics;
+- a public evaluation space and leaderboard.
+
+The dataset is gated: access requires a request and acceptance of NVIDIA's dataset terms. It is not an unrestricted open dataset.
+
+**Implication:** a general full-duplex audiovisual conversational benchmark is already available. A new benchmark would need to target something VideoFDB does not evaluate, such as semantic function preservation across 3D rig families or style-specific perceptual equivalence.
+
+### 2.2 Seamless Interaction (2025)
+
+**Paper:** Agrawal et al., “Seamless Interaction: Dyadic Audiovisual Motion Modeling and Large-Scale Dataset.” arXiv:2506.22554. [Paper](https://arxiv.org/abs/2506.22554) · [Project](https://ai.meta.com/research/seamless-interaction/) · [Dataset/code](https://github.com/facebookresearch/seamless_interaction).
+
+The dataset contains 4,000+ hours of in-person dyadic interaction, 4,000+ participants, 65,000+ interactions, 5,000+ annotations and 1,300+ prompts. Meta reports models generating synchronized dyadic body motion and facial expressions from speech and interlocutor visual behaviour, with 2D and 3D rendering integrations and controllable emotion/expressivity.
+
+**Resource and licence implications:**
+- The dataset is CC-BY-NC 4.0, so it is non-commercial.
+- The full dataset is approximately 27 TB.
+- The repository offers smaller samples: a single example around 100 MB and a sample set around 1 GB; a full batch is around 50 GB.
+- Full-scale local training is not a realistic starting point for a budget-conscious individual PhD. A small licensed sample or selected interactions are the sensible first feasibility test.
+
+### 2.3 TurnBench (2026)
+
+**Paper:** Jiang et al., “TurnBench: A Multi-Domain Benchmark for Turn-Taking Dynamics in Spoken Dialogue.” arXiv:2608.25218; accepted to IEEE SLT 2026. [Paper](https://arxiv.org/abs/2608.25218) · [Code/data and leaderboard](https://github.com/SesameAILabs/turnbench) · [Dataset viewer](https://turnbench.sesame.com/).
+
+TurnBench contains 30 hours of triple-annotated dyadic speech, 154 dialogues and six conversation types, plus a 104-hour training set. It benchmarks 14 turn-taking systems for end-of-turn and interruption detection. The paper reports that interruption false positives vary significantly by conversation type and that no current system is simultaneously fast, selective and high-recall.
+
+**Scope limitation:** TurnBench is an audio turn-taking benchmark, not a facial animation or avatar-perception benchmark. Its dataset has a separate non-commercial licence prohibiting voice cloning; the code is MIT.
+
+### 2.4 Evaluation-method prior art
+
+Two important references should guide any proposed experiment:
+- GENEA Challenge 2022 evaluation (Kucherenko et al., 2024; DOI: https://doi.org/10.1145/3656374) used common motion data, common embodiments and a large crowdsourced evaluation. Objective metrics correlated poorly with human-likeness except FGD, and synthetic gestures remained less appropriate to speech than motion capture.
+- Wolfert, Henter & Belpaeme (2024), “Exploring the Effectiveness of Evaluation Practices for Computer-Generated Nonverbal Behaviour.” DOI: https://doi.org/10.3390/app14041460. Six user studies found that subtle listening behaviour is difficult to evaluate and that direct ratings of human-likeness/appropriateness can be more sensitive than questionnaires.
+
+**Implication:** a new evaluation must separate motion fidelity, timing, communicative appropriateness, human interpretation and avatar identity/style. A single geometric or distribution metric will not be enough.
+
+## 3. Competitor matrix
+
+| System | Full duplex | Facial output | User visual input | Semantic/context input | Cross-embodiment evidence | Main limitation for this comparison |
+|---|---|---|---|---|---|---|
+| Greta 2.1 | Listening/speaking modules | Real-time AU output | OpenFace client AUs | Dialog acts placeholder in inspected MODIFF pipeline | FAP/morph bindings exist; not full-duplex cross-rig study | Semantic conditioning incomplete in inspected code |
+| AV-Flow | Dyadic active listening | Facial + head + speech | User audio-visual | Text prompt and audio-visual reaction | 2D/3D rendering integrations | No demonstrated general rig-interoperability benchmark |
+| Moshi-Face | Yes | 3D mesh face tokens | User audio and face | Dialogue model state | Mesh codec, not cross-rig equivalence | No evidence of a generalized semantic rig adapter |
+| Avatar Forcing | Interactive speaking/listening | Head-avatar motion | User audio and motion | User conditions and preference optimization | Reference-image head avatar | Public repo lacks live conversation demo |
+| EvolvingAvatar | Speaking/listening | 3D head motion | User face video and dyadic audio | Context prediction and test-time adaptation | One head-generation framework | Code/data release not confirmed |
+| FacePlex | Yes | Facial tokens + Gaussian-splatting rendering | User audio in ongoing interaction | SemReact and semantic behaviour router | Gaussian-splatting avatar representation | Code/data marked TBD; no cross-rig benchmark shown |
+| Social Agent | Dyadic interaction | Primarily full-body motion | Interlocutor movement | LLM Director and social intentions | Not a facial-rig interoperability study | Full-body focus |
+| MindFlow | Dyadic speaking/listening | Facial animation | Dyadic audio | Chunk-State semantic pathway | No general heterogeneous-rig benchmark shown | Code/reproducibility not established |
+| BASE | Yes | No facial output | Audio/VAD | Audio-driven state manager | Backend-agnostic body embodiment | No semantic user-content or facial control |
+| VideoFDB | Evaluation benchmark | Scores facial/nonverbal outputs | Video and audio | Human event labels and rubric | Not a 3D rig benchmark | Gated dataset; no rig-family equivalence test |
+
+This is a targeted comparison, not a completed systematic review. “Not shown” is not proof that a capability does not exist.
+
+## 4. Revised possible research direction
+
+The original broad framework should not be submitted as a novelty claim. Most of its components are already implemented.
+
+The most defensible remaining *hypothesis to investigate* is:
+
+> **Cross-embodiment functional equivalence for full-duplex nonverbal behaviour:** how can the same conversational communicative function be rendered in real time across heterogeneous photorealistic and stylised facial rigs while preserving timing, perceptual clarity and avatar-specific behavioural identity?
+
+This is narrower than a general autonomous digital human framework. It would focus on the intersection of two mature areas:
+1. full-duplex conversational behaviour generation (Greta, FacePlex, Moshi-Face, EvolvingAvatar, AV-Flow, MindFlow);
+2. semantic face control, rig binding, automatic rigging and retargeting (AsapRealizer, SmartBody, TopoRig, OmniFaceRig, NFS and related work).
+
+A possible research design would:
+- define a rig-independent set of communicative facial/head events and temporal constraints;
+- characterize each target rig's supported controls and expressive limitations;
+- compare direct FAP/AU mappings, configured semantic bindings and learned adapters;
+- render the same full-duplex interaction scenarios on photorealistic and stylised avatars;
+- measure timing, action/control fidelity, human recognition of intended communicative function, naturalness and identity/style consistency;
+- test failure cases where a target rig cannot express a source behaviour and must select a functionally adequate alternative.
+
+This is **not yet a proven gap**. The contribution could be incremental if the literature already contains equivalent cross-rig semantic evaluation. The next review must search for work on cross-avatar conversational behaviour retargeting, semantic equivalence metrics, style/identity preservation and full-duplex 3D avatar benchmarks.
+
+## 5. Feasibility and resource decision
+
+- Do not download the full 27 TB Seamless Interaction dataset. Start with one 100 MB example or a 1 GB sample set and verify licence, annotations and feature coverage.
+- VideoFDB access is gated; request access only if its licence and research protocol fit the planned study.
+- Avatar Forcing has public inference code and downloadable checkpoints but its README says the live conversation application is not included; reported real-time configuration uses an H100-class GPU.
+- FacePlex code/data are still marked TBD.
+- EvolvingAvatar code/data were announced for future release but were not confirmed available.
+- BASE is a recent preprint and is body-motion/audio-driven, not a facial rig solution.
+- No model was installed, built or executed in this audit.
+
+## 6. Research decision
+
+Do not rewrite the doctoral proposal yet. The current proposal title may remain a working vision, but its broad integrated framework is not a sufficient research contribution.
+
+The next stage should be a systematic search specifically around:
+- semantic facial behaviour retargeting across heterogeneous rigs;
+- communicative-function equivalence and perceptual evaluation;
+- cross-avatar preservation of behavioural identity/style;
+- full-duplex facial behaviour under target-rig limitations;
+- interaction benchmark design beyond video-only or audio-only evaluation.
+
+Only after that search should the thesis question be frozen.
