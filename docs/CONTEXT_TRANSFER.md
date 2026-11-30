@@ -312,3 +312,18 @@ STEER closes the general combination of full-duplex semantic facial control and 
 - Repaired CSV line boundaries and verified 73 CSV records with unique sequential IDs SEED-0001 through SEED-0073.
 - Renamed BibTeX keys; verified 72 unique bibliography entries. The Choi metadata discrepancy remains visible as two seed IDs but one deduplicated BibTeX entry.
 - Updated pilot search log, reference catalogue and changelog. Do not rely on the earlier 68/69 reference counts in historical notes.
+
+
+## 2026-11-30 — Standing working instruction from user
+
+For FAGEN Reborn, proceed autonomously according to research best practice. Do not wait for the user to write every instruction, approve routine steps, or repeatedly ask for a go-ahead. Ask only consequential, difficult questions when essential information cannot be established responsibly from evidence or prior context. Make defensible decisions, document assumptions and evidence, maintain the repository, and clearly distinguish verified findings from hypotheses. Do not overstate novelty or fabricate research progress.
+
+## 2026-11-30 — Revised facial-specific research direction
+
+- Full-text audits added for STEER, ROSE, Zhu & Joslin (2024), and Omens et al. (2026).
+- New direct competitor matrix: `docs/DIRECT_COMPETITOR_MATRIX_v0.1.md`.
+- Modern prior-art audit expanded with exact capabilities and author-stated limitations.
+- Systematic literature review protocol amended to v0.6 with Q23–Q27, focusing on topology-agnostic rig calibration, facial control capability inference, constrained semantic action transfer, cross-embodiment functional validation and stylized/nonhuman faces.
+- Pilot search log updated with P-0011 to P-0015. These are targeted web/full-text searches, not formal database searches.
+- The current candidate is robust semantic facial control across heterogeneous rigs. It is only a hypothesis; no novelty claim is approved and the doctoral proposal remains unchanged.
+- Important evidence: Zhu & Joslin already retarget semantic FACS/muscle actions to nonhuman faces, but report manual patch scalars and difficulty with highly stylized/animal topology. Omens et al. already calibrate rig semantics, but use the same rig framework for tracking and animation. STEER already combines dyadic partner-aware motion with explicit gaze/head/emotion controls; ROSE already learns a shared human/digital-human/robot facial latent.
