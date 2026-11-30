@@ -152,3 +152,9 @@ Added SEED-0036 after retrieving and inspecting the full doctoral thesis. The th
 - This closes standalone novelty claims for shared cross-embodiment facial-motion representations and text/audio-driven execution across those embodiments.
 - ROSE's inspected paper does not establish dialogue-state planning or perceptual preservation of specific communicative functions after interruption; this is only an unproven evaluation/problem intersection, not a confirmed gap.
 - Expanded docs/MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md. The doctoral proposal remains unchanged.
+
+
+## 2026-11-30 — INFP and EvolvingAvatar clarification
+- Added INFP (CVPR 2025) as an earlier direct full-duplex speaker/listener head-generation competitor.
+- Qualified EvolvingAvatar: test-time adaptation is demonstrated on recorded audiovisual data, not a live user study with feedback from generated avatar motion.
+- Added SEED-0063 to the pilot register and bibliography.
