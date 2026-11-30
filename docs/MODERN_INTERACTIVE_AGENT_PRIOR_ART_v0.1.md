@@ -456,3 +456,8 @@ The official repository states that it includes real-time interaction and stream
 **Reproducibility boundary:** The official source repository is public and MIT-licensed, but pretrained model assets, processed data and third-party dependencies have their own terms. No installation, build, inference run, model download or benchmark reproduction was performed. The physical deployment uses a Unitree G1; compute requirements and hardware assumptions must be extracted before treating it as a feasible baseline on personal hardware.
 
 **Decision:** keep the doctoral proposal unchanged. The project may need a different central research problem rather than a more elaborate integration of existing systems.
+
+
+## Additional direct competitors
+
+DIM (ECCV 2024) jointly models speaker/listener motion and generates 3D listener facial motion. DiTaiListener (ICCV 2025) generates high-fidelity partner-conditioned listener video with long-form temporal refinement and human evaluation. MagicPose (ICML 2024) performs identity-aware facial-expression retargeting. STEER (2026) combines partner-aware speaking/listening motion, explicit gaze/head/emotion controls, causal generation and a learned FLAME-to-Gaussian-avatar bridge at 25 fps. STEER is the closest current competitor; the remaining possible distinction is arbitrary heterogeneous/stylized rig generalization with validated communicative-function and identity preservation, not yet a proven gap.
