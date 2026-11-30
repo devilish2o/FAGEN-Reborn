@@ -166,3 +166,11 @@ Added SEED-0036 after retrieving and inspecting the full doctoral thesis. The th
 - Updated the CSV reference register, BibTeX bibliography and reference catalogue. The CSV now has 68 seed IDs; BibTeX has 67 entries after deduplication.
 - Corrected the research assessment: interruption-aware facial reactions, gesture-phase recovery and continuous adaptation are established prior art. The remaining cross-rig communicative-function evaluation question is unproven and may be too narrow.
 - No positive novelty claim is established; central doctoral proposal remains unchanged.
+
+
+## 2026-11-30 — ProAct (SIGGRAPH Asia 2026) added as direct competitor
+- Inspected ProAct's official project page, arXiv metadata and public implementation README.
+- Confirmed its dual-system architecture combines bounded conversational memory, long-horizon social reasoning, proactive behaviour planning and continuous low-latency nonverbal motion generation on a physical humanoid.
+- Added SEED-0069 to the pilot CSV, BibTeX, pilot search log and reference catalogue.
+- The broad dual-timescale autonomous-agent architecture is not a defensible novelty claim. ProAct focuses on humanoid body motion rather than facial-rig semantics; any facial-specific gap remains unproven.
+- The proposal remains unchanged. No code was installed or executed and no benchmark was reproduced.
