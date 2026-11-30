@@ -1,19 +1,19 @@
 # FAGEN Reborn — Reference Catalogue
 
-**Snapshot:** 29 November 2026  
+**Snapshot:** 30 November 2026  
 **Purpose:** Working bibliography for the exploratory literature review.  
 **Status:** Transcribed from the pilot register; not yet a verified thesis bibliography.
 
 ## Files
 
-- [BibTeX bibliography](fagen_reborn_references.bib) — 35 unique bibliographic works, with source links and research notes.
-- [CSV reference register](fagen_reborn_references.csv) — all 36 seed IDs, preserving the duplicated Choi et al. record so its metadata discrepancy remains visible.
+- [BibTeX bibliography](fagen_reborn_references.bib) — 45 unique bibliographic works, with source links and research notes.
+- [CSV reference register](fagen_reborn_references.csv) — all 46 seed IDs, preserving the duplicated Choi et al. record so its metadata discrepancy remains visible.
 - [Pilot search log and annotated seed register](../docs/PILOT_SEARCH_LOG_AND_SEED_STUDIES_v0.1.md) — full provenance, observations, implications and outstanding checks.
 
 ## Reference accounting
 
-- **36 seed IDs** are transcribed in the pilot register.
-- **35 unique DOI/title-level works** are represented in the deduplicated BibTeX bibliography.
+- **46 seed IDs** are transcribed in the pilot register.
+- **45 unique DOI/title-level works** are represented in the deduplicated BibTeX bibliography.
 - SEED-0005 and SEED-0022 point to the same DOI (10.1111/cgf.15263) and title, but list 2024 and 2025 respectively. Both rows are retained in the CSV for traceability and combined into one BibTeX entry pending publisher-metadata verification.
 - RESOURCE-0001 is the Neural Face Skinning implementation/reproducibility audit, not a separate scientific publication; it is documented in the pilot Markdown register but not counted as a bibliography entry.
 
@@ -40,3 +40,8 @@ See [Capability-Constrained Facial Realisation: Prior-Art Assessment](../docs/CA
 ## Critical competitor added
 
 SEED-0036 records Bevacqua's 2009 doctoral thesis. It is a major direct competitor: communicative-function planning, per-agent modality preferences, alternative signal-combination selection, modality conflict resolution, BML/FAP/BAP realisation and Greta/AIBO cross-embodiment mapping are all described. Its AIBO mapping is ad hoc, which leaves only a narrow, unconfirmed question around automated/generalised capability modelling and empirical facial-function preservation across heterogeneous rigs.
+
+
+## Modern interactive-agent references added — 30 November 2026
+
+SEED-0037 through SEED-0046 add Greta 2.0, Social Agent, MindFlow, SCORE, GenECA, Echo, the joint personality-emotion framework, UIST uncertainty expression, RUTH and a 2026 identity-continuity thesis. The register records evidence depth and outstanding checks individually. Several entries are abstract- or metadata-level only and are not treated as completed full-text reviews.
