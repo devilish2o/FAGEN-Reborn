@@ -247,3 +247,13 @@ Further research identified ROSE (2026), a shared facial-motion latent space acr
 The only remaining candidate is now full-duplex conversational facial behaviour transferred across heterogeneous photorealistic/stylized rigs with preservation of communicative function, timing and perceived agent identity. This remains an unproven intersection hypothesis, not a novelty claim.
 
 New document: docs/CROSS_EMBODIMENT_FUNCTIONAL_EQUIVALENCE_AUDIT_v0.1.md.
+
+
+## 2026-11-30 — Direct facial-interruption prior-art correction
+
+- Cafaro et al. (2019) directly model multimodal nonverbal reactions to user interruptions, including facial smile and eyebrow controls, rendered through VIB/Greta with FML/BML and evaluated through an interactive user study.
+- Kim et al. (SIGGRAPH Asia 2024) use gesture phases and retraction transitions to preserve communicative gesture content while handling sudden interruption.
+- Reidsma et al. (2011) already demonstrate on-the-fly multimodal behaviour modification while the virtual human is speaking; Crook et al. (2010) cover affect-aware social-dialogue barge-in.
+- Therefore, generic interruption-aware facial reactions, gesture recovery and continuous adaptation are not defensible novelty claims.
+- The possible intersection—communicative-function preservation under interruption across heterogeneous facial rigs—remains unproven and may be too narrow. It must be searched systematically before any proposal pivot.
+- Updated `docs/MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md`. The central doctoral proposal remains unchanged. No code, experiments or systematic database searches have been completed.
