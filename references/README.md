@@ -47,3 +47,8 @@ SEED-0036 records Bevacqua's 2009 doctoral thesis. It is a major direct competit
 SEED-0037 through SEED-0046 add Greta 2.0, Social Agent, MindFlow, SCORE, GenECA, Echo, the joint personality-emotion framework, UIST uncertainty expression, RUTH and a 2026 identity-continuity thesis. The register records evidence depth and outstanding checks individually. Several entries are abstract- or metadata-level only and are not treated as completed full-text reviews.
 
 - SEED-0047 adds Sonlu, Güdükbay & Durupinar (2021), a multimodal personality-expression framework.
+
+
+## Modern interactive-agent prior-art audit
+
+See [Modern Interactive-Agent Prior-Art Audit](../docs/MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md) for Greta 2.0/2.1, Social Agent, MindFlow, SCORE, GenECA, Echo, personality-consistency and uncertainty-expression competitors.
