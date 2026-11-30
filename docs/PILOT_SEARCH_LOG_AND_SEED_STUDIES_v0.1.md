@@ -844,7 +844,7 @@ The modern search materially weakens the broad proposal. Context-aware LLM plann
 
 ## 14. Updated pilot accounting and decision
 
-The CSV now contains 63 seed IDs (SEED-0001 through SEED-0063, with one duplicate DOI/title record retained for traceability). The deduplicated BibTeX contains 62 bibliographic works. These are pilot seed records, not formally screened included studies. No PRISMA count is available.
+The CSV now contains 67 seed IDs (SEED-0001 through SEED-0067, with one duplicate DOI/title record retained for traceability). The deduplicated BibTeX contains 66 bibliographic works. These are pilot seed records, not formally screened included studies. No PRISMA count is available.
 
 The full-duplex audit closes generic novelty claims around full-duplex avatar generation, speaking/listening facial motion, semantic reaction routing, online conversational adaptation and generic evaluation benchmarks.
 
@@ -973,3 +973,49 @@ The direct interruption evidence now includes:
 - affect-aware social-dialogue barge-in (Crook et al., SEED-0068).
 
 Together with ROSE (SEED-0059), these sources further narrow the possible intersection to function-level conversational evaluation across heterogeneous facial embodiments after interruption/replacement. This remains a hypothesis and may not support a sufficiently broad PhD contribution. Formal screening and systematic database searching remain outstanding.
+
+
+## 17. Additional dyadic listener and identity-aware retargeting prior art (30 November 2026)
+
+### Search log addition
+
+| Search ID | Source | Date | Query | Purpose | Outcome |
+|---|---|---|---|---|---|
+| P-0026 | CVF, ECCV proceedings, PMLR and project/code pages | 2026-11-30 | dyadic interaction modeling listener facial motion diffusion high fidelity listener video generation semantic dyadic head avatar controls identity-aware facial retargeting | Identify closest listener-generation and avatar-bridge competitors | Identified DIM (ECCV 2024), DiTaiListener (ICCV 2025), MagicPose (ICML 2024) and STEER (2026). |
+
+### SEED-0064 — DIM: Dyadic Interaction Modeling for Social Behavior Generation
+
+**Citation:** Tran, M., Chang, D., Siniukov, M. & Soleymani, M. (2024). *ECCV 2024*, LNCS 15095, pp. 484–503. DOI: https://doi.org/10.1007/978-3-031-72913-3_27.  
+**Evidence:** Full ECCV paper and project page inspected.  
+**Finding:** Masked/contrastive pretraining jointly models speaker and listener motion, learns dyadic context, and uses VQ-VAE latents to generate 3D listener facial motions, expressions, blinks and head gestures.  
+**Implication:** Dyadic context representation and 3D listener facial generation are established.  
+**Outstanding:** Inspect code, dataset licence, training compute and user evaluation.
+
+### SEED-0065 — DiTaiListener: Controllable High Fidelity Listener Video Generation with Diffusion
+
+**Citation:** Siniukov, M. et al. (2025). *ICCV 2025*, pp. 11991–12001. DOI: https://doi.org/10.1109/ICCV51701.2025.01115.  
+**Evidence:** Full CVF paper, supplementary and project page inspected.  
+**Finding:** Causal temporal multimodal adapter generates listener response segments conditioned on speaker audio/facial motion; a second video-diffusion stage refines transitions for long-form temporal continuity. Human studies favour its feedback, diversity and smoothness.  
+**Implication:** High-fidelity partner-conditioned listener behaviour and long-form continuity are established.  
+**Outstanding:** Inspect code/checkpoint release, compute and user-study instruments.
+
+### SEED-0066 — MagicPose: Realistic Human Poses and Facial Expressions Retargeting with Identity-aware Diffusion
+
+**Citation:** Chang, D. et al. (2024). *Proceedings of the 41st International Conference on Machine Learning*, PMLR 235, pp. 6263–6285.  
+**Evidence:** Full PMLR paper/abstract inspected; code link available from publisher.  
+**Finding:** Identity-aware diffusion retargets 2D human poses and facial expressions while preserving appearance and generalizing to unseen identities without per-identity fine-tuning.  
+**Implication:** Identity-preserving facial-expression retargeting is established, although the work is 2D and not a 3D rig capability model.  
+**Outstanding:** Inspect code, data, evaluation and limitations for 3D transfer.
+
+### SEED-0067 — STEER: Steerable Dyadic Head Avatars
+
+**Citation:** Teotia, K., Rhodin, H., Kim, H., Habermann, M. & Theobalt, C. (2026). arXiv:2607.23840. https://arxiv.org/abs/2607.23840  
+**Evidence:** Full paper PDF, project page and official GitHub README inspected.  
+**Finding:** Partner audio/motion and target audio condition a causal flow-matching generator with explicit gaze, head-rhythm and emotion controls. It outputs 61-D FLAME motion and maps it through a learned translator into a Universal Gaussian Head-Avatar Prior. The project reports 25 fps live deployment and 10,555 filtered clips (9,790 train, 765 held-out).  
+**Implementation/resource:** Inference code and annotations are CC BY-NC 4.0. FLAME 2020 is separately licensed; the STEER prior checkpoint is 639 MB and motion AE 6 MB; GPU required.  
+**Implication:** Full-duplex partner-aware facial behaviour, semantic gaze/head/emotion controls, causal generation and an avatar bridge are already combined. The demonstrated bridge is to a photorealistic Gaussian head prior, not arbitrary heterogeneous/stylized rigs.  
+**Outstanding:** Reproduce inference, inspect full evaluation and test whether the avatar bridge generalizes beyond the supplied FLAME/Gaussian pipeline.
+
+## 18. Updated novelty decision
+
+STEER is the closest current competitor to the narrowed FAGEN Reborn concept. The general combination of full-duplex facial behaviour, semantic controls, causal generation and avatar rendering is not novel. The only possible remaining research question is whether communicative function, timing and perceived identity can be preserved when such behaviours are transferred to genuinely heterogeneous facial rigs and stylized/photorealistic styles. This remains an unproven hypothesis and must be compared directly with STEER, Pose-Based Facial Animation Retargeting, ROSE, FacePlex and prior semantic retargeting.
