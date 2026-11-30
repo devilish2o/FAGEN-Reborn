@@ -106,3 +106,11 @@ Added SEED-0036 after retrieving and inspecting the full doctoral thesis. The th
 - Recorded the absence of a visible LICENSE file in the inspected repository tree as a reuse-rights blocker.
 - Expanded the P-GEM assessment using the full paper and ETH dissertation, noting text-only evaluation and the absence of human believability ratings.
 - Updated SEED-0042 evidence notes and the pilot search log.
+
+
+## 2026-11-30 — Greta 2.1 source-code audit
+- Inspected MODIFF VQ-VAE real-time facial inference code, model checkpoints/configuration and turn-management integration.
+- Confirmed OpenFace AU input, VQ-VAE/E3 facial AU prediction, optional audio, temporal chunking and TCP streaming.
+- Recorded the source-level limitation that dialog acts are currently a zero placeholder and Mistral integration is pending.
+- Updated SEED-0037, modern prior-art and competitor implementation audits.
+- No build/run or reproduction performed.
