@@ -202,3 +202,10 @@ The separate Sam VAP integration handles reactive turn-taking/backchannels and m
 The repository README states that the master branch is GPL-3.0 and the master-lgpl branch preserves a previous LGPL-3.0 version. The README also documents Java 8, Windows-oriented setup and external speech/rendering dependencies. This is useful reproducibility context, but the project was not built or run.
 
 **Implication:** Greta 2.1 is an even closer competitor than the initial README-only review suggested: it has a working streaming facial response pipeline, explicit temporal chunking and a separate real-time turn-taking module. The observed limitation is the current lack of populated dialog-act conditioning in the checked-in MODIFF VQ-VAE pipeline. Any claimed gap must be specifically about what this missing semantic-conditioning layer adds, and must be compared with MindFlow, Echo, Social Agent and other systems before novelty can be asserted.
+
+
+## 7. Full-duplex avatar prior-art update
+
+A further audit identifies FacePlex, Moshi-Face, Avatar Forcing, EvolvingAvatar, AV-Flow and BASE as direct full-duplex avatar competitors. VideoFDB, Seamless Interaction and TurnBench provide complementary evaluation datasets/benchmarks. The detailed comparison and resource/licensing assessment are in [Full-Duplex Avatar Prior-Art Audit](FULL_DUPLEX_AVATAR_PRIOR_ART_v0.1.md).
+
+The remaining hypothesis is not a generic autonomous avatar framework. It is cross-embodiment functional equivalence for full-duplex nonverbal behaviour across heterogeneous photorealistic/stylised rigs. This remains unproven and must be systematically searched before proposal revision.
