@@ -98,3 +98,11 @@ Added SEED-0036 after retrieving and inspecting the full doctoral thesis. The th
 - Recorded a possible but unproven longitudinal nonverbal identity-continuity research hypothesis.
 - Added docs/MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md.
 - Kept the doctoral proposal unchanged pending a problem-first pivot and systematic database searches.
+
+
+## 2026-11-30 — Echo source-code audit
+- Inspected the Echo-Motion/Echo public README, history manager, LLM extraction scripts, prompt suite and diffusion integration scripts.
+- Confirmed its focus on hierarchical dialogue semantics and full-body motion generation rather than a live facial-expression avatar runtime.
+- Recorded the absence of a visible LICENSE file in the inspected repository tree as a reuse-rights blocker.
+- Expanded the P-GEM assessment using the full paper and ETH dissertation, noting text-only evaluation and the absence of human believability ratings.
+- Updated SEED-0042 evidence notes and the pilot search log.
