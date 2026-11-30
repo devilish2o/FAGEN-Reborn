@@ -172,3 +172,22 @@ The Neural Face Skinning code/reproducibility audit was renumbered RESOURCE-0001
 ## Critical prior-art discovery — Bevacqua (2009)
 
 Full thesis retrieved and inspected. It implements communicative-intention-based listener planning, per-modality preferences, signal-combination selection, same-modality conflict resolution, BML, MPEG-4 FAP/BAP animation and a Greta/AIBO cross-embodiment example. AIBO's limited facial expressivity is handled by an ad hoc mapping (e.g. smile to tail wag, ear movement and lights). This substantially narrows the possible novelty to automated/generalised facial-rig capability modelling and empirically validated function preservation, still unconfirmed. See docs/CAPABILITY_CONSTRAINED_FACIAL_REALISATION_PRIOR_ART_v0.1.md.
+
+
+## 2026-11-30 research update — competitor audit
+
+The targeted competitor audit has advanced from paper-level review to selected public source-code inspection.
+
+Key findings:
+- Bevacqua (2009) remains the strongest direct historical competitor. The institutional thesis PDF was inspected at primary-source level, including the backchannel lexicon, architecture, signal selection, AIBO application and future work.
+- Public Greta source contains Bevacqua-attributed BackchannelTrigger.java plus the associated SignalSelector, MultimodalSignalSelector, BehaviorSet and DynamicLine classes. These implement configurable triggers, multimodal candidate selection, per-modality parameters, and timing/resource checks. The original AIBO mechanical adapter was not located in that public repository.
+- EVA (2014) already covers hierarchical expressive templates, personality/communicative-function modulation, online interruption and recovery.
+- AsapRealizer source confirms avatar-specific face bindings to face units, including morph and FAP paths.
+- SmartBody source confirms FACS/AU face-request parsing and invalid request rejection.
+- TopoRig (2026) and OmniFaceRig (2026) make generic automatic/topology-agnostic FACS rigging an indefensible standalone novelty claim.
+- The narrowed candidate is no longer automatic rigging. The next search must test long-horizon conversational coherence, interruption/recovery and uncertainty-aware nonverbal planning against modern systems.
+
+**Current verdict:** no defensible novelty claim has yet been established. The original broad framework proposal should remain provisional until the modern interactive-agent comparison and systematic database search are completed.
+
+New audit document: docs/COMPETITOR_IMPLEMENTATION_AUDIT_v0.1.md.
+Expanded assessment: docs/CAPABILITY_CONSTRAINED_FACIAL_REALISATION_PRIOR_ART_v0.1.md.
