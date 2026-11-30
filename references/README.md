@@ -6,14 +6,14 @@
 
 ## Files
 
-- [BibTeX bibliography](fagen_reborn_references.bib) — 62 unique bibliographic works, with source links and research notes.
-- [CSV reference register](fagen_reborn_references.csv) — all 63 seed IDs, preserving the duplicated Choi et al. record so its metadata discrepancy remains visible.
+- [BibTeX bibliography](fagen_reborn_references.bib) — 66 unique bibliographic works, with source links and research notes.
+- [CSV reference register](fagen_reborn_references.csv) — all 67 seed IDs, preserving the duplicated Choi et al. record so its metadata discrepancy remains visible.
 - [Pilot search log and annotated seed register](../docs/PILOT_SEARCH_LOG_AND_SEED_STUDIES_v0.1.md) — full provenance, observations, implications and outstanding checks.
 
 ## Reference accounting
 
-- **63 seed IDs** are transcribed in the pilot register.
-- **62 unique DOI/title-level works** are represented in the deduplicated BibTeX bibliography.
+- **67 seed IDs** are transcribed in the pilot register.
+- **66 unique DOI/title-level works** are represented in the deduplicated BibTeX bibliography.
 - SEED-0005 and SEED-0022 point to the same DOI (10.1111/cgf.15263) and title, but list 2024 and 2025 respectively. Both rows are retained in the CSV for traceability and combined into one BibTeX entry pending publisher-metadata verification.
 - RESOURCE-0001 is the Neural Face Skinning implementation/reproducibility audit, not a separate scientific publication; it is documented in the pilot Markdown register but not counted as a bibliography entry.
 
@@ -69,3 +69,8 @@ SEED-0059 through SEED-0062 add ROSE, avatar retargeting effects on conversation
 ## Cross-temporal and interruption references — 30 November 2026
 
 SEED-0064 through SEED-0068 add CTEM (CHI 2026), Cafaro et al. on facial/nonverbal interruption reactions, Kim et al. on gesture-phase interruption recovery, Reidsma et al. on continuous virtual-human interaction, and Crook et al. on affect-aware barge-in. See [Modern Interactive-Agent Prior-Art Audit](../docs/MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md).
+
+
+## Dyadic listener and controllable avatar references — 30 November 2026
+
+SEED-0064 through SEED-0067 add DIM, DiTaiListener, MagicPose and STEER. STEER is the closest current competitor to the remaining cross-rig hypothesis.
