@@ -68,7 +68,7 @@ EvolvingAvatar:
 - introduces InterHead-Bench, a 455.95-hour benchmark;
 - reports improved conversational motion statistics as the conversation unfolds, including an 11.1% reduction in mismatch on its hardest out-of-distribution split.
 
-**Code/data status:** the project page says code and data will be publicly released; release was not confirmed during this audit.
+**Code/data status:** the project page says code and data will be publicly released; release was not confirmed during this audit. The paper's experiments use recorded conversations and do not demonstrate a live user study in which people react to the generated avatar. The authors identify live interaction as future work; there is no evidence that the avatar learns from the effect of its generated motion on a live partner.
 
 **Implication:** online adaptation, persistent within-conversation behavioural learning and speaking/listening generation are already direct prior art.
 
@@ -89,6 +89,16 @@ BASE separates a dialogue model from its avatar embodiment. It uses only the emi
 **Scope limitation:** BASE is an audio-driven body-motion embodiment layer, not a facial-behaviour generator. Its listening behaviour does not yet respond to the semantic content of what the user says. The reported user preference study is small and body-only.
 
 **Implication:** backend-agnostic streaming embodiment, speaking/listening state management and real-time body gesture streaming are also established. The audio-only interface trades away semantic understanding of user content.
+
+### 1.7 INFP (CVPR 2025)
+
+**Paper:** Zhu et al., “INFP: Audio-Driven Interactive Head Generation in Dyadic Conversations.” CVPR 2025, pp. 10667–10677. DOI: https://doi.org/10.1109/CVPR52734.2025.00997. [Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Zhu_INFP_Audio-Driven_Interactive_Head_Generation_in_Dyadic_Conversations_CVPR_2025_paper.html) · [Project/code/data](https://grisoon.github.io/INFP/).
+
+INFP takes dual-track audio from a dyadic conversation and a single portrait image, then dynamically synthesizes an agent head that alternates between speaking and listening without explicit manual role switching. It learns facial communicative behaviour in a low-dimensional motion latent space and maps dyadic audio to those motion codes. The project introduces the DyConv dataset and reports inference above 40 FPS on an NVIDIA Tesla A10.
+
+**Scope limitation:** the model is driven by dual-track audio; it does not use the partner's visual behaviour as an input. It is a single portrait/head-generation framework, not a general heterogeneous-rig adapter or an LLM-based semantic planner.
+
+**Implication:** interactive speaker/listener head generation and audio-driven dyadic facial behaviour were already established in 2025, before the 2026 full-duplex systems.
 
 ## 2. Full-duplex evaluation and datasets
 
