@@ -193,3 +193,12 @@ Added SEED-0036 after retrieving and inspecting the full doctoral thesis. The th
 - Retained topology-agnostic facial capability inference and function-preserving constrained realisation only as unproven research hypotheses.
 - Recorded user's standing instruction to proceed autonomously and ask only consequential questions.
 - Proposal unchanged; no code reproduction or experiments claimed.
+
+
+## 2026-11-30 — TopoRig and constrained robot transfer prior art
+- Added full-text audits of TopoRig (2026 preprint), Choi et al. local-patch retargeting and Schwarz et al. (2026) automated expression transfer to Ameca.
+- TopoRig closes topology-agnostic FACS-conditioned facial rigging as a broad novelty claim. Choi et al. and Blanco i Ribera et al. close generic stylized semantic retargeting and range-of-motion alignment. Schwarz et al. close generic constrained actuator mapping and static/dynamic basic-emotion recognition evaluation as novelty claims.
+- Added SEED-0074 and SEED-0075. Verified 75 unique CSV seed IDs and 74 unique BibTeX entries.
+- Amended review protocol to v0.8 with Q32–Q34 on function-to-signal alternatives, perceptual preservation and capability-aware online multimodal arbitration. Formal database searches remain outstanding.
+- Remaining candidate is dialogue-level communicative-function preservation with online facial feasibility, arbitration and context-appropriate cross-modal fallback. This is under severe prior-art pressure from Bevacqua and Axelsson et al.; no novelty claim approved.
+- No proposal rewrite, code reproduction or experiment claimed.
