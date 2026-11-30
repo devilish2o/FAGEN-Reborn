@@ -720,3 +720,22 @@ The modern search materially weakens the broad proposal. Context-aware LLM plann
 **Implication:** Echo is a strong source-level competitor for hierarchical semantic dialogue analysis and LLM-guided full-body motion generation, but less direct for facial animation, live turn-taking or an autonomous real-time avatar. It closes the generic hierarchical semantic analysis and context-to-motion claim.
 
 **Outstanding:** Inspect the paper's experiments and supplementary material; check TWH-GENEA2023 dataset licence and availability; determine exact model checkpoints and compute requirements; ask authors about code licensing before reuse. No code was built or executed.
+
+
+### SEED-0037 source-code follow-up — Greta 2.1 (30 November 2026)
+
+**Repository:** https://github.com/isir/greta  
+**Files inspected:** repository README, MODIFFVQ/RealTimePipeVQ.py, model files/configuration and TurnManagementModel.java metadata.
+
+**Implementation observations:**
+- Real-time OpenFace client input contains 17 AUs and is forwarded to Python over TCP port 5963.
+- A VQ-VAE plus E3 conditional transformer predicts therapist/avatar AUs and sends them back to Greta over TCP port 5561.
+- The pipeline uses 18-frame chunks and an eight-chunk context window; optional Wav2Vec2 audio features are supported.
+- VQ-VAE and predictor checkpoints are checked into the public repository (about 3.86 MB and 21.5 MB respectively), along with normalization statistics.
+- The source header explicitly says dialog acts are currently a zero placeholder and Mistral integration is pending.
+- Separate Sam VAP integration handles turn-taking/backchannels; its checkpoints are not stored in Git.
+- The README states GPL-3.0 for master and an older LGPL-3.0 master-lgpl branch; setup is Java 8/Windows-oriented and uses external speech/rendering dependencies.
+
+**Implication:** Greta 2.1 already implements real-time interlocutor-conditioned facial response and a separate reactive turn-taking module. The inspected MODIFF facial pipeline does not yet establish semantic dialogue-act-conditioned facial planning because the dialog-act input is a zero placeholder. This limitation is a comparison target, not proof of a new gap.
+
+**Outstanding:** Build/run Greta, inspect model training data and evaluation, verify the actual dialog-act conditioning path and compare with MindFlow/Echo. No reproduction was attempted.
