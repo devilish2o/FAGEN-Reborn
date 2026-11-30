@@ -327,3 +327,13 @@ For FAGEN Reborn, proceed autonomously according to research best practice. Do n
 - Pilot search log updated with P-0011 to P-0015. These are targeted web/full-text searches, not formal database searches.
 - The current candidate is robust semantic facial control across heterogeneous rigs. It is only a hypothesis; no novelty claim is approved and the doctoral proposal remains unchanged.
 - Important evidence: Zhu & Joslin already retarget semantic FACS/muscle actions to nonhuman faces, but report manual patch scalars and difficulty with highly stylized/animal topology. Omens et al. already calibrate rig semantics, but use the same rig framework for tracking and animation. STEER already combines dyadic partner-aware motion with explicit gaze/head/emotion controls; ROSE already learns a shared human/digital-human/robot facial latent.
+
+
+## 2026-11-30 — TopoRig and constrained robot transfer findings
+- Added TopoRig (SEED-0074): topology-agnostic FACS-conditioned deformation across unseen mesh topologies. This closes topology-agnostic rigging as a standalone novelty claim.
+- Added Schwarz et al. (SEED-0075): automated human expression capture, 52 MediaPipe blendshape coefficients mapped to 13 Ameca actuators, simulation-in-the-loop optimization and a 40-participant recognition/realism study.
+- Choi et al. and Blanco i Ribera et al. establish stylized semantic retargeting and range-of-motion alignment. Do not claim these as absent.
+- Protocol amended to v0.8 with Q28–Q34. These are proposed query families only; formal Scopus/Web of Science/ACM/IEEE searches are still outstanding.
+- The remaining candidate is dialogue-level communicative-function preservation with online facial feasibility, arbitration and cross-modal fallback. This is severely constrained by Bevacqua (2009) and Axelsson et al. (2022), which already cover alternative signal selection and modality conflict handling. No novelty claim is approved.
+- Reference register verified at 75 unique CSV seed IDs and 74 unique BibTeX entries.
+- User's standing instruction remains: proceed autonomously using best practice; do not wait for routine approval; ask only consequential, genuinely necessary questions.
