@@ -238,3 +238,12 @@ New document: docs/FULL_DUPLEX_AVATAR_PRIOR_ART_v0.1.md.
 - The failure case is a hypothesis, not a demonstrated gap. No positive novelty claim is established.
 - Do not revise the central doctoral proposal yet. Next: inspect Echo's full paper and CTEM's full evaluation, compare Elckerlyc/Asap interruption semantics, and conduct logged scholarly database searches for communicative-function preservation after interruption and cross-embodiment semantic equivalence.
 - No code was built, no experiments were performed and no systematic database search is claimed.
+
+
+## 2026-11-30 — Cross-embodiment facial prior art
+
+Further research identified ROSE (2026), a shared facial-motion latent space across human/digital-human/robot embodiments; Pose-Based Facial Animation Retargeting (2026), FACS-pose transfer across rigs; Blanco i Ribera et al. (2017), semantic facial retargeting to stylized characters; and Nyatsanga et al. (2025), empirical studies of functional/social communication after avatar retargeting.
+
+The only remaining candidate is now full-duplex conversational facial behaviour transferred across heterogeneous photorealistic/stylized rigs with preservation of communicative function, timing and perceived agent identity. This remains an unproven intersection hypothesis, not a novelty claim.
+
+New document: docs/CROSS_EMBODIMENT_FUNCTIONAL_EQUIVALENCE_AUDIT_v0.1.md.
