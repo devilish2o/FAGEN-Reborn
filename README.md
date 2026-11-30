@@ -102,3 +102,6 @@ The full doctoral thesis is now in the pilot reference catalogue as SEED-0036. I
 
 
 - [Modern interactive-agent prior-art audit v0.1](docs/MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md)
+
+
+- [Full-duplex avatar prior-art audit v0.1](docs/FULL_DUPLEX_AVATAR_PRIOR_ART_v0.1.md)
