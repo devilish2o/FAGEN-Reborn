@@ -910,3 +910,66 @@ A combination of these components is not automatically a PhD contribution. The n
 ### SEED-0052 evidence boundary — EvolvingAvatar (30 November 2026)
 
 The full-text mirror and project page clarify an important distinction: EvolvingAvatar's fast-weight updates are performed using recorded audiovisual context from a conversation. The experiments evaluate how generated motion statistics change over conversation intervals, but do not demonstrate a live user-facing feedback loop in which a human reacts to the generated avatar and the model learns from that reaction. The paper identifies live interaction as future work. Do not describe this as a fully validated autonomous social feedback loop.
+
+
+## 17. Additional targeted search log — cross-temporal state and interruption recovery (30 November 2026)
+
+| Search ID | Source | Date | Executed query | Purpose | Outcome |
+|---|---|---|---|---|---|
+| P-0005 | Web scholarly discovery | 2026-11-30 | cross temporal emotional modeling long-term behavioural history virtual agent expression 2026 | Find longitudinal history-to-expression systems | Retrieved CTEM / Auri, CHI 2026 |
+| P-0006 | Web scholarly discovery | 2026-11-30 | facial animation interruption conversational behavior semantic continuity avatar BML | Find direct facial and multimodal interruption prior art | Retrieved Cafaro et al. and earlier ECA work |
+| P-0007 | Web scholarly discovery | 2026-11-30 | communicative function preservation after interruption nonverbal behavior generation embodied conversational agents | Find function-level interruption handling | Retrieved Cafaro et al., Reidsma et al. and Crook et al. |
+| P-0008 | Web scholarly discovery | 2026-11-30 | avatar facial expression behaviour interruption recovery gesture phase retraction | Find animation-level interruption/recovery systems | Retrieved Kim et al. (SIGGRAPH Asia 2024) |
+| P-0009 | Web scholarly discovery | 2026-11-30 | cross-embodiment facial motion latent space communicative intent avatar retargeting | Test remaining cross-embodiment hypothesis | Reconfirmed ROSE (already SEED-0059) and facial retargeting/communication studies |
+
+These are targeted discovery queries, not database-native Boolean searches. They do not establish search completeness or absence of other work.
+
+### SEED-0064 — Toward Natural and Companionable Virtual Agents via Cross-Temporal Emotional Modeling
+
+**Citation:** Qin, F., Li, X., Zheng, Y., Huang, H., Wang, H., Wang, X., Lu, Y. & Zhang, Y. (2026). “Toward Natural and Companionable Virtual Agents via Cross-Temporal Emotional Modeling.” *Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems*. DOI: https://doi.org/10.1145/3772318.3790917. [arXiv](https://arxiv.org/abs/2605.15812).  
+**Evidence:** Official publication page/abstract and arXiv metadata inspected; full evaluation protocol not yet extracted.  
+**Finding:** CTEM links long-term behavioural history to evolving agent state and moment-to-moment expression; user feedback updates memory and state. Auri was evaluated in a 21-day in-the-wild study.  
+**Implication:** Longitudinal history-to-expression coherence is not a novel standalone claim. The implementation is an instant-messaging companion, not a 3D facial rig or cross-rig controller.  
+**Outstanding:** Inspect full paper, author-order metadata, measures, sample, ablations and whether nonverbal actions are explicitly modelled.
+
+### SEED-0065 — Exploiting Evolutionary Algorithms to Model Nonverbal Reactions to Conversational Interruptions in User-Agent Interactions
+
+**Citation:** Cafaro, A., Ravenet, B. & Pelachaud, C. (2022; online first 2019). “Exploiting Evolutionary Algorithms to Model Nonverbal Reactions to Conversational Interruptions in User-Agent Interactions.” *IEEE Transactions on Affective Computing*, 13(1), 485–495. DOI: https://doi.org/10.1109/TAFFC.2019.2947054.  
+**Evidence:** Full paper PDF inspected; publication metadata cross-checked against DBLP.  
+**Finding:** Models cooperative/disruptive interruption and friendly/hostile nonverbal reactions; includes facial smile/eyebrow controls, gaze, head and upper-body signals, FML/BML and VIB/Greta rendering. Interactive evolutionary user study: 180 recruited, 60 completed.  
+**Implication:** Facial/nonverbal interruption reaction modelling and human evaluation are established prior art. Scope is constrained to halt reactions and friendly/hostile attitude; no cross-rig semantic equivalence is demonstrated.  
+**Outstanding:** Verify exact publication year treatment against IEEE metadata; extract complete study methods.
+
+### SEED-0066 — Body Gesture Generation for Multimodal Conversational Agents
+
+**Citation:** Kim, S., Chang, M., Kim, Y. & Lee, J. (2024). “Body Gesture Generation for Multimodal Conversational Agents.” *Proceedings of SIGGRAPH Asia 2024 Conference Papers*, Article 88, 1–11. DOI: https://doi.org/10.1145/3680528.3687648.  
+**Evidence:** Publisher full text and official conference record inspected.  
+**Finding:** Combines LLM-generated directives, audio/beat-conditioned motion generation, gesture phases (rest/stroke/hold/retraction), motion matching and inertialization. Uses retraction-phase motion for sudden user interruption; phases are manually annotated.  
+**Implication:** LLM-directed conversational body motion and phase-aware interruption recovery are established. It focuses on body gestures rather than facial communicative-function equivalence across rigs.  
+**Outstanding:** Audit supplementary video, code availability, exact live-system constraints and evaluation limitations.
+
+### SEED-0067 — Continuous Interaction with a Virtual Human
+
+**Citation:** Reidsma, D., de Kok, I., Neiberg, D., Pammi, S. C., van Straalen, B., Truong, K. & van Welbergen, H. (2011). “Continuous Interaction with a Virtual Human.” *Journal on Multimodal User Interfaces*, 4(2), 97–118. DOI: https://doi.org/10.1007/s12193-011-0060-x.  
+**Evidence:** Full-text PDF and publisher abstract inspected.  
+**Finding:** Virtual human observes the interaction partner while speaking and modifies communicative behaviour on the fly; covers multimodal scheduling/interruption, listener-response classification, response-eliciting behaviour and two user studies.  
+**Implication:** Continuous on-the-fly multimodal adaptation and interruption-aware scheduling are established well before modern LLM agents.  
+**Outstanding:** Extract exact response classes, scheduling/interrupt implementation and study outcomes.
+
+### SEED-0068 — Handling User Interruptions in an Embodied Conversational Agent
+
+**Citation:** Crook, N., Smith, C., Cavazza, M., Pulman, S., Moore, R. & Boye, J. (2010). “Handling User Interruptions in an Embodied Conversational Agent.” Proceedings of the AAMAS International Workshop on Interacting with ECAs as Virtual Characters, 27–33.  
+**Evidence:** Full paper PDF and University of Oxford publication record inspected.  
+**Finding:** Combines acoustic interruption detection, audiovisual attention cues, dialogue acts, sentiment and emotional appraisal to manage user barge-in during long ECA utterances.  
+**Implication:** Affect-aware interruption management in social ECAs is established prior art; barge-in detection is not a new contribution.  
+**Outstanding:** Verify exact workshop proceedings metadata and relation to the Companions demonstrator.
+
+## 18. Updated interpretation
+
+The direct interruption evidence now includes:
+- facial and multimodal interruption reactions (Cafaro et al., SEED-0065);
+- LLM-driven body-gesture recovery using gesture phases (Kim et al., SEED-0066);
+- continuous on-the-fly multimodal adaptation while speaking (Reidsma et al., SEED-0067);
+- affect-aware social-dialogue barge-in (Crook et al., SEED-0068).
+
+Together with ROSE (SEED-0059), these sources further narrow the possible intersection to function-level conversational evaluation across heterogeneous facial embodiments after interruption/replacement. This remains a hypothesis and may not support a sufficiently broad PhD contribution. Formal screening and systematic database searching remain outstanding.
