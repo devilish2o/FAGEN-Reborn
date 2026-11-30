@@ -305,3 +305,10 @@ STEER closes the general combination of full-duplex semantic facial control and 
 - The broad dual-timescale autonomous-agent architecture is not defensible as novel. ProAct focuses on humanoid body motion rather than dedicated facial-rig semantics, but this does not establish a facial-specific gap.
 - The central doctoral proposal remains unchanged. Do not freeze a new research question until systematic database searches and a full competitor matrix are complete.
 - No code build, inference run or benchmark reproduction was performed.
+
+
+## 2026-11-30 — Seed ID collision reconciliation
+- A concurrent register update assigned SEED-0064 through SEED-0067 to DIM, DiTaiListener, MagicPose and STEER. Renumbered the earlier CTEM, Cafaro, Kim and Reidsma records to SEED-0070 through SEED-0073. Crook remains SEED-0068 and ProAct SEED-0069.
+- Repaired CSV line boundaries and verified 73 CSV records with unique sequential IDs SEED-0001 through SEED-0073.
+- Renamed BibTeX keys; verified 72 unique bibliography entries. The Choi metadata discrepancy remains visible as two seed IDs but one deduplicated BibTeX entry.
+- Updated pilot search log, reference catalogue and changelog. Do not rely on the earlier 68/69 reference counts in historical notes.
