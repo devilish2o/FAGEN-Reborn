@@ -68,7 +68,7 @@ SEED-0059 through SEED-0062 add ROSE, avatar retargeting effects on conversation
 
 ## Cross-temporal and interruption references — 30 November 2026
 
-SEED-0064 through SEED-0068 add CTEM (CHI 2026), Cafaro et al. on facial/nonverbal interruption reactions, Kim et al. on gesture-phase interruption recovery, Reidsma et al. on continuous virtual-human interaction, and Crook et al. on affect-aware barge-in. See [Modern Interactive-Agent Prior-Art Audit](../docs/MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md).
+SEED-0068 adds Crook et al. on affect-aware barge-in; SEED-0070 through SEED-0073 add CTEM (CHI 2026), Cafaro et al. on facial/nonverbal interruption reactions, Kim et al. on gesture-phase interruption recovery, and Reidsma et al. on continuous virtual-human interaction. See [Modern Interactive-Agent Prior-Art Audit](../docs/MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md).
 
 
 ## Dyadic listener and controllable avatar references — 30 November 2026
