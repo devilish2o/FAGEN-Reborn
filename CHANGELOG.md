@@ -122,3 +122,11 @@ Added SEED-0036 after retrieving and inspecting the full doctoral thesis. The th
 - Added GENEA Challenge 2022 and Wolfert et al. (2024) as evaluation-method references.
 - Published docs/FULL_DUPLEX_AVATAR_PRIOR_ART_v0.1.md and extended the pilot register and reference catalogue.
 - Narrowed the remaining hypothesis to cross-embodiment functional equivalence for full-duplex nonverbal behaviour across heterogeneous facial rigs; novelty remains unproven.
+
+
+## 2026-11-30 — Cross-temporal and interruption prior-art update
+- Added CTEM (CHI 2026) as a direct counterexample to broad claims that long-term behavioural history can be linked to evolving state and moment-to-moment expression.
+- Inspected Elckerlyc's 2011 doctoral dissertation for continuous-interaction requirements, fine-grained interruption, live parameter changes and timing adjustments under BML constraints.
+- Expanded the modern interactive-agent prior-art assessment with CTEM, Elckerlyc and a refined semantic-continuity-under-interruption failure-case hypothesis.
+- Reaffirmed that no positive novelty claim is established. The central doctoral proposal remains unchanged.
+- No code was built, no experiments were performed and no systematic database search is claimed.
