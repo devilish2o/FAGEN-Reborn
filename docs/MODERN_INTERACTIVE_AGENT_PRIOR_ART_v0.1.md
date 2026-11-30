@@ -633,3 +633,34 @@ The only remaining candidate research question is more interaction-centric:
 > During live interaction, how can an embodied agent preserve a target communicative function when a requested facial action is unavailable, incompatible, saturated or temporally unsafe on the current character rig, while choosing a perceptually acceptable alternative and maintaining temporal coherence?
 
 This question is deliberately provisional. Bevacqua already selects alternative multimodal signals; STEER and other dyadic systems model partner-aware motion; TopoRig covers individual AU controls; ROSE maps to robot actuators; robotics planning has capability models. The novelty, if any, would need to lie in a rigorously defined facial-specific feasibility/utility model, online detection of facial control limitations, constrained alternative selection, and perceptual validation of communicative-function preservation under dynamic interaction. Search Q23–Q27 and additional interaction/fallback queries before treating this as a viable PhD topic.
+
+
+## 24. Schwarz et al. (2026) — automated human-to-robot facial transfer with constrained actuators and human evaluation
+
+**Primary source:** Schwarz, P. S., Spanknebel, S., Immel, D., Hurlemann, R., Hein, A. & Hellmers, S. (2026). “Automated capture and transfer of human facial expressions to humanoid robots for realistic patient simulation.” *Frontiers in Robotics and AI*, 13, 1798227. Published 24 March 2026. DOI: https://doi.org/10.3389/frobt.2026.1798227. https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1798227/full
+
+Full article inspected.
+
+**Established capabilities**
+- Uses MediaPipe FaceMesh and 52 blendshape coefficients to capture human expressions.
+- Maps a subset of blendshape values to the 13 controllable facial actuators of an Ameca humanoid robot.
+- Uses a simulation-in-the-loop iterative optimization to account for mechanical and representational constraints.
+- Evaluates the result on both a virtual avatar and physical robot.
+- Conducts a human study with 40 participants, comparing human faces, virtual avatars and a humanoid robot for seven basic emotions; tests static and dynamic stimuli, with and without speech, and evaluates realism/uncanny-valley responses.
+- Reports that dynamic expressions accompanied by speech significantly improve recognition; subtle emotions such as anger and disgust are poorly recognized on the limited-actuation robot.
+
+**Research implication:** automated capture-to-avatar/robot transfer, constrained actuator mapping, iterative optimization and human evaluation of expression recognition are already demonstrated. The paper focuses on seven basic emotions and a particular robot/avatar setup, not online selection among alternative conversational functions in a dyadic agent. This narrows but does not establish the remaining gap. A new thesis cannot claim the general chain “capture human expression → map to constrained robot → perceptual evaluation” as novel.
+
+## 25. Further interpretation of the remaining candidate
+
+The candidate problem is now not generic rigging, retargeting, expression transfer or actuator mapping. Those are established. The remaining possible question is whether an interactive agent can preserve a *dialogue-level communicative function* when its current face cannot perform the requested action, by choosing a different feasible facial realisation or a contextually appropriate alternative signal, while respecting ongoing actions and temporal constraints.
+
+This has substantial prior-art pressure:
+- Bevacqua (2009) already selects alternative multimodal signals and resolves same-modality conflicts.
+- The 2022 feedback review explicitly describes selecting a non-facial feedback signal when the face is occupied by a higher-priority behaviour.
+- Schwarz et al. (2026) map expressions to constrained robot actuators and validate emotion recognition.
+- ROSE maps shared facial motion to constrained robot actuators.
+- STEER models dyadic conversational head behaviour with explicit controls.
+- ProAct and other systems establish proactive/continuous embodied behaviour planning.
+
+A viable contribution, if one exists, would need to show something materially beyond these: a facial-specific, online capability/feasibility model linked to dialogue-function preservation, with dynamic arbitration between facial alternatives and cross-modal fallback, evaluated in real interaction rather than static emotion classification. The exact distinction must be found in full-text comparison and formal searches; it is not yet a novelty claim.
