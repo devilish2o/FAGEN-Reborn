@@ -419,3 +419,13 @@ Before proposing any new central thesis question:
 INFP (CVPR 2025) already takes dual-track dyadic audio and a portrait image, dynamically switches a generated head between speaking and listening, and introduces the DyConv dataset. It does not use partner visual input or general heterogeneous-rig adapters, but full-duplex speaker/listener head generation is not a 2026 invention.
 
 EvolvingAvatar's test-time adaptation must be described precisely: the model updates conversation-local fast weights using recorded audiovisual context. The paper's experiments do not establish a live user-facing feedback loop in which people respond to generated avatar motion; the authors identify live interaction as future work.
+
+
+## Additional direct dyadic and retargeting competitors
+
+- DIM (ECCV 2024) jointly models speaker/listener motion with masked/contrastive dyadic pretraining and generates 3D listener facial motion.
+- DiTaiListener (ICCV 2025) generates high-fidelity listener videos from speaker audio and facial motion, with causal temporal conditioning, long-form transition refinement and human evaluation.
+- STEER (2026) combines partner-aware speaking/listening motion, explicit gaze/head/emotion controls, a causal generator and a learned FLAME-to-Gaussian-avatar bridge at 25 fps.
+- MagicPose (ICML 2024) retargets human poses and facial expressions while preserving identity.
+
+STEER is the closest competitor to the remaining candidate. The only possible distinction is generalization beyond its demonstrated photorealistic Gaussian-avatar prior to heterogeneous/stylized rigs with validated preservation of communicative function and identity. This remains unproven.
