@@ -183,3 +183,108 @@ This means the thesis already demonstrates a system-level pattern close to the b
 The narrowed candidate must now be stated as a possible advance over Bevacqua's manually specified signal sets and ad hoc AIBO mapping: automatic/generalised modelling of heterogeneous facial-rig capabilities and selection among facial-specific realisations, with empirical validation of communicative-function preservation. The existence of such a gap is not established. Search Q19–Q22, code-level competitor audits and systematic database searches are required.
 
 The review protocol has been amended to v0.5 accordingly.
+
+
+## 11. Expanded competitor audit — 30 November 2026
+
+### 11.1 Bevacqua (2009): primary thesis and public implementation evidence
+
+**Primary source:** Bevacqua, E. (2009), *Computational model of listener behavior for Embodied Conversational Agents*, doctoral thesis, Université Paris 8 / Università degli Studi di Roma "La Sapienza". [Full thesis PDF](https://paris8-omekas.s3.nl-ams.scw.cloud/original/b7bff0431aef136d75aa95904c42c3f65e2a170e.pdf).
+
+The original institutional-hosted PDF was inspected, including Sections 5.4, 6.4, 7.6, 9.4.2 and 10.3.
+
+**Directly established by the thesis:**
+- A backchannel lexicon associates communicative intentions with sets of multimodal signals. Each behaviour set contains a name, candidate signals, a mandatory core and logical implications/constraints.
+- Alternative facial signals are explicitly represented. The thesis example for refusal permits frown, lip tension, or their combination, with probabilities.
+- Signal selection enumerates candidate combinations, rejects combinations that fail mandatory/core and logical constraints, and ranks remaining candidates using the agent's modality preferences.
+- Agent baselines specify modality preferences across face, head, gaze, gesture and torso, plus expressivity parameters including frequency, speed, spatial volume, energy, fluidity and repetitivity.
+- A dynamicline combines baseline tendencies with the current communicative intention/state.
+- The realiser synchronises modalities, resolves same-modality conflicts and generates MPEG-4 animation for Greta.
+- The system was connected to Greta and AIBO. The same BML-level head-nod/smile request was translated to FAPs for Greta and mechanical movements for AIBO. The thesis explicitly calls the AIBO mapping ad hoc; a requested smile triggered tail wagging, ear movement and lights.
+- The thesis's Section 10.3 identifies improving the backchannel-selection algorithm as future work, evidence that the reported selection method was an initial approach rather than a complete general solution.
+
+**Public code discovery:** the public [Greta repository](https://github.com/isir/greta) contains source files attributed to Bevacqua and related planner components:
+- [BackchannelTrigger.java](https://github.com/isir/greta/blob/5737df1452e0be1c300f67aa512c0f685e91b3c9/core/ListenerIntentPlanner/src/greta/core/intentplanner/listener/BackchannelTrigger.java) — configurable listener backchannel trigger rules.
+- [SignalSelector.java](https://github.com/isir/greta/blob/5737df1452e0be1c300f67aa512c0f685e91b3c9/core/BehaviorPlanner/src/greta/core/behaviorplanner/SignalSelector.java) — selector interface taking intention, behaviour set, dynamic line and existing signals.
+- [MultimodalSignalSelector.java](https://github.com/isir/greta/blob/5737df1452e0be1c300f67aa512c0f685e91b3c9/core/BehaviorPlanner/src/greta/core/behaviorplanner/MultimodalSignalSelector.java) — candidate generation and selection using modality activation and time available in each modality.
+- [BehaviorSet.java](https://github.com/isir/greta/blob/5737df1452e0be1c300f67aa512c0f685e91b3c9/core/BehaviorPlanner/src/greta/core/behaviorplanner/lexicon/BehaviorSet.java) — stores signal sets, combinations and logical constraints.
+- [DynamicLine.java](https://github.com/isir/greta/blob/5737df1452e0be1c300f67aa512c0f685e91b3c9/core/BehaviorPlanner/src/greta/core/behaviorplanner/baseline/DynamicLine.java) — stores modality-specific expressivity parameters.
+
+**Implementation-audit boundary:** these files confirm substantial implementation of the planner/selector concepts. The AIBO-specific mechanical adapter was not located in the public Greta repository during this audit. Therefore, the thesis is primary evidence for the AIBO demonstration, while the current public repository is evidence for the Greta-side planner implementation. This is not a complete build/run/reproduction audit of Greta.
+
+### 11.2 EVA Framework (Mlakar, Kačić & Rojc, 2014)
+
+**Citation:** “Describing and Animating Complex Communicative Verbal and Nonverbal Behavior Using Eva-Framework.” DOI: https://doi.org/10.1080/08839514.2014.905819.
+
+The publisher-accessible text establishes:
+- EVA-Script is an intermediate representation between high-level descriptions such as BML and the animation engine.
+- Behaviour events are hierarchically composed from independent motion segments, templates and low-level control keys.
+- Segments expose temporal, spatial, structural and expressive parameters.
+- Behaviour templates can be adapted to agent expressive features, personality and communicative function.
+- Motion can be adjusted online, interrupted, overridden and recovered.
+- The framework describes real-time conversion from EVA-Script XML into ordered frame-based poses.
+
+**Implication:** generic expressive templates, personality-conditioned motion, hierarchical control-key composition and online modification are not safe novelty claims. Full source-code availability and exact facial-rig capability handling remain unverified.
+
+### 11.3 AsapRealizer: source-level confirmation of face binding
+
+The public [AsapRealizer FaceBinding.java](https://github.com/ArticulatedSocialAgentsPlatform/AsapRealizer/blob/3fe04c64f4487ff5895c21031ad49c171f7ad8cd/Engines/AsapFaceEngine/src/asap/faceengine/facebinding/FaceBinding.java) states that BML is mapped to face units and that different avatars have different face bindings because some support morphs while others FAPs. Its implementation checks BML behaviour type/namespace and binding constraints, instantiates the configured face unit and maps parameters.
+
+This is a concrete source-level example of embodiment-specific face-unit bindings. It does not, from the inspected code, establish automatic discovery or inference of the target avatar's capabilities.
+
+### 11.4 SmartBody: source-level evidence
+
+The public SmartBody BML face parser ([bml_face.cpp](https://github.com/worldforge/smartbody/blob/2b0e1dd7e1e1a5c9d7546fd5be2e85f01ef56776/libs/smartbody/SmartBody-bml/src/bml/bml_face.cpp)) parses FACS face requests, AU identifiers, weights and optional side information. The parser returns no face request when the type is not FACS or the AU is invalid. This demonstrates a concrete face-control interface and rejection of unsupported/invalid request forms, but not a general semantic capability discovery system.
+
+The official SmartBody site advertises online retargeting, autorigging/autoskinning and runtime behaviour transfer. These are project capability statements, not a complete independent evaluation.
+
+### 11.5 Modern automatic rigging makes the original candidate narrower still
+
+**TopoRig (Fleet et al., 2026).** [Paper](https://arxiv.org/abs/2609.15746) · [Project/code](https://andrewjmfleet.github.io/TopoRig/) · [GitHub](https://github.com/TaatiTeam/TopoRig). It predicts FACS-conditioned deformations directly on vertices of unseen mesh topologies, preserves mesh connectivity, and reports evaluation on held-out identities. Its reported geometric error measures agreement with reference expressions, not communicative-function recognition.
+
+**OmniFaceRig (Wang et al., 2026).** [Paper](https://arxiv.org/abs/2606.08043) · [Project page](https://omnifacerig.github.io/) · [Code and dataset](https://github.com/facebookresearch/omnifacerig). The project reports automatic FACS rig generation across humans, humanoids and animals, up to 155 blendshapes, and an open benchmark release. The repository reports 1,345 assets in its v1 release. The research materials are distributed under a FAIR Noncommercial Research License, so usage restrictions must be reviewed before adoption.
+
+These systems address rig construction and expression deformation, not the complete problem of conversational intent planning, persistent interaction state or human-validated communicative-function preservation. However, they make “automatic rig capability modelling” or “topology-agnostic facial rigging” alone indefensible as a new thesis contribution.
+
+## 12. Revised competitor matrix
+
+| System/work | Behaviour planning / intent | Agent adaptation | Temporal / conflict handling | Embodiment / rig adaptation | Public implementation evidence | Remaining distinction |
+|---|---|---|---|---|---|---|
+| Bevacqua (2009) | Communicative functions, backchannel selection | Modality preferences and expressivity baseline | BML timing; same-modality conflicts; initial selection method | Greta FAPs; ad hoc AIBO mechanical mapping | Greta listener/planner source found; AIBO adapter not located | No demonstrated automatic facial-rig capability inference or modern cross-rig function-preservation benchmark in inspected evidence |
+| EVA (2014) | Communicative-function-conditioned motion templates | Personality/expressivity parameters | Hierarchical temporal structure, interruption, override/recovery | Control-key and motion-template abstraction | Publisher text inspected; code audit not done | Specific automatic rig inference and function-preservation evaluation unverified |
+| Kipp et al. (2010) | BML realisation planning | Behaviour lexicons | Timing constraints and executable presentation planning | Abstract behaviour to presentation layer | Full paper inspected; implementation audit incomplete | No evidence yet of automatic facial-rig capability inference |
+| AsapRealizer | BML behaviour to face units | Per-avatar binding | BML synchronisation | Explicit face bindings for morphs/FAPs and constraints | FaceBinding source inspected | Binding configuration is not automatic capability discovery |
+| SmartBody | BML-to-animation realiser | Character-specific runtime | BML scheduling and real-time controllers | Face AU/FACS parser; project claims runtime retargeting/autorigging | BML face parser source inspected | General communicative-function fidelity across automatically profiled rigs unverified |
+| Zhu & Joslin (2024) | Not a conversational planner | Not central | Motion retargeting | Anatomy-inspired semantic retargeting across human-like/nonhuman faces | Full paper inspected | Not a conversational intent planner |
+| TopoRig (2026) | FACS-conditioned deformation, not dialogue planning | Identity/topology generalisation | Per-expression inference | Topology-preserving FACS deformation | Paper, project and public code/dataset located | Communicative intent selection and human semantic-function validation not the focus |
+| OmniFaceRig (2026) | FACS rig construction, not dialogue planning | Character/topology category handling | Not an interaction planner | Automatic FACS rigs and inner-mouth construction | Paper, project and public dataset/code located | Behaviour planning and communicative-function preservation not the focus |
+
+This matrix is a targeted audit, not an exhaustive systematic-review result. “Not verified” means no evidence was established in the inspected materials; it does not prove the capability is absent.
+
+## 13. Current novelty verdict
+
+The following claims are **closed as novelty claims**:
+- autonomous communicative-function-to-signal planning in general;
+- multimodal signal alternatives and modality preference;
+- abstract behaviour representation separated from animation controls;
+- expressive, personality-conditioned motion templates;
+- interruption and recovery as general capabilities;
+- BML-to-FAP or BML-to-morph binding;
+- generic cross-embodiment mapping;
+- automatic FACS rigging or topology-agnostic facial deformation as standalone contributions.
+
+The following is a **possible research direction, not yet an established gap**:
+
+> A conversationally grounded, persistent and temporally coherent nonverbal behaviour controller that is evaluated for communicative appropriateness and behavioural consistency across modern heterogeneous avatar rigs, with explicit separation between (a) intent/behaviour decisions, (b) rig-specific facial motion realisation and (c) perceptual interpretation by human observers.
+
+Even this needs a systematic review of modern interactive agents and an exact comparison with Greta 2.0, EVA, SmartBody, Elckerlyc, and recent generative conversational agents. The research may need to narrow to one measurable problem, such as long-horizon consistency under interruption or context-sensitive facial behaviour selection under uncertain conversational state.
+
+## 14. Audit limitations and next research decisions
+
+- The Bevacqua thesis was inspected at primary-source level. Public Greta planner source was inspected selectively, not compiled or executed. The AIBO mechanical adapter was not located.
+- EVA was inspected through publisher-accessible text, not through its source code.
+- AsapRealizer and SmartBody were inspected selectively at source level, not built or benchmarked.
+- TopoRig and OmniFaceRig were identified with public repositories/datasets; their full installation, licensing and reproducibility audits remain outstanding.
+- No Scopus, Web of Science, ACM Digital Library or IEEE Xplore export has been screened. No PRISMA counts or final systematic-review inclusion count may be claimed.
+
+Next priority: stop treating automatic rigging as the candidate gap. Complete the modern interactive-agent comparison, then test whether a tightly bounded question around long-horizon conversational coherence, interruption recovery, or uncertainty-aware nonverbal behaviour planning remains both novel and experimentally feasible.
