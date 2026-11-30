@@ -79,3 +79,13 @@ Added SEED-0035 (Kipp et al., IVA 2010) after full-text inspection. Expanded SEE
 ## Critical prior-art discovery — Bevacqua (2009) (2026-11-29)
 
 Added SEED-0036 after retrieving and inspecting the full doctoral thesis. The thesis already demonstrates communicative-function-driven multimodal listener planning, per-agent modality preferences, alternative signal-combination selection, modality-conflict resolution, BML, MPEG-4 FAP/BAP output and Greta/AIBO cross-embodiment adaptation. AIBO's limited facial expressivity is addressed with an ad hoc mapping (e.g. smile to tail wag, ear movement and lights). This withdraws broad claims around autonomous multimodal planning and cross-embodiment substitution. The only remaining candidate is automated/generalised capability modelling and empirical function preservation for heterogeneous facial rigs, still unconfirmed.
+
+
+## 2026-11-30 — Competitor implementation audit
+- Inspected Bevacqua's institutional thesis PDF at primary-source level, including the behaviour-set lexicon, modality preferences, dynamicline, candidate selection, same-modality conflict handling, AIBO adapter description and future work.
+- Located public Greta source for Bevacqua-attributed backchannel triggering and the associated multimodal signal-selection, behaviour-set and dynamic-line classes.
+- Inspected selected AsapRealizer face-binding and SmartBody BML face-parser source.
+- Added EVA (2014), TopoRig (2026) and OmniFaceRig (2026) as material prior art.
+- Published docs/COMPETITOR_IMPLEMENTATION_AUDIT_v0.1.md and expanded the capability-constrained prior-art assessment.
+- Revised the candidate research direction: automatic rigging is not a defensible standalone novelty claim; remaining candidates around long-horizon coherence, interruption/recovery and uncertainty-aware nonverbal planning remain unproven.
+- No source projects were built or executed; no experiments, human evaluations or systematic database searches are claimed.
