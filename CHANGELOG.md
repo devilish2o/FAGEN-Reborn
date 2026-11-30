@@ -158,3 +158,11 @@ Added SEED-0036 after retrieving and inspecting the full doctoral thesis. The th
 - Added INFP (CVPR 2025) as an earlier direct full-duplex speaker/listener head-generation competitor.
 - Qualified EvolvingAvatar: test-time adaptation is demonstrated on recorded audiovisual data, not a live user study with feedback from generated avatar motion.
 - Added SEED-0063 to the pilot register and bibliography.
+
+
+## 2026-11-30 — Pilot register expanded with interruption and cross-temporal studies
+- Added SEED-0064 CTEM (CHI 2026), SEED-0065 Cafaro et al. (2022; online first 2019), SEED-0066 Kim et al. (SIGGRAPH Asia 2024), SEED-0067 Reidsma et al. (2011), and SEED-0068 Crook et al. (2010).
+- Recorded the targeted queries and evidence boundaries in the pilot search log. These are exploratory discovery records, not formal systematic-review inclusions.
+- Updated the CSV reference register, BibTeX bibliography and reference catalogue. The CSV now has 68 seed IDs; BibTeX has 67 entries after deduplication.
+- Corrected the research assessment: interruption-aware facial reactions, gesture-phase recovery and continuous adaptation are established prior art. The remaining cross-rig communicative-function evaluation question is unproven and may be too narrow.
+- No positive novelty claim is established; central doctoral proposal remains unchanged.
