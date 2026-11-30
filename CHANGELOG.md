@@ -174,3 +174,10 @@ Added SEED-0036 after retrieving and inspecting the full doctoral thesis. The th
 - Added SEED-0069 to the pilot CSV, BibTeX, pilot search log and reference catalogue.
 - The broad dual-timescale autonomous-agent architecture is not a defensible novelty claim. ProAct focuses on humanoid body motion rather than facial-rig semantics; any facial-specific gap remains unproven.
 - The proposal remains unchanged. No code was installed or executed and no benchmark was reproduced.
+
+
+## 2026-11-30 — Seed-register ID reconciliation
+- A concurrent addition of DIM, DiTaiListener, MagicPose and STEER occupied SEED-0064 through SEED-0067. Renumbered the previously added CTEM, Cafaro, Kim and Reidsma records to SEED-0070 through SEED-0073; Crook remains SEED-0068 and ProAct SEED-0069.
+- Repaired CSV record boundaries and verified 73 rows with unique sequential IDs SEED-0001 through SEED-0073.
+- Renamed duplicate BibTeX keys and verified 72 unique BibTeX entries (the Choi metadata discrepancy remains represented by two CSV seed IDs and one deduplicated bibliography entry).
+- Updated pilot log and reference catalogue accordingly.
