@@ -114,3 +114,11 @@ Added SEED-0036 after retrieving and inspecting the full doctoral thesis. The th
 - Recorded the source-level limitation that dialog acts are currently a zero placeholder and Mistral integration is pending.
 - Updated SEED-0037, modern prior-art and competitor implementation audits.
 - No build/run or reproduction performed.
+
+
+## 2026-11-30 — Full-duplex avatar prior-art audit
+- Identified FacePlex, Moshi-Face, Avatar Forcing, EvolvingAvatar, AV-Flow and BASE as direct full-duplex avatar competitors.
+- Identified VideoFDB, Seamless Interaction and TurnBench as current benchmark/dataset resources.
+- Added GENEA Challenge 2022 and Wolfert et al. (2024) as evaluation-method references.
+- Published docs/FULL_DUPLEX_AVATAR_PRIOR_ART_v0.1.md and extended the pilot register and reference catalogue.
+- Narrowed the remaining hypothesis to cross-embodiment functional equivalence for full-duplex nonverbal behaviour across heterogeneous facial rigs; novelty remains unproven.
