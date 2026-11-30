@@ -164,3 +164,22 @@ This direction is only worth pursuing if a systematic review shows that prior id
 - “A Joint Personality-Emotion Framework for Personality-Consistent Conversational Agents” (2025). https://doi.org/10.1145/3717511.3747070
 - Schmidt, S. et al. (2024). “Natural Expression of a Machine Learning Model's Uncertainty Through Verbal and Non-Verbal Behaviors.” https://doi.org/10.1145/3654777.3676454
 - Oh, I. & Stone, M. (2007). “Understanding RUTH: Creating Believable Behaviors for a Virtual Human under Uncertainty.” https://people.cs.rutgers.edu/~mdstone/pubs/hcii07.pdf
+
+
+### Echo source-code follow-up
+
+The public [Echo-Motion/Echo repository](https://github.com/Echo-Motion/Echo) was located and its README, principal LLM-analysis scripts, prompts and motion-generation integration were inspected selectively.
+
+The code uses the TWH-GENEA2023 conversational motion dataset. Its ChappieLLM component has a conversation-history manager with All, K-N and Ebbinghaus-style modes and persists per-conversation/per-index analysis in pickle state files. The LLM extracts a dialogue summary, global intention, sentence-level local intention, emotion, topic and sentence-level motion triggers. The motion-trigger prompt requests an intensity from 1–10 and a textual reason; the local-intention prompt labels each sentence's intention and whether the speaker is active or passive.
+
+The motion-generation integration imports DiffSHEG/DSG-style diffusion models and uses audio, text and motion features to generate full-body gesture/motion sequences. The public README describes skeleton rendering, not facial-expression output. The inspected scripts are dataset-driven/batch-oriented and call external LLM services; they do not establish a continuously autonomous live conversational avatar.
+
+**Implication:** Echo is a strong source-level competitor for hierarchical semantic analysis of conversational history and its fusion with speech/motion generation. It directly undermines claims around dialogue-level context, global/local intention extraction, motion-trigger prediction and LLM-guided motion synthesis. It is less direct for facial-expression generation, autonomous turn-taking and live agent execution.
+
+**Reproducibility/licensing warning:** the inspected default-branch repository tree did not expose a LICENSE file. Do not assume the code is licensed for reuse or redistribution until the authors clarify its licence. The repository also relies on external datasets, API credentials and separately integrated motion-generation components. No code was built or run in this audit.
+
+### P-GEM full-text limitation check
+
+The full P-GEM paper and an expanded ETH dissertation were located. The paper's evaluation infuses personality and emotion into LLM-generated text, then uses trained classifiers as proxies for perceived traits. It explicitly states that the evaluation did not include human ratings of personality/emotion believability and calls for a user study. It also identifies text-only emotion inference as a limitation and proposes future multimodal signals such as speech and facial cues.
+
+**Implication:** P-GEM is direct prior art for personality-consistent emotion trajectories in LLM dialogue, but it is not evidence of a completed facial/nonverbal personality-control system. Its lack of human-perception validation is an evaluation limitation, not automatically a novelty gap for FAGEN Reborn.
