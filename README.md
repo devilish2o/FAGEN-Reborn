@@ -105,3 +105,5 @@ The full doctoral thesis is now in the pilot reference catalogue as SEED-0036. I
 
 
 - [Full-duplex avatar prior-art audit v0.1](docs/FULL_DUPLEX_AVATAR_PRIOR_ART_v0.1.md)
+
+- [Cross-embodiment functional equivalence audit v0.1](docs/CROSS_EMBODIMENT_FUNCTIONAL_EQUIVALENCE_AUDIT_v0.1.md)
