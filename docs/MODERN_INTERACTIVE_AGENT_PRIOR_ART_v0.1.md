@@ -183,3 +183,22 @@ The motion-generation integration imports DiffSHEG/DSG-style diffusion models an
 The full P-GEM paper and an expanded ETH dissertation were located. The paper's evaluation infuses personality and emotion into LLM-generated text, then uses trained classifiers as proxies for perceived traits. It explicitly states that the evaluation did not include human ratings of personality/emotion believability and calls for a user study. It also identifies text-only emotion inference as a limitation and proposes future multimodal signals such as speech and facial cues.
 
 **Implication:** P-GEM is direct prior art for personality-consistent emotion trajectories in LLM dialogue, but it is not evidence of a completed facial/nonverbal personality-control system. Its lack of human-perception validation is an evaluation limitation, not automatically a novelty gap for FAGEN Reborn.
+
+
+### Greta 2.1 source-level implementation audit
+
+The current public [Greta repository](https://github.com/isir/greta) was inspected at source level, including [RealTimePipeVQ.py](https://github.com/isir/greta/blob/master/bin/Common/Data/MODIFFVQ/RealTimePipeVQ.py), model configuration and repository tree.
+
+The code documents this real-time data flow:
+- OpenFace extracts 17 client Action Units (AUs) and Greta forwards them to Python over TCP port 5963.
+- A VQ-VAE plus E3 conditional transformer predicts therapist/avatar AUs.
+- Predicted AUs are streamed back to Greta over TCP port 5561 and rendered through MODIFF_VQFrame.
+- The model uses 18-frame chunks and an eight-chunk context window; optional Wav2Vec2 audio features are supported.
+- The checked-in model assets include a 3.86 MB VQ-VAE checkpoint, a 21.5 MB predictor checkpoint and normalization statistics.
+- The code's own header says dialog acts are currently a zero placeholder and Mistral integration is pending. Thus the inspected facial pipeline is interlocutor-AU-conditioned (optionally audio-conditioned), not yet evidence of semantic dialogue-act-conditioned facial planning.
+
+The separate Sam VAP integration handles reactive turn-taking/backchannels and maps actions such as head nods, verbal backchannels and turn shifts into FML messages. Its checkpoint weights are not stored in Git and must be requested from the research group.
+
+The repository README states that the master branch is GPL-3.0 and the master-lgpl branch preserves a previous LGPL-3.0 version. The README also documents Java 8, Windows-oriented setup and external speech/rendering dependencies. This is useful reproducibility context, but the project was not built or run.
+
+**Implication:** Greta 2.1 is an even closer competitor than the initial README-only review suggested: it has a working streaming facial response pipeline, explicit temporal chunking and a separate real-time turn-taking module. The observed limitation is the current lack of populated dialog-act conditioning in the checked-in MODIFF VQ-VAE pipeline. Any claimed gap must be specifically about what this missing semantic-conditioning layer adds, and must be compared with MindFlow, Echo, Social Agent and other systems before novelty can be asserted.
