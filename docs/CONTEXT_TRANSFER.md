@@ -295,3 +295,13 @@ The newest closest competitors include:
 - STEER (2026): full-duplex partner-aware facial motion, explicit gaze/head/emotion controls, causal generation, FLAME motion and a learned Gaussian-avatar bridge, with 25 fps interactive deployment.
 
 STEER closes the general combination of full-duplex semantic facial control and an avatar adapter. The only remaining hypothesis is cross-rig/stylized generalization with human-validated preservation of communicative function, timing and perceived identity. No novelty claim is established.
+
+
+## 2026-11-30 — ProAct direct competitor
+
+- Inspected ProAct (SIGGRAPH Asia 2026 Journal Track), official project page and public code README.
+- ProAct combines bounded history memory, long-horizon social reasoning, proactive behaviour planning and continuous streaming nonverbal motion generation in a physical humanoid.
+- Added SEED-0069 to the pilot register, BibTeX and reference catalogue. The CSV now has 69 seed IDs; the deduplicated BibTeX bibliography has 68 entries.
+- The broad dual-timescale autonomous-agent architecture is not defensible as novel. ProAct focuses on humanoid body motion rather than dedicated facial-rig semantics, but this does not establish a facial-specific gap.
+- The central doctoral proposal remains unchanged. Do not freeze a new research question until systematic database searches and a full competitor matrix are complete.
+- No code build, inference run or benchmark reproduction was performed.
