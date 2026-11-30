@@ -181,3 +181,15 @@ Added SEED-0036 after retrieving and inspecting the full doctoral thesis. The th
 - Repaired CSV record boundaries and verified 73 rows with unique sequential IDs SEED-0001 through SEED-0073.
 - Renamed duplicate BibTeX keys and verified 72 unique BibTeX entries (the Choi metadata discrepancy remains represented by two CSV seed IDs and one deduplicated bibliography entry).
 - Updated pilot log and reference catalogue accordingly.
+
+
+## 2026-11-30 — Full-text competitor audit and review pivot
+
+- Added full-text audits of STEER (2026), ROSE (2026 preprint), Zhu & Joslin (2024), and Omens et al. (2026) to the modern prior-art assessment.
+- Created `docs/DIRECT_COMPETITOR_MATRIX_v0.1.md` with capabilities, evaluation, limitations, candidate dimensions, baselines and feasibility gates.
+- Amended systematic literature review protocol to v0.6 with Q23–Q27 on topology-agnostic rig calibration, capability inference, constrained semantic transfer, functional validation and stylized/nonhuman characters.
+- Added pilot search actions P-0011 to P-0015. They are targeted web/full-text audits, not formal scholarly database searches.
+- Rejected broad agent architecture, dyadic generation, explicit gaze/head/emotion controls, shared cross-embodiment latent spaces, generic nonhuman retargeting and generic rig semantic calibration as standalone novelty claims.
+- Retained topology-agnostic facial capability inference and function-preserving constrained realisation only as unproven research hypotheses.
+- Recorded user's standing instruction to proceed autonomously and ask only consequential questions.
+- Proposal unchanged; no code reproduction or experiments claimed.
