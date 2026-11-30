@@ -156,3 +156,8 @@ DIM (ECCV 2024) jointly models speaker/listener motion and generates 3D listener
 **STEER (2026) is the closest direct competitor:** it combines partner-aware speaking/listening motion, explicit semantic controls for gaze/head rhythm/emotion, causal generation, a 61-D FLAME state and a learned bridge into a Universal Gaussian Head-Avatar Prior. It reports a 25 fps live deployment and releases inference code/annotations. Its current bridge targets a photorealistic Gaussian head prior; arbitrary heterogeneous/stylized rig interoperability is not demonstrated in the inspected materials.
 
 This closes the general claim that full-duplex semantic facial control plus an avatar adapter is novel. Any remaining thesis contribution must specifically test cross-rig generalization and perceptual function/identity preservation beyond STEER's demonstrated embodiment.
+
+
+## DIM, DiTaiListener, MagicPose and STEER
+
+DIM (ECCV 2024) jointly models speaker/listener motion and generates 3D facial listener motion. DiTaiListener (ICCV 2025) generates partner-conditioned high-fidelity listener video with causal temporal conditioning and long-form transition refinement. MagicPose (ICML 2024) retargets human poses/facial expressions while preserving identity. STEER (2026) is the closest direct competitor: it combines partner-aware speaking/listening motion, explicit gaze/head/emotion controls, causal generation, a 61-D FLAME state and a learned bridge into a Universal Gaussian Head-Avatar Prior, with interactive 25 fps deployment. Its demonstrated bridge is photorealistic Gaussian-head based; arbitrary heterogeneous/stylized rig interoperability is not shown.
