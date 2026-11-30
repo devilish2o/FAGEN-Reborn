@@ -99,3 +99,6 @@ The full doctoral thesis is now in the pilot reference catalogue as SEED-0036. I
 
 - [Competitor implementation audit v0.1](docs/COMPETITOR_IMPLEMENTATION_AUDIT_v0.1.md)
 - [Capability-constrained facial realisation prior-art assessment](docs/CAPABILITY_CONSTRAINED_FACIAL_REALISATION_PRIOR_ART_v0.1.md)
+
+
+- [Modern interactive-agent prior-art audit v0.1](docs/MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md)
