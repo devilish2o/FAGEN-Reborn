@@ -64,3 +64,8 @@ SEED-0048 through SEED-0058 add VideoFDB, FacePlex, Moshi-Face, Avatar Forcing, 
 SEED-0059 through SEED-0062 add ROSE, avatar retargeting effects on conversational communication, automatic range-of-motion facial retargeting and pose-based FACS facial retargeting. See [Full-Duplex Avatar Prior-Art Audit](../docs/FULL_DUPLEX_AVATAR_PRIOR_ART_v0.1.md).
 
 - SEED-0063 adds INFP (CVPR 2025), an audio-driven dyadic speaking/listening head-generation system.
+
+
+## Cross-temporal and interruption references — 30 November 2026
+
+SEED-0064 through SEED-0068 add CTEM (CHI 2026), Cafaro et al. on facial/nonverbal interruption reactions, Kim et al. on gesture-phase interruption recovery, Reidsma et al. on continuous virtual-human interaction, and Crook et al. on affect-aware barge-in. See [Modern Interactive-Agent Prior-Art Audit](../docs/MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md).
