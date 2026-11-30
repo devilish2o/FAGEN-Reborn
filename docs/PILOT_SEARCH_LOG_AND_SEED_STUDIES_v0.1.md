@@ -1039,3 +1039,27 @@ STEER is the closest current competitor to the narrowed FAGEN Reborn concept. Th
 ## 20. Updated interpretation after ProAct
 
 ProAct is a direct competitor to the broad autonomous digital-human architecture: it combines memory, long-horizon social reasoning, proactive planning and continuous nonverbal generation in a physical embodiment. It does not establish facial-rig semantics in the inspected implementation, but the thesis cannot claim the overall dual-timescale agent architecture as novel. The remaining facial-specific question is still unproven and may be too narrow. Formal database searches remain outstanding.
+
+
+## 21. Full-text competitor audit and revised Q23–Q27 — 30 November 2026
+
+| Search ID | Source | Date | Executed query / action | Purpose | Outcome |
+|---|---|---|---|---|---|
+| P-0011 | STEER full paper PDF and project page | 2026-11-30 | Full-text audit of STEER method, experiments, deployment, limitations | Identify exactly what its semantic controls, avatar bridge and real-time system already solve | Confirmed explicit gaze/head-rhythm/emotion controls, partner-aware causal generation, FLAME-to-Gaussian avatar translation, 25 fps RTX 5090 deployment; external controls, discrete categories, high-end GPU, single-corpus bias and no higher-level planner are explicit limitations |
+| P-0012 | ROSE arXiv HTML | 2026-11-30 | Full-text audit of ROSE architecture, data and evaluation | Test cross-embodiment facial latent-space novelty | Confirmed shared identity-independent human/digital-human/robot latent, text/audio generation and direct robot actuator mapping; 32,021 clips and 129,431 robot image/actuator frames reported |
+| P-0013 | Zhu & Joslin full text (PMC) | 2026-11-30 | Inspect method, contributions and limitations | Test whether nonhuman/stylized semantic facial retargeting is absent | Confirmed FACS-to-muscle transfer and anatomy-inspired transferable rig; manual patch scalars, topology normalization, limited marker-derived actions and stylized/animal limitations explicitly reported |
+| P-0014 | Omens et al. publisher abstract and project page | 2026-11-30 | Inspect calibration method and scope | Test whether facial rig semantic calibration is novel | Confirmed Simon-Says expression calibration, regularization and tracker fine-tuning to improve semantic controls across rig frameworks; same rig framework used for tracking and animation |
+| P-0015 | Targeted research synthesis | 2026-11-30 | Compare Bevacqua, SAIBA/BML, ProAct, DIM, DiTaiListener, STEER, ROSE, Zhu & Joslin, Omens and MagicPose | Reassess thesis contribution and formulate narrower review question | Broad architecture and most obvious facial behaviour/retargeting claims rejected; topology-agnostic capability inference and function-preserving constrained realisation retained only as unproven hypotheses |
+
+### New full-text findings
+
+- STEER is the strongest conversational head-avatar competitor in the current pilot. It exposes explicit gaze, head rhythm and emotion controls; its authors state that a higher-level planner, broader data coverage and online personalization are future work. Do not mistake author-stated future work for an automatic PhD gap.
+- ROSE establishes a shared human/digital-human/robot facial-motion latent and direct actuator execution. It is a recent preprint; reproducibility and semantic function labels remain to be checked.
+- Zhu & Joslin establish semantic retargeting to nonhuman characters. Their manual patch scalars and difficulty with highly stylized/animal-like topology offer a concrete limitation to investigate, not a gap to claim.
+- Omens et al. establish rig semantic calibration. Their use of the same rig framework for tracking and animation is a scope boundary worth testing against topology-agnostic cross-rig transfer.
+
+### Revised review focus
+
+The review question is narrowed to methods that infer/calibrate heterogeneous facial-rig capabilities, realise semantic facial actions under constraints and validate communicative/perceptual function across target embodiments. Q23–Q27 are specified in protocol amendment v0.6. These searches remain **not yet executed as formal database searches**.
+
+**No formal inclusion decision, PRISMA count or novelty conclusion follows from these targeted web/full-text audits.**
