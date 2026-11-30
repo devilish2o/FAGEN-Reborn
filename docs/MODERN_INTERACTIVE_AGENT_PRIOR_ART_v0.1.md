@@ -429,3 +429,30 @@ EvolvingAvatar's test-time adaptation must be described precisely: the model upd
 - MagicPose (ICML 2024) retargets human poses and facial expressions while preserving identity.
 
 STEER is the closest competitor to the remaining candidate. The only possible distinction is generalization beyond its demonstrated photorealistic Gaussian-avatar prior to heterogeneous/stylized rigs with validated preservation of communicative function and identity. This remains unproven.
+
+
+## Additional direct competitor: ProAct (SIGGRAPH Asia 2026)
+
+**Citation:** Zhang, Z., Kang, Z., Zhao, R., Feng, Y., Jiang, B., Ji, H. & Liu, L. (2026). “ProAct: Harnessing Streaming Motion Generation and Agentic Reasoning for Real-Time Embodied Social Interaction.” *ACM Transactions on Graphics*, 45(6), Article 241; SIGGRAPH Asia 2026 Journal Track. DOI: https://doi.org/10.1145/3842576. [Project page](https://proactrobot.github.io/) · [arXiv:2602.14048](https://arxiv.org/abs/2602.14048) · [official code](https://github.com/ProActRobot/ProAct-Official).
+
+The official project page and public repository were inspected. ProAct directly combines:
+- a low-latency Behavioral System for streaming verbal and nonverbal interaction;
+- a slower Cognitive System for long-horizon social reasoning and proactive intentions;
+- a context encoder that compresses accumulated dialogue/visual history into bounded memory;
+- a Behavior Planner that assesses motivation and chooses proactive action or restraint;
+- a streaming flow-matching motion generator conditioned on semantic intentions through a disentangled ControlNet branch;
+- asynchronous intention injection, allowing reactive and proactive gestures to transition within a continuous motion stream;
+- dyadic audio-conditioned generation of speaker gestures and listener behaviours;
+- physical humanoid deployment and ProActBench for proactive trigger detection and restraint.
+
+The official repository states that it includes real-time interaction and streaming motion inference on a Unitree G1, pretrained motion models, processed motion datasets, data preparation/training and motion-retargeting tools, and ProActBench evaluation scripts. The source-code repository is MIT-licensed; model, dataset, figure and third-party component terms are separate and must be checked individually.
+
+**What this closes:** a broad dual-timescale architecture combining persistent context, long-horizon social reasoning, proactive behaviour planning and continuous low-latency nonverbal motion generation is already implemented and evaluated. This is a very close competitor to the proposed autonomous-agent architecture.
+
+**Scope distinction:** ProAct's inspected project description and code focus on humanoid body motion, locomotion and gesture generation, not a dedicated facial-expression planner or heterogeneous facial-rig semantics. It does not, on the evidence inspected, demonstrate function-level facial-expression equivalence across photorealistic and stylised avatar rigs.
+
+**Implication:** FAGEN Reborn cannot claim a dual-system cognitive/behavioural architecture, proactive context reasoning, bounded memory, asynchronous semantic intention injection or continuous nonverbal motion as novel. Any remaining question must be facial-specific and experimentally distinct from ProAct, ROSE, Greta, Bevacqua and the interruption studies. Merely adding a facial output channel to ProAct's architecture would not automatically constitute a doctoral contribution.
+
+**Reproducibility boundary:** The official source repository is public and MIT-licensed, but pretrained model assets, processed data and third-party dependencies have their own terms. No installation, build, inference run, model download or benchmark reproduction was performed. The physical deployment uses a Unitree G1; compute requirements and hardware assumptions must be extracted before treating it as a feasible baseline on personal hardware.
+
+**Decision:** keep the doctoral proposal unchanged. The project may need a different central research problem rather than a more elaborate integration of existing systems.
