@@ -122,3 +122,14 @@ The public Echo-Motion/Echo repository was inspected beyond its paper metadata. 
 This makes Echo a close competitor for hierarchical semantic dialogue analysis and LLM-guided motion generation. It is less direct for facial expression generation, live turn-taking and a continuously running autonomous avatar. The repository tree inspected did not expose a LICENSE file; code reuse rights remain unverified. The project was not built or executed.
 
 P-GEM full text and the expanded ETH dissertation were also checked: its evaluation is text-based and classifier-driven, with no human ratings of believability. The paper itself calls for a user study and multimodal extensions. This limits its scope as a facial-behaviour competitor, but it does not restore personality/emotion consistency as a novelty claim.
+
+
+## 16. Greta 2.1 real-time facial pipeline — source-level audit
+
+The public Greta 2.1 repository contains a real-time MODIFF VQ-VAE pipeline in RealTimePipeVQ.py. It receives 17 OpenFace client AUs over TCP 5963, uses a VQ-VAE plus E3 conditional transformer to predict therapist/avatar AUs, and streams them back to Greta over TCP 5561. The code uses 18-frame chunks, an eight-chunk context window and optional Wav2Vec2 audio features. The VQ-VAE and predictor weights are checked into the repository (approximately 3.86 MB and 21.5 MB respectively).
+
+Crucially, the code's own header says dialog acts are currently a zero placeholder and Mistral integration is pending. The facial pipeline is therefore interlocutor-AU-conditioned, optionally audio-conditioned, but the inspected implementation does not yet show populated semantic dialogue-act conditioning. A separate Sam VAP integration handles reactive turn-taking and backchannels; its model checkpoints are not included in Git.
+
+The repository README reports GPL-3.0 for master and a prior LGPL-3.0 master-lgpl branch. Java 8 and Windows-oriented setup plus external speech/rendering dependencies affect reproduction. No build/run was performed.
+
+This narrows the possible comparison: a semantically grounded facial response planner might add something beyond the current AU-conditioned listener pipeline, but MindFlow, Echo and other modern systems must be compared at full-text and implementation level first. This is not yet a novelty claim.
