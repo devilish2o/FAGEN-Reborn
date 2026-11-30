@@ -144,3 +144,11 @@ Added SEED-0036 after retrieving and inspecting the full doctoral thesis. The th
 - Inspected Reidsma et al. (2011) on continuous multimodal adaptation while speaking and Crook et al. (2010) on affect-aware social-dialogue barge-in.
 - Revised the candidate gap: generic interruption-aware facial reaction, gesture recovery, and continuous adaptation are established. Cross-rig communicative-function preservation under interruption remains only an unproven intersection hypothesis.
 - Expanded docs/MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md. No positive novelty claim is established.
+
+
+## 2026-11-30 — ROSE cross-embodiment facial-motion prior art
+- Inspected the full arXiv HTML paper for ROSE (arXiv:2611.20950, submitted 16 November 2026).
+- Confirmed it learns an identity-independent shared facial-motion latent space across human, digital-human and robot observations, generates from text/audio, and maps directly to constrained robot actuators.
+- This closes standalone novelty claims for shared cross-embodiment facial-motion representations and text/audio-driven execution across those embodiments.
+- ROSE's inspected paper does not establish dialogue-state planning or perceptual preservation of specific communicative functions after interruption; this is only an unproven evaluation/problem intersection, not a confirmed gap.
+- Expanded docs/MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md. The doctoral proposal remains unchanged.
