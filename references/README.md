@@ -74,3 +74,8 @@ SEED-0064 through SEED-0068 add CTEM (CHI 2026), Cafaro et al. on facial/nonverb
 ## Dyadic listener and controllable avatar references — 30 November 2026
 
 SEED-0064 through SEED-0067 add DIM, DiTaiListener, MagicPose and STEER. STEER is the closest current competitor to the remaining cross-rig hypothesis.
+
+
+## Proactive embodied-agent reference — 30 November 2026
+
+SEED-0069 adds ProAct (SIGGRAPH Asia 2026), a dual-system proactive embodied agent combining long-horizon social reasoning, bounded memory, proactive behaviour planning and continuous streaming body motion. The public source code is MIT-licensed; model/data terms are separate. See [Modern Interactive-Agent Prior-Art Audit](../docs/MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md).
