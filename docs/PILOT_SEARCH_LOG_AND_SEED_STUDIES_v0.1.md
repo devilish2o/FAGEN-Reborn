@@ -702,3 +702,21 @@ The CSV now contains 47 seed IDs (SEED-0001 through SEED-0047, with one duplicat
 The modern search materially weakens the broad proposal. Context-aware LLM planning, continuous feedback, memory/state, temporal facial generation, adaptive user profiles, personality consistency, uncertainty expression and cross-embodiment identity continuity all have direct prior art.
 
 **Current decision:** Do not claim novelty for the combined integrated framework. Keep the doctoral proposal provisional. A problem-first pivot is required, and the possible longitudinal nonverbal identity-continuity direction remains only a hypothesis pending full-text review and systematic database searches.
+
+
+### SEED-0042 source-code follow-up — Echo-Motion/Echo (30 November 2026)
+
+**Repository:** https://github.com/Echo-Motion/Echo  
+**Files inspected:** README, main_codes/6step_ChappieLLM.py, selected prompt files, Motion Generation Model/sum_diff_echo_end2end.py, Motion Generation Model/sum_DSG_echo_end2end.py and model configuration.
+
+**Implementation observations:**
+- Uses TWH-GENEA2023 dialogue/motion data and conversation history.
+- The history manager supports All, K-N and Ebbinghaus-style filtering, with persistent pickle caching.
+- LLM analysis requests summary, global intention, sentence-level local intention, emotion, topic and sentence motion triggers. The trigger prompt asks for motion intensity (1–10) and a reason; local intention includes active/passive status.
+- The motion pipeline integrates DiffSHEG/DSG-style diffusion models and full-body gesture/motion sequences. The public README describes skeleton rendering rather than facial-expression generation.
+- The inspected scripts are dataset-driven/batch-oriented and call external LLM services; they do not establish a live autonomous avatar runtime.
+- No LICENSE file was visible in the inspected default-branch repository tree. Code reuse rights must be confirmed before adoption.
+
+**Implication:** Echo is a strong source-level competitor for hierarchical semantic dialogue analysis and LLM-guided full-body motion generation, but less direct for facial animation, live turn-taking or an autonomous real-time avatar. It closes the generic hierarchical semantic analysis and context-to-motion claim.
+
+**Outstanding:** Inspect the paper's experiments and supplementary material; check TWH-GENEA2023 dataset licence and availability; determine exact model checkpoints and compute requirements; ask authors about code licensing before reuse. No code was built or executed.
