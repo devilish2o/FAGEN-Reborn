@@ -97,3 +97,19 @@ These are research hypotheses, not proven gaps. The next step is a focused compa
 - Zhu, C.-A. & Joslin, C. (2024). “A Facial Motion Retargeting Pipeline for Appearance Agnostic 3D Characters.” https://doi.org/10.1002/cav.70001
 - Fleet, A. et al. (2026). “TopoRig: Topology-Agnostic Facial Rigging via Multi-Source Supervision.” https://arxiv.org/abs/2609.15746
 - Wang, C. et al. (2026). “OmniFaceRig: Fully Automatic Inner-Mouth-Aware Face Rigging Across Diverse 3D Character Topologies.” https://doi.org/10.1145/3842582
+
+
+## 15. Modern interactive-agent prior-art update — 30 November 2026
+
+A further targeted search has identified several direct contemporary competitors. The new document is docs/MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md.
+
+Key findings:
+- Greta 2.0/2.1 combines SAIBA and neural frame-by-frame generation, ASR, LLM, VAP turn management, VAD backchannels and MODIFF continuous facial behaviour.
+- Social Agent (SIGGRAPH Asia 2025) uses an LLM Director, dyadic diffusion motion synthesis and a continuous feedback loop that observes interlocutors and infers intentions.
+- MindFlow (2026) combines chunk-level audio semantics, evolving historical state, temporal consistency and high-frequency streaming facial motion.
+- SCORE (SIGGRAPH Asia 2025) uses symbolic motivational drivers, VLM/LLM head-pose planning, bounded memory and online validation.
+- GenECA (Interspeech 2025) combines multimodal sensing, dialogue history, LLM dialogue management and real-time synchronized facial/gesture behaviour.
+- Personality-consistent behaviour and uncertainty signalling have substantial prior art, including Sonlu et al. (2021), the joint personality-emotion framework (IVA 2025), RealAct (2021), RUTH (2007) and UIST 2024 uncertainty cues.
+- A possible narrow hypothesis is longitudinal nonverbal behavioural identity continuity when avatar appearance/embodiment changes. This is not yet a demonstrated research gap; earlier global-coherence and 2026 identity-continuity work are counterexamples that must be studied.
+
+**Revised conclusion:** no broad research contribution is currently defensible from the proposed framework feature set. Do not revise the doctoral proposal yet. Continue with a problem-first pivot and systematic database searches.
