@@ -844,7 +844,7 @@ The modern search materially weakens the broad proposal. Context-aware LLM plann
 
 ## 14. Updated pilot accounting and decision
 
-The CSV now contains 62 seed IDs (SEED-0001 through SEED-0062, with one duplicate DOI/title record retained for traceability). The deduplicated BibTeX contains 61 bibliographic works. These are pilot seed records, not formally screened included studies. No PRISMA count is available.
+The CSV now contains 63 seed IDs (SEED-0001 through SEED-0063, with one duplicate DOI/title record retained for traceability). The deduplicated BibTeX contains 62 bibliographic works. These are pilot seed records, not formally screened included studies. No PRISMA count is available.
 
 The full-duplex audit closes generic novelty claims around full-duplex avatar generation, speaking/listening facial motion, semantic reaction routing, online conversational adaptation and generic evaluation benchmarks.
 
@@ -896,3 +896,12 @@ The remaining hypothesis is cross-embodiment functional equivalence for full-dup
 The remaining hypothesis is now restricted to full-duplex conversational facial behaviours transferred between heterogeneous photorealistic and stylized rigs while preserving communicative function, timing and perceived agent identity. This is not a proven gap: FacePlex/Moshi-Face/EvolvingAvatar address full-duplex facial generation; ROSE addresses shared cross-embodiment facial motion; Pose-Based and 2017 range-of-motion methods address cross-rig facial transfer; Avatar Retargeting studies functional/social effects of retargeting.
 
 A combination of these components is not automatically a PhD contribution. The next review must find or exclude direct work at this intersection before a research question is frozen.
+
+
+### SEED-0063 — INFP: Audio-Driven Interactive Head Generation in Dyadic Conversations
+
+**Citation:** Zhu, Y., Zhang, L., Rong, Z., Hu, T., Liang, S. & Ge, Z. (2025). *CVPR 2025*, pp. 10667–10677. DOI: https://doi.org/10.1109/CVPR52734.2025.00997.  
+**Evidence:** Full CVF paper and project page inspected.  
+**Finding:** Takes dual-track dyadic audio and a portrait image; dynamically generates speaking and listening head behaviour without manual role switching. Learns a low-dimensional facial communicative-motion space and maps dyadic audio to motion. Introduces the DyConv dataset; project reports over 40 FPS on Tesla A10.  
+**Implication:** Full-duplex speaker/listener head generation is already established in 2025. The model does not use partner visual behaviour and is not a general heterogeneous-rig adapter or LLM semantic planner.  
+**Outstanding:** Inspect dataset licence, code, training compute and human evaluation details.
