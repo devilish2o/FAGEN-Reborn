@@ -203,3 +203,11 @@ The second-stage modern competitor search materially narrows the project:
 - The doctoral proposal has deliberately not been rewritten; a problem-first pivot is required after systematic searches and direct comparison.
 
 New document: docs/MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md.
+
+
+## 2026-11-30 — Echo source-code and P-GEM full-text audit
+
+- Located and selectively inspected the public Echo-Motion/Echo repository. The code uses TWH-GENEA2023, All/K-N/Ebbinghaus history modes, cached LLM extraction of global/local intentions, emotion, topic, summary and motion triggers, and DiffSHEG/DSG-style full-body motion generation. The public code describes skeleton motion, not facial-expression output; it is batch/dataset-oriented rather than proof of a live autonomous avatar. The repository tree inspected did not expose a LICENSE file.
+- Updated SEED-0042 with source-level evidence and limitations.
+- P-GEM full text and the expanded ETH dissertation were checked: text-based LLM personality/emotion modulation, classifier-based evaluation, no human believability ratings, and future work on multimodal inputs/user studies.
+- No code was built or executed; no model or dataset licence has been accepted for reuse.
