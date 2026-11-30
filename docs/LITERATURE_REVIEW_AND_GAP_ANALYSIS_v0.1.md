@@ -297,3 +297,14 @@ Evaluation resources include VideoFDB, Seamless Interaction and TurnBench, with 
 **Updated conclusion:** the broad integrated autonomous digital-human framework is not a defensible novelty claim. A possible remaining research hypothesis is cross-embodiment functional equivalence for full-duplex nonverbal behaviour across heterogeneous photorealistic and stylised facial rigs. This remains unproven; the next stage must search semantic retargeting, perceptual equivalence, and behavioural identity/style preservation systematically.
 
 See [Full-Duplex Avatar Prior-Art Audit](FULL_DUPLEX_AVATAR_PRIOR_ART_v0.1.md).
+
+
+## 18. Cross-embodiment facial prior-art update — 30 November 2026
+
+The last candidate gap is further constrained by:
+- ROSE (2026): shared facial-motion latent space across human, digital-human and robot observations, with text/audio-conditioned motion and constrained actuation.
+- Pose-Based Facial Animation Retargeting (2026): source-only FACS weight estimation and target-rig FACS-pose transfer.
+- Blanco i Ribera et al. (2017): semantic facial retargeting from real actors to stylized characters.
+- Nyatsanga et al. (2025): human studies of functional and social communication after avatar retargeting.
+
+The only remaining hypothesis is full-duplex conversational facial behaviour transferred across heterogeneous photorealistic/stylized rigs while preserving communicative function, timing and perceived agent identity. This remains an unproven intersection hypothesis. A combination of existing methods is not automatically a doctoral contribution.
