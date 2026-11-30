@@ -255,3 +255,52 @@ Why this may still merit investigation:
 - Avatar Retargeting (2025) studies functional/social consequences of body-motion retargeting, not facial behaviours in full-duplex conversation.
 
 This is only an **intersection hypothesis**. A combination of existing components is not automatically a doctoral contribution. The systematic review must search for direct prior work on full-duplex facial behaviour retargeting, cross-avatar social signal recognition, semantic facial equivalence and style/identity preservation. If an equivalent system or evaluation already exists, this direction must be abandoned or reframed.
+
+
+## 10. Additional direct dyadic/listener-generation competitors
+
+### 10.1 DIM: Dyadic Interaction Modeling for Social Behavior Generation (ECCV 2024)
+
+**Paper:** Tran, Chang, Siniukov & Soleymani. DOI: https://doi.org/10.1007/978-3-031-72913-3_27. [Paper](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/05491.pdf) · [Project/code](https://boese0601.github.io/dim/).
+
+DIM jointly models speaker and listener motions through masked and contrastive pretraining to learn dyadic context. It uses VQ-VAE discrete latent representations and fine-tunes a listener-motion generator. The project describes photorealistic listener videos driven by the speaker's multimodal inputs.
+
+**Implication:** dyadic context representations and 3D facial/listener motion generation predate the 2025–2026 full-duplex systems.
+
+### 10.2 DiTaiListener (ICCV 2025)
+
+**Paper:** Siniukov et al., “DiTaiListener: Controllable High Fidelity Listener Video Generation with Diffusion.” DOI: https://doi.org/10.1109/ICCV51701.2025.01115. [Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Siniukov_DiTaiListener_Controllable_High_Fidelity_Listener_Video_Generation_with_Diffusion_ICCV_2025_paper.html) · [Project/code](https://ihp-lab.github.io/DiTaiListener/).
+
+DiTaiListener generates listener response video segments conditioned on speaker speech and facial motion. A causal temporal multimodal adapter integrates speaker audio/visual cues; a second video-diffusion model refines transitions for long-form continuity. The paper reports photorealism and motion-distribution improvements and human-study preferences for feedback, diversity and smoothness.
+
+**Scope limitation:** it focuses on listener video generation, not a unified speaking/listening avatar agent or arbitrary 3D rig retargeting.
+
+**Implication:** high-fidelity, partner-conditioned listener facial/head motion with long-form temporal refinement and human evaluation are established.
+
+### 10.3 STEER: Steerable Dyadic Head Avatars (2026)
+
+**Paper:** Teotia et al., arXiv:2607.23840. [Paper](https://arxiv.org/abs/2607.23840) · [Project](https://kartik-teotia.github.io/STEER/) · [Code](https://github.com/Kartik-Teotia/STEER).
+
+STEER is the closest current competitor to the narrowed FAGEN Reborn hypothesis:
+- partner audio, partner facial motion and target audio condition a causal flow-matching model;
+- explicit controls expose gaze (contact/avert), head rhythm (still/nod/shake/tilt) and emotion;
+- output is a 61-D FLAME state including expression, jaw, neck, eye rotation and eyelids;
+- a learned translator maps FLAME motion into a Universal Gaussian Head-Avatar Prior;
+- it reports an interactive live deployment at 25 fps;
+- its annotation pipeline contains 10,555 filtered clips (9,790 training, 765 held-out).
+
+The official repository provides inference code and packaged examples. The reported release is CC BY-NC 4.0, but FLAME 2020 and third-party assets have separate licences. The 639 MB STEER prior checkpoint and 6 MB motion autoencoder must be downloaded separately; a GPU and FLAME registration are required.
+
+**Scope limitation:** the demonstrated avatar bridge targets a photorealistic Gaussian head-avatar prior and FLAME state. The three identity examples in the project page are within that avatar representation; they do not demonstrate arbitrary heterogeneous facial-rig or stylised-character interoperability.
+
+**Implication:** full-duplex partner-aware facial behaviour, semantic gaze/head/emotion controls, causal generation, temporal coherence and a learned avatar bridge are already combined in one system. Do not claim that combination as novel. The only remaining possible distinction is generalising such behaviour across genuinely heterogeneous rig families/styles while preserving communicative function and perceived identity.
+
+### 10.4 MagicPose (ICML 2024)
+
+**Paper:** Chang et al., “MagicPose: Realistic Human Poses and Facial Expressions Retargeting with Identity-aware Diffusion.” *PMLR* 235, 6263–6285. [Paper/code](https://proceedings.mlr.press/v235/chang24d.html).
+
+MagicPose uses identity-aware diffusion to retarget 2D human poses and facial expressions while preserving the target person's appearance/identity, generalising to unseen identities without per-identity fine-tuning.
+
+**Scope limitation:** 2D image generation/retargeting, not 3D facial-rig capability mapping or conversational full-duplex planning.
+
+**Implication:** identity-preserving facial-expression retargeting is already established in image-generation systems.
