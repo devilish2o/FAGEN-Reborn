@@ -284,3 +284,14 @@ New document: docs/CROSS_EMBODIMENT_FUNCTIONAL_EQUIVALENCE_AUDIT_v0.1.md.
 - Direct prior art now covers facial interruption reactions, phase-aware recovery, continuous adaptation and affect-aware barge-in. Combined with ROSE, this leaves only an unproven question about function-level conversational evaluation across heterogeneous facial embodiments after interruption/replacement.
 - This candidate may be too narrow or already covered in other terminology. Do not force a PhD novelty claim; continue with formal database searching and a problem-first decision.
 - Central doctoral proposal remains unchanged. No code was built or experiments performed.
+
+
+## 2026-11-30 — DIM, DiTaiListener, MagicPose and STEER
+
+The newest closest competitors include:
+- DIM (ECCV 2024): dyadic speaker/listener representation and 3D facial listener-motion generation.
+- DiTaiListener (ICCV 2025): partner-conditioned high-fidelity listener video with long-form transition refinement and human evaluation.
+- MagicPose (ICML 2024): identity-preserving 2D facial-expression/pose retargeting.
+- STEER (2026): full-duplex partner-aware facial motion, explicit gaze/head/emotion controls, causal generation, FLAME motion and a learned Gaussian-avatar bridge, with 25 fps interactive deployment.
+
+STEER closes the general combination of full-duplex semantic facial control and an avatar adapter. The only remaining hypothesis is cross-rig/stylized generalization with human-validated preservation of communicative function, timing and perceived identity. No novelty claim is established.
