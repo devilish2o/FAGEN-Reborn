@@ -412,3 +412,10 @@ Before proposing any new central thesis question:
 5. If no sufficiently deep gap survives, pivot to a different AI research problem where the 2002 FAGen work is historical motivation rather than an imposed technical constraint.
 
 **No positive novelty claim is established.** ROSE is an arXiv preprint, not yet a peer-reviewed publication in the inspected record. This assessment is based on its full arXiv HTML text; code execution and independent reproduction were not performed.
+
+
+## Earlier full-duplex head-generation prior art
+
+INFP (CVPR 2025) already takes dual-track dyadic audio and a portrait image, dynamically switches a generated head between speaking and listening, and introduces the DyConv dataset. It does not use partner visual input or general heterogeneous-rig adapters, but full-duplex speaker/listener head generation is not a 2026 invention.
+
+EvolvingAvatar's test-time adaptation must be described precisely: the model updates conversation-local fast weights using recorded audiovisual context. The paper's experiments do not establish a live user-facing feedback loop in which people respond to generated avatar motion; the authors identify live interaction as future work.
