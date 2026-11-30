@@ -140,3 +140,10 @@ This narrows the possible comparison: a semantically grounded facial response pl
 ROSE (2026) learns a shared facial-motion latent space across human, digital-human and robot observations, with text/audio-conditioned motion and robot actuation. Pose-Based Facial Animation Retargeting (2026) transfers FACS pose weights across source and target rigs without requiring target animation data. Blanco i Ribera et al. (2017) automatically preserve semantic facial-expression meaning when retargeting from real actors to stylized characters. Nyatsanga et al. (2025) empirically show that avatar retargeting can affect functional and social communication.
 
 Therefore, generic cross-embodiment facial representations, FACS-based retargeting, semantic facial transfer to stylized characters and human evaluation of retargeted communication are already prior art. The remaining hypothesis is limited to their intersection with full-duplex conversational facial behaviour, temporal appropriateness and perceived agent identity. This is not yet a proven gap.
+
+
+## 18. INFP (CVPR 2025) and EvolvingAvatar evaluation boundary
+
+INFP (CVPR 2025) already generates a conversational head avatar from dual-track dyadic audio, switching dynamically between speaking and listening without explicit manual role switching. It introduces DyConv and reports over 40 FPS on a Tesla A10. This predates the 2026 full-duplex systems and must be treated as a direct baseline.
+
+EvolvingAvatar's test-time learning is conversation-local adaptation on recorded audiovisual data. The paper does not demonstrate a live user study in which participants respond to generated avatar motion; live interaction is identified as future work. This distinction prevents overstating its current autonomy.
