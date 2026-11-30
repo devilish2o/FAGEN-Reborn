@@ -113,3 +113,12 @@ Key findings:
 - A possible narrow hypothesis is longitudinal nonverbal behavioural identity continuity when avatar appearance/embodiment changes. This is not yet a demonstrated research gap; earlier global-coherence and 2026 identity-continuity work are counterexamples that must be studied.
 
 **Revised conclusion:** no broad research contribution is currently defensible from the proposed framework feature set. Do not revise the doctoral proposal yet. Continue with a problem-first pivot and systematic database searches.
+
+
+## 15. Echo source-code audit — 30 November 2026
+
+The public Echo-Motion/Echo repository was inspected beyond its paper metadata. It uses TWH-GENEA2023 dialogue/motion data, a history manager with All/K-N/Ebbinghaus modes, persistent pickle caching, and LLM prompts for global/local intention, emotion, topic, summary and sentence-level motion triggers. Motion triggers include a 1–10 intensity and textual reason. Its motion-generation integration imports DiffSHEG/DSG-style diffusion components and produces full-body gesture/motion sequences; the public README describes skeleton rendering, not facial-expression output.
+
+This makes Echo a close competitor for hierarchical semantic dialogue analysis and LLM-guided motion generation. It is less direct for facial expression generation, live turn-taking and a continuously running autonomous avatar. The repository tree inspected did not expose a LICENSE file; code reuse rights remain unverified. The project was not built or executed.
+
+P-GEM full text and the expanded ETH dissertation were also checked: its evaluation is text-based and classifier-driven, with no human ratings of believability. The paper itself calls for a user study and multimodal extensions. This limits its scope as a facial-behaviour competitor, but it does not restore personality/emotion consistency as a novelty claim.
