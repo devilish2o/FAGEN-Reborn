@@ -844,8 +844,55 @@ The modern search materially weakens the broad proposal. Context-aware LLM plann
 
 ## 14. Updated pilot accounting and decision
 
-The CSV now contains 58 seed IDs (SEED-0001 through SEED-0058, with one duplicate DOI/title record retained for traceability). The deduplicated BibTeX contains 57 bibliographic works. These are pilot seed records, not formally screened included studies. No PRISMA count is available.
+The CSV now contains 62 seed IDs (SEED-0001 through SEED-0062, with one duplicate DOI/title record retained for traceability). The deduplicated BibTeX contains 61 bibliographic works. These are pilot seed records, not formally screened included studies. No PRISMA count is available.
 
 The full-duplex audit closes generic novelty claims around full-duplex avatar generation, speaking/listening facial motion, semantic reaction routing, online conversational adaptation and generic evaluation benchmarks.
 
 The remaining hypothesis is cross-embodiment functional equivalence for full-duplex nonverbal behaviour across heterogeneous photorealistic and stylised facial rigs. This remains unproven and needs systematic searches for semantic retargeting, perceptual equivalence and behavioural identity/style preservation.
+
+
+## 15. Cross-embodiment facial and communicative-fidelity prior art (30 November 2026)
+
+### Search log addition
+
+| Search ID | Source | Date | Query | Purpose | Outcome |
+|---|---|---|---|---|---|
+| P-0025 | Scholarly web discovery, ACM/IEEE papers and arXiv | 2026-11-30 | cross-embodiment facial motion latent space, semantic facial retargeting, avatar retargeting and conversational communication | Test the last candidate gap around cross-embodiment function preservation | Identified ROSE (2026), Pose-Based Facial Animation Retargeting (2026), Facial Retargeting with Automatic Range of Motion Alignment (2017) and The Impact of Avatar Retargeting on Pointing and Conversational Communication (2025). |
+
+### SEED-0059 — ROSE: A Shared Cross-Embodiment Facial-Motion Latent Space for Humanoid Robot Expression
+
+**Citation:** Fu, Y. et al. (2026). arXiv:2611.20950. https://arxiv.org/abs/2611.20950  
+**Evidence:** arXiv abstract inspected.  
+**Finding:** ROSE-VAE learns an identity-independent shared facial-motion latent from human, digital-human and robot observations; ROSE-Flow maps text/audio to motion; ROSE-ACT maps motion to constrained robot actuators.  
+**Implication:** A shared cross-embodiment facial-motion representation is already proposed.  
+**Outstanding:** Full-text, source code, datasets, evaluation and whether communicative functions are explicitly labelled/validated.
+
+### SEED-0060 — The Impact of Avatar Retargeting on Pointing and Conversational Communication
+
+**Citation:** Nyatsanga, S., Roble, D. & Neff, M. (2025). *IEEE Transactions on Visualization and Computer Graphics*, 31(5), 3108–3118. DOI: https://doi.org/10.1109/TVCG.2025.3549171.  
+**Evidence:** Full paper PDF and abstract inspected.  
+**Finding:** Three studies measure how retargeting between different avatar proportions affects pointing, object-size gesture communication and social signals/personality perception in speech. Semantic IK preserves pointing accuracy but changes pose; retargeting choice changes perceived personality in one task.  
+**Implication:** Functional/social consequences of avatar retargeting and human evaluation are established, although the work focuses on body/hand communication rather than facial signals.  
+**Outstanding:** Extract study protocols, measures and limitations for comparison.
+
+### SEED-0061 — Facial Retargeting with Automatic Range of Motion Alignment
+
+**Citation:** Blanco i Ribera, R., Zell, E., Lewis, J. P., Noh, J. & Botsch, M. (2017). *ACM Transactions on Graphics*, 36(4), Article 154. DOI: https://doi.org/10.1145/3072959.3073674.  
+**Evidence:** Full paper PDF and publisher record inspected.  
+**Finding:** Automatically retargets facial animation from an actor to stylized characters by aligning actor/target blendshape motion spaces using manifold alignment and sparse correspondences, preserving semantic meaning.  
+**Implication:** Semantic facial-expression transfer to stylized characters is established foundational prior art.  
+**Outstanding:** Compare exact rig assumptions, source/target training data and limitations against modern FACS methods.
+
+### SEED-0062 — Pose-Based Facial Animation Retargeting
+
+**Citation:** Anadon Leon, H. & Bütepage, J. (2026). *Proceedings of the ACM on Computer Graphics and Interactive Techniques*, 9(1), 1–18. DOI: https://doi.org/10.1145/3804499.  
+**Evidence:** Publisher/proceedings abstract inspected.  
+**Finding:** Learns FACS weights from source animation only and applies weighted FACS poses to target rigs after refinement, avoiding paired target data and complex correspondence mapping.  
+**Implication:** Generic FACS-based cross-rig facial retargeting is not a novel claim.  
+**Outstanding:** Full-paper review, code, target-rig assumptions and evaluation.
+
+## 16. Updated novelty assessment
+
+The remaining hypothesis is now restricted to full-duplex conversational facial behaviours transferred between heterogeneous photorealistic and stylized rigs while preserving communicative function, timing and perceived agent identity. This is not a proven gap: FacePlex/Moshi-Face/EvolvingAvatar address full-duplex facial generation; ROSE addresses shared cross-embodiment facial motion; Pose-Based and 2017 range-of-motion methods address cross-rig facial transfer; Avatar Retargeting studies functional/social effects of retargeting.
+
+A combination of these components is not automatically a PhD contribution. The next review must find or exclude direct work at this intersection before a research question is frozen.
