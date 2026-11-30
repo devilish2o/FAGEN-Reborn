@@ -912,7 +912,7 @@ A combination of these components is not automatically a PhD contribution. The n
 The full-text mirror and project page clarify an important distinction: EvolvingAvatar's fast-weight updates are performed using recorded audiovisual context from a conversation. The experiments evaluate how generated motion statistics change over conversation intervals, but do not demonstrate a live user-facing feedback loop in which a human reacts to the generated avatar and the model learns from that reaction. The paper identifies live interaction as future work. Do not describe this as a fully validated autonomous social feedback loop.
 
 
-## 17. Additional targeted search log — cross-temporal state and interruption recovery (30 November 2026)
+## Additional targeted search log — cross-temporal state and interruption recovery (30 November 2026)
 
 | Search ID | Source | Date | Executed query | Purpose | Outcome |
 |---|---|---|---|---|---|
@@ -924,7 +924,7 @@ The full-text mirror and project page clarify an important distinction: Evolving
 
 These are targeted discovery queries, not database-native Boolean searches. They do not establish search completeness or absence of other work.
 
-### SEED-0064 — Toward Natural and Companionable Virtual Agents via Cross-Temporal Emotional Modeling
+### SEED-0070 — Toward Natural and Companionable Virtual Agents via Cross-Temporal Emotional Modeling
 
 **Citation:** Qin, F., Li, X., Zheng, Y., Huang, H., Wang, H., Wang, X., Lu, Y. & Zhang, Y. (2026). “Toward Natural and Companionable Virtual Agents via Cross-Temporal Emotional Modeling.” *Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems*. DOI: https://doi.org/10.1145/3772318.3790917. [arXiv](https://arxiv.org/abs/2605.15812).  
 **Evidence:** Official publication page/abstract and arXiv metadata inspected; full evaluation protocol not yet extracted.  
@@ -932,7 +932,7 @@ These are targeted discovery queries, not database-native Boolean searches. They
 **Implication:** Longitudinal history-to-expression coherence is not a novel standalone claim. The implementation is an instant-messaging companion, not a 3D facial rig or cross-rig controller.  
 **Outstanding:** Inspect full paper, author-order metadata, measures, sample, ablations and whether nonverbal actions are explicitly modelled.
 
-### SEED-0065 — Exploiting Evolutionary Algorithms to Model Nonverbal Reactions to Conversational Interruptions in User-Agent Interactions
+### SEED-0071 — Exploiting Evolutionary Algorithms to Model Nonverbal Reactions to Conversational Interruptions in User-Agent Interactions
 
 **Citation:** Cafaro, A., Ravenet, B. & Pelachaud, C. (2022; online first 2019). “Exploiting Evolutionary Algorithms to Model Nonverbal Reactions to Conversational Interruptions in User-Agent Interactions.” *IEEE Transactions on Affective Computing*, 13(1), 485–495. DOI: https://doi.org/10.1109/TAFFC.2019.2947054.  
 **Evidence:** Full paper PDF inspected; publication metadata cross-checked against DBLP.  
@@ -940,7 +940,7 @@ These are targeted discovery queries, not database-native Boolean searches. They
 **Implication:** Facial/nonverbal interruption reaction modelling and human evaluation are established prior art. Scope is constrained to halt reactions and friendly/hostile attitude; no cross-rig semantic equivalence is demonstrated.  
 **Outstanding:** Verify exact publication year treatment against IEEE metadata; extract complete study methods.
 
-### SEED-0066 — Body Gesture Generation for Multimodal Conversational Agents
+### SEED-0072 — Body Gesture Generation for Multimodal Conversational Agents
 
 **Citation:** Kim, S., Chang, M., Kim, Y. & Lee, J. (2024). “Body Gesture Generation for Multimodal Conversational Agents.” *Proceedings of SIGGRAPH Asia 2024 Conference Papers*, Article 88, 1–11. DOI: https://doi.org/10.1145/3680528.3687648.  
 **Evidence:** Publisher full text and official conference record inspected.  
@@ -948,7 +948,7 @@ These are targeted discovery queries, not database-native Boolean searches. They
 **Implication:** LLM-directed conversational body motion and phase-aware interruption recovery are established. It focuses on body gestures rather than facial communicative-function equivalence across rigs.  
 **Outstanding:** Audit supplementary video, code availability, exact live-system constraints and evaluation limitations.
 
-### SEED-0067 — Continuous Interaction with a Virtual Human
+### SEED-0073 — Continuous Interaction with a Virtual Human
 
 **Citation:** Reidsma, D., de Kok, I., Neiberg, D., Pammi, S. C., van Straalen, B., Truong, K. & van Welbergen, H. (2011). “Continuous Interaction with a Virtual Human.” *Journal on Multimodal User Interfaces*, 4(2), 97–118. DOI: https://doi.org/10.1007/s12193-011-0060-x.  
 **Evidence:** Full-text PDF and publisher abstract inspected.  
@@ -964,12 +964,12 @@ These are targeted discovery queries, not database-native Boolean searches. They
 **Implication:** Affect-aware interruption management in social ECAs is established prior art; barge-in detection is not a new contribution.  
 **Outstanding:** Verify exact workshop proceedings metadata and relation to the Companions demonstrator.
 
-## 18. Updated interpretation
+## Updated interpretation — interruption evidence
 
 The direct interruption evidence now includes:
-- facial and multimodal interruption reactions (Cafaro et al., SEED-0065);
-- LLM-driven body-gesture recovery using gesture phases (Kim et al., SEED-0066);
-- continuous on-the-fly multimodal adaptation while speaking (Reidsma et al., SEED-0067);
+- facial and multimodal interruption reactions (Cafaro et al., SEED-0071);
+- LLM-driven body-gesture recovery using gesture phases (Kim et al., SEED-0072);
+- continuous on-the-fly multimodal adaptation while speaking (Reidsma et al., SEED-0073);
 - affect-aware social-dialogue barge-in (Crook et al., SEED-0068).
 
 Together with ROSE (SEED-0059), these sources further narrow the possible intersection to function-level conversational evaluation across heterogeneous facial embodiments after interruption/replacement. This remains a hypothesis and may not support a sufficiently broad PhD contribution. Formal screening and systematic database searching remain outstanding.
