@@ -275,3 +275,10 @@ This is a problem formulation for testing, not a claim that prior art has failed
 ### Evidence limitations
 
 This update is targeted primary-source/project-page discovery. It is not a Scopus, Web of Science, ACM DL or IEEE Xplore systematic search. The CTEM paper was assessed from its official research page and DOI metadata; its complete experimental protocol and supplementary materials have not yet been audited. The Elckerlyc dissertation was inspected at full-text level for continuous-interaction requirements. No code was built or executed and no experiments were performed.
+
+
+## Cross-embodiment facial motion prior art
+
+ROSE (arXiv:2611.20950) learns an identity-independent shared facial-motion latent space across human, digital-human and robot observations, maps text/audio to motion and converts it to constrained robot actuation. Pose-Based Facial Animation Retargeting (2026) transfers FACS-pose weights from source rigs to target rigs with minimal target data. Blanco i Ribera et al. (2017) already preserve semantic facial-expression meaning when retargeting from real actors to stylised characters. Nyatsanga et al. (2025) empirically study how body/avatar retargeting affects functional and social communication.
+
+The possible remaining question is now narrowly about full-duplex conversational facial function, timing and perceived identity across heterogeneous photorealistic/stylised rigs. It is an unproven intersection hypothesis, not a novelty claim.
