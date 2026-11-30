@@ -1019,3 +1019,23 @@ Together with ROSE (SEED-0059), these sources further narrow the possible inters
 ## 18. Updated novelty decision
 
 STEER is the closest current competitor to the narrowed FAGEN Reborn concept. The general combination of full-duplex facial behaviour, semantic controls, causal generation and avatar rendering is not novel. The only possible remaining research question is whether communicative function, timing and perceived identity can be preserved when such behaviours are transferred to genuinely heterogeneous facial rigs and stylized/photorealistic styles. This remains an unproven hypothesis and must be compared directly with STEER, Pose-Based Facial Animation Retargeting, ROSE, FacePlex and prior semantic retargeting.
+
+
+## 19. Proactive dual-system embodied-agent search — 30 November 2026
+
+| Search ID | Source | Date | Executed query | Purpose | Outcome |
+|---|---|---|---|---|---|
+| P-0010 | Web scholarly discovery and official project/code pages | 2026-11-30 | ProAct streaming motion generation agentic reasoning real-time embodied social interaction dual system memory proactive behavior planner | Identify direct competitors to the proposed dual-timescale autonomous-agent architecture | Retrieved ProAct, SIGGRAPH Asia 2026 Journal Track; inspected official project page and public repository README |
+
+### SEED-0069 — ProAct: Harnessing Streaming Motion Generation and Agentic Reasoning for Real-Time Embodied Social Interaction
+
+**Citation:** Zhang, Z., Kang, Z., Zhao, R., Feng, Y., Jiang, B., Ji, H. & Liu, L. (2026). “ProAct: Harnessing Streaming Motion Generation and Agentic Reasoning for Real-Time Embodied Social Interaction.” *ACM Transactions on Graphics*, 45(6), Article 241; SIGGRAPH Asia 2026 Journal Track. DOI: https://doi.org/10.1145/3842576. [Project page](https://proactrobot.github.io/) · [arXiv](https://arxiv.org/abs/2602.14048) · [official code](https://github.com/ProActRobot/ProAct-Official).
+
+**Evidence:** Official project page, public code README and arXiv metadata inspected; no code executed.  
+**Finding:** Combines low-latency streaming verbal/nonverbal behaviour with a slower cognitive system, bounded history memory, long-horizon social reasoning, proactive behaviour planning and intention-conditioned continuous flow-matching motion generation. Deployed on Unitree G1; ProActBench evaluates proactive intervention/restraint.  
+**Implication:** Dual-timescale cognitive/behavioural architecture, persistent context, proactive planning and continuous nonverbal motion are established. The inspected implementation focuses on humanoid body motion rather than facial-rig semantics.  
+**Outstanding:** Inspect full paper, benchmark protocol, exact model/data licences, hardware/compute requirements and code reproducibility. Do not assume model/data terms match the MIT source-code licence.
+
+## 20. Updated interpretation after ProAct
+
+ProAct is a direct competitor to the broad autonomous digital-human architecture: it combines memory, long-horizon social reasoning, proactive planning and continuous nonverbal generation in a physical embodiment. It does not establish facial-rig semantics in the inspected implementation, but the thesis cannot claim the overall dual-timescale agent architecture as novel. The remaining facial-specific question is still unproven and may be too narrow. Formal database searches remain outstanding.
