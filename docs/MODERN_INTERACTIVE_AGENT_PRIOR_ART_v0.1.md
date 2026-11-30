@@ -571,3 +571,65 @@ Possible research questions:
 4. How do automatic calibration, semantic fidelity, identity preservation, naturalness, latency and authoring effort trade off against manual mappings and existing retargeting baselines?
 
 This candidate must be stress-tested against further prior art in facial rig auto-rigging, FACS/AU transfer, topology-agnostic deformation, differentiable rig calibration, facial action unit retargeting, expressive nonhuman character animation, and human-robot facial expression mapping. No novelty claim is approved at this stage.
+
+
+## 21. TopoRig (2026) — direct prior art that closes topology-agnostic rigging as a broad gap
+
+**Primary source:** Fleet, A., Mehraban, S., Adeli, V., Clifford, C. & Taati, B. (2026). *TopoRig: Topology-Agnostic Facial Rigging via Multi-Source Supervision*. arXiv:2609.15746. https://arxiv.org/abs/2609.15746 · [Project page/code/dataset](https://andrewjmfleet.github.io/TopoRig/).
+
+Full arXiv text inspected, including related work, method, experiments, discussion and limitations.
+
+**Established capabilities**
+- Predicts FACS-conditioned per-vertex deformations directly on the input mesh, preserving vertex count, connectivity and UV parameterization; it does not require a fixed canonical topology, vertex ordering or cross-mesh correspondence.
+- Uses local surface geometry, landmark-relative semantic features, global facial shape and requested AU controls.
+- Combines common-topology ICT FaceKit targets, topology-diverse transferred Pixal3D targets and targeted image-based supervision.
+- Reports 3,496 generated identities and 45 non-gaze controls from the 53-control ICT FaceKit vocabulary.
+- Evaluates on held-out identities and unseen mesh topologies; qualitative examples include stylized in-the-wild characters.
+- Explicitly compares with NFR, NFS, RigAnyFace and AU-BlendNet, and discusses OmniFaceRig.
+
+**Important limitations stated by the authors**
+- Transferred Pixal3D targets are not independent artist-authored ground truth; quantitative results measure agreement with the transferred canonical expression space, not perceptual rig quality alone.
+- Stylized in-the-wild examples are qualitative only and are not quantitatively evaluated against artist-authored rigs.
+- Training and quantitative evaluation activate individual AU controls; compound expressions are not systematically supervised or evaluated.
+- Image-guided refinement currently targets eight eye-region controls.
+- The authors identify compound controls, difficult facial regions, artist-authored rigs and perceptual judgments as future evaluation needs.
+
+**Research implication:** topology-agnostic FACS-conditioned facial rigging is now directly established prior art. Do not claim this as the gap. The more precise possible issue is whether AU-conditioned deformation models can preserve *interaction-level communicative functions* under temporal constraints, control conflicts, missing capabilities and context-dependent alternatives, with human validation. This is not solved merely by TopoRig's geometric AU control; however, its presence narrows the problem and requires comparison with conversational behaviour systems and human-robot expression research. The lack of compound-AU/perceptual evaluation is an author-stated limitation, not proof that no one else has addressed it.
+
+## 22. Further prior art on stylized retargeting and range-of-motion alignment
+
+### 22.1 Choi et al. (2024/2025 issue), local-patch facial retargeting
+
+**Primary source:** Choi, Y. et al., *Deep-Learning-Based Facial Retargeting Using Local Patches*, *Computer Graphics Forum* 44(1), e15263. First published 25 October 2024. DOI: 10.1111/cgf.15263. https://onlinelibrary.wiley.com/doi/full/10.1111/cgf.15263
+
+Full article and limitations inspected.
+
+The method uses automatic local-patch extraction, patch reenactment and weight estimation to transfer source-video expressions to stylized target 3D characters with large facial-proportion differences. It explicitly aims to preserve semantic expression meaning while exploiting the target's range of motion. It also supports character-to-character transfer through rendered source animation and does not require identical source/target mesh structures.
+
+**Limitations:** human-like exaggerated faces are in scope, but unique nonhuman anatomy (e.g. trunks or antennae) is difficult; sufficient target range-of-motion data is required; fine details can only transfer if the target rig supports them; complete eye closure and yaw/pitch transfer have reported issues; target-specific training is used; the user must select target vertices for landmarks; head-pose variation is not handled. The authors identify automatic landmark selection, optimal local-patch selection based on target ROM, and multi-performer generalization as future work.
+
+**Implication:** stylized-character semantic retargeting, mesh-agnostic local patches and target ROM exploitation are established. The remaining question cannot simply be “how to preserve expression semantics on stylized faces.”
+
+### 22.2 Blanco i Ribera et al. (2017), automatic range-of-motion alignment
+
+**Primary source:** *Facial Retargeting with Automatic Range of Motion Alignment*, ACM TOG 36(4), Article 154. DOI: 10.1145/3072959.3073674. https://doi.org/10.1145/3072959.3073674
+
+Publisher record inspected. The method automatically retargets facial animation to stylized characters by aligning source and target blendshape motion spaces using manifold alignment and sparse correspondences. It is foundational prior art for preserving expression semantics while accounting for different character ranges of motion.
+
+**Implication:** target ROM alignment is not a new contribution. New work would need to address a different formal problem, such as online conversational-function feasibility and temporal fallback under dynamic interaction, and must compare directly with this method.
+
+## 23. Revised decision after TopoRig
+
+Reject the following as standalone novelty claims:
+- topology-agnostic facial rigging;
+- automatic FACS-conditioned facial deformation on unseen mesh topology;
+- semantic retargeting to stylized/nonhuman faces;
+- local-patch expression transfer;
+- target range-of-motion alignment;
+- generic semantic rig calibration.
+
+The only remaining candidate research question is more interaction-centric:
+
+> During live interaction, how can an embodied agent preserve a target communicative function when a requested facial action is unavailable, incompatible, saturated or temporally unsafe on the current character rig, while choosing a perceptually acceptable alternative and maintaining temporal coherence?
+
+This question is deliberately provisional. Bevacqua already selects alternative multimodal signals; STEER and other dyadic systems model partner-aware motion; TopoRig covers individual AU controls; ROSE maps to robot actuators; robotics planning has capability models. The novelty, if any, would need to lie in a rigorously defined facial-specific feasibility/utility model, online detection of facial control limitations, constrained alternative selection, and perceptual validation of communicative-function preservation under dynamic interaction. Search Q23–Q27 and additional interaction/fallback queries before treating this as a viable PhD topic.
