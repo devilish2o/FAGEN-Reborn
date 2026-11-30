@@ -130,3 +130,9 @@ Added SEED-0036 after retrieving and inspecting the full doctoral thesis. The th
 - Expanded the modern interactive-agent prior-art assessment with CTEM, Elckerlyc and a refined semantic-continuity-under-interruption failure-case hypothesis.
 - Reaffirmed that no positive novelty claim is established. The central doctoral proposal remains unchanged.
 - No code was built, no experiments were performed and no systematic database search is claimed.
+
+
+## 2026-11-30 — Cross-embodiment facial prior-art audit
+- Added ROSE (2026), Pose-Based Facial Animation Retargeting (2026), Facial Retargeting with Automatic Range of Motion Alignment (2017), and The Impact of Avatar Retargeting on Pointing and Conversational Communication (2025).
+- Narrowed the remaining candidate to full-duplex conversational facial behaviour transfer across heterogeneous rigs with preservation of communicative function, timing and perceived identity.
+- Updated the full-duplex, modern prior-art, competitor and pilot search documents.
