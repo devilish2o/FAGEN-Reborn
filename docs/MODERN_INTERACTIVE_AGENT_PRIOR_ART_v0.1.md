@@ -359,3 +359,56 @@ The intersection of facial-specific communicative-function preservation, real-ti
 - Kim, S., Chang, M., Kim, Y. & Lee, J. (2024). “Body Gesture Generation for Multimodal Conversational Agents.” SIGGRAPH Asia 2024. https://doi.org/10.1145/3680528.3687648
 - Reidsma, D. et al. (2011). “Continuous interaction with a virtual human.” https://doi.org/10.1007/s12193-011-0060-x
 - Crook, N. et al. (2010). “Handling User Interruptions in an Embodied Conversational Agent.” AAMAS 2010. https://www.csc.kth.se/~jboye/publications/aamas2010_interruptions.pdf
+
+
+## 13. ROSE (16 November 2026): direct cross-embodiment facial-motion prior art
+
+**Citation:** Fu, Y., Cao, M., Zhou, Y., Lin, F., Hansen, M. F. & Cao, G. (2026). “ROSE: A Shared Cross-Embodiment Facial-Motion Latent Space for Humanoid Robot Expression.” arXiv:2611.20950, submitted 16 November 2026. [arXiv record](https://arxiv.org/abs/2611.20950) · [full HTML paper](https://arxiv.org/html/2611.20950v1).
+
+The full preprint was inspected. ROSE is a particularly important counterexample to the remaining cross-embodiment hypothesis. It:
+- learns an identity-independent shared facial-motion latent space from human, digital-human and face-robot observations;
+- factorises identity and motion;
+- uses text, audio or combined text/audio conditioning to generate motion-latent trajectories;
+- maps generated latents directly to constrained robot actuator commands, using calibration, joint limits and rate limits;
+- demonstrates physical execution on a 34-actuator biomimetic robot face;
+- evaluates cross-identity motion transfer, text/audio-conditioned expression, lip synchronisation, robot execution and human ratings of realism, emotional resonance and lip-sync.
+
+The training data described in the paper include 32,021 clips for representation learning, 24,021 clips for conditional generation and 129,431 synchronized robot image/actuator frames for actuator mapping. The paper reports cross-identity tests on unseen HDTF identities and physical robot tests.
+
+**What this closes:** a broad claim that a shared executable facial-motion representation across humans, digital humans and robots is missing; cross-embodiment latent facial-motion learning; text/audio-driven motion in that shared space; and direct mapping to a robot's constrained actuation.
+
+**What remains distinct in the inspected paper:** ROSE is a facial-motion representation/generation and robot-control framework. Its text conditioning includes descriptions such as smiles, brow raises, surprise, skepticism, gaze and head pose, but the inspected experiments do not establish an autonomous conversational dialogue-state planner, a formal communicative-function ontology, or preservation of a specific interactional function when a planned facial action is interrupted and replaced. Its human evaluation rates realism, emotional resonance and lip-sync, not the observer's interpretation of dialogue-specific communicative functions after interruption.
+
+**Implication:** even the proposed cross-embodiment facial-function-preservation direction must now be formulated more carefully. It cannot claim a shared facial-motion space, identity-independent cross-embodiment representation, multimodal text/audio conditioning, or direct constrained execution as new. The only possible remaining distinction would be a conversational planning/evaluation problem layered over such representations, and even that requires systematic comparison with ROSE and the full set of modern ECA systems.
+
+### 13.1 Important evaluation caveat
+
+ROSE's cross-identity and cross-embodiment results are important, but do not by themselves establish that a particular communicative function (e.g. acknowledgement, repair initiation, turn yielding, disagreement) is interpreted equivalently by human observers across the different embodiments. Its user study reports realism, emotional resonance and lip-synchronization ratings on robot clips. That leaves a potential measurement question, not proof of a research gap. Existing work on semantic retargeting and interruption reactions remains relevant.
+
+## 14. Updated research decision after ROSE
+
+The following are now closed as standalone novelty claims:
+- a shared facial-motion latent space across human, digital-human and robot embodiments;
+- identity-independent facial-motion transfer across embodiments;
+- text/audio-conditioned facial-motion generation in a shared representation;
+- mapping a shared facial-motion representation to constrained robot actuation;
+- generic cross-embodiment facial-motion generation and execution.
+
+The candidate intersection is now narrower still:
+
+> Can a conversational agent maintain and recover a specified interactional communicative function when a facial behaviour is interrupted or must be replaced, while the available facial controls differ across embodiments, and can the preservation of that function be measured perceptually?
+
+This question is **not established as novel**. Cafaro et al. (2019) already study facial/nonverbal interruption reactions; ROSE already addresses shared cross-embodiment facial motion and human evaluation; Bevacqua (2009) already plans communicative-function-driven alternatives and maps across Greta/AIBO. The remaining question would need to demonstrate a specific capability or evaluation absent from all these systems, not merely combine their components.
+
+A more fundamental conclusion is possible: this intersection may be too narrow to support the intended breadth of a PhD, while a broader system proposal is already crowded with prior art. Do not force the project to retain its original architecture if the systematic review shows no defensible research problem.
+
+## 15. Immediate research action
+
+Before proposing any new central thesis question:
+1. Inspect ROSE's supplementary materials, code/data availability and licensing, if released.
+2. Compare ROSE's text conditioning and human evaluation with communicative-function taxonomies and Cafaro's interruption-reaction study.
+3. Search scholarly databases for function-level semantic evaluation across facial embodiments, including robot faces, stylised avatars and photorealistic digital humans.
+4. Determine whether a measurable research question exists beyond a benchmark or integration exercise.
+5. If no sufficiently deep gap survives, pivot to a different AI research problem where the 2002 FAGen work is historical motivation rather than an imposed technical constraint.
+
+**No positive novelty claim is established.** ROSE is an arXiv preprint, not yet a peer-reviewed publication in the inspected record. This assessment is based on its full arXiv HTML text; code execution and independent reproduction were not performed.
