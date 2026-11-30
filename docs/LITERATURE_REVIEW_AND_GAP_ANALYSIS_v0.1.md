@@ -308,3 +308,10 @@ The last candidate gap is further constrained by:
 - Nyatsanga et al. (2025): human studies of functional and social communication after avatar retargeting.
 
 The only remaining hypothesis is full-duplex conversational facial behaviour transferred across heterogeneous photorealistic/stylized rigs while preserving communicative function, timing and perceived agent identity. This remains an unproven intersection hypothesis. A combination of existing methods is not automatically a doctoral contribution.
+
+
+## 19. INFP and live-interaction qualification — 30 November 2026
+
+INFP (CVPR 2025) already generates speaking/listening head behaviour from dual-track dyadic audio and a portrait, dynamically alternating roles without manual switching. This further confirms that full-duplex head generation predates the 2026 systems.
+
+EvolvingAvatar's conversation-local test-time adaptation is demonstrated on recorded audiovisual conversations. It does not yet establish a live feedback loop in which a human responds to the generated avatar's behaviour. This is a research limitation, not evidence that live full-duplex adaptation is novel.
