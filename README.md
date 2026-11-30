@@ -119,3 +119,12 @@ The central autonomous-agent architecture is not being treated as novel. The lat
 - [Pilot Search Log and Seed Studies](docs/PILOT_SEARCH_LOG_AND_SEED_STUDIES_v0.1.md)
 
 Current candidate research direction: robust semantic facial control across heterogeneous rigs, with topology-agnostic capability inference and function-preserving constrained realisation. This is a hypothesis only, not a confirmed gap or novelty claim.
+
+
+### Additional audit update — TopoRig and constrained robot transfer (30 November 2026)
+
+- TopoRig establishes topology-agnostic FACS-conditioned facial deformation on unseen mesh topologies; Choi et al. and Blanco i Ribera et al. establish stylized semantic retargeting and range-of-motion alignment.
+- Schwarz et al. (2026) demonstrate blendshape-to-actuator mapping, simulation-in-the-loop constraints and human evaluation across human, avatar and robot expressions.
+- These findings further narrow the only remaining candidate to online dialogue-level communicative-function preservation, arbitration and cross-modal fallback under facial capability and temporal constraints. Bevacqua and the Axelsson review already provide strong prior art for alternative signal selection and modality conflicts.
+- Added SEED-0074 (TopoRig) and SEED-0075 (Schwarz et al.). The pilot CSV now has 75 unique seed IDs; the deduplicated BibTeX has 74 entries.
+- Protocol content amended to v0.8; Q28–Q34 are proposed search families, not completed database searches.
