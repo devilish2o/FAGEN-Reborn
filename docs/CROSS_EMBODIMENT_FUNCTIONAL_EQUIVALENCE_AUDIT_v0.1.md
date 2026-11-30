@@ -54,3 +54,10 @@ Why this may still merit investigation:
 - Avatar Retargeting (2025) studies functional/social consequences of body-motion retargeting, not facial behaviours in full-duplex conversation.
 
 This is only an **intersection hypothesis**. A combination of existing components is not automatically a doctoral contribution. The systematic review must search for direct prior work on full-duplex facial behaviour retargeting, cross-avatar social signal recognition, semantic facial equivalence and style/identity preservation. If an equivalent system or evaluation already exists, this direction must be abandoned or reframed.
+
+
+## 3. STEER changes the novelty boundary
+
+STEER (arXiv:2607.23840) combines dyadic partner-aware speaking/listening facial motion, explicit gaze/head-rhythm/emotion controls, a causal flow-matching generator, and a learned FLAME-to-Universal-Gaussian-Head-Avatar bridge. It includes an interactive 25 fps deployment and public inference code/annotations. Its current demonstrated avatar bridge is a photorealistic Gaussian head prior, not arbitrary heterogeneous or stylized facial rigs.
+
+This closes the general claim that a full-duplex semantic facial controller plus an avatar-driving adapter is novel. The remaining hypothesis is only whether communicative function, timing and perceived identity can be preserved across genuinely heterogeneous rig families and stylized/photorealistic styles. This is still unproven.
