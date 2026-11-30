@@ -228,3 +228,13 @@ Direct competitors now include FacePlex, Moshi-Face, Avatar Forcing, EvolvingAva
 **Updated decision:** do not claim a general full-duplex autonomous avatar, semantic reaction router, speaking/listening facial generation, online adaptation or benchmark as novel. The only remaining hypothesis to investigate is cross-embodiment functional equivalence for full-duplex nonverbal behaviour across heterogeneous photorealistic/stylised rigs. This is not a proven gap.
 
 New document: docs/FULL_DUPLEX_AVATAR_PRIOR_ART_v0.1.md.
+
+
+## 2026-11-30 — Cross-temporal and interruption audit
+
+- Added CTEM (CHI 2026): a 21-day companion-agent study links long-term behavioural history, evolving state and moment-to-moment expression. This closes broad novelty claims for longitudinal history-to-expression continuity, although the implementation is messaging-based rather than a 3D facial rig.
+- Inspected van Welbergen's 2011 Elckerlyc dissertation: it specifies fine-grained interruption, live parameter changes, timing adjustments and graceful continuation under BML constraints. Generic interruption-aware realisation is established prior art.
+- Updated `docs/MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md` with the findings and a narrowly formulated failure case: semantic continuity when a communicative action must be revised or interrupted across heterogeneous facial embodiments.
+- The failure case is a hypothesis, not a demonstrated gap. No positive novelty claim is established.
+- Do not revise the central doctoral proposal yet. Next: inspect Echo's full paper and CTEM's full evaluation, compare Elckerlyc/Asap interruption semantics, and conduct logged scholarly database searches for communicative-function preservation after interruption and cross-embodiment semantic equivalence.
+- No code was built, no experiments were performed and no systematic database search is claimed.
