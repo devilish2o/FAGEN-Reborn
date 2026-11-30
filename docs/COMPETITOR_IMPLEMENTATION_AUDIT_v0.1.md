@@ -1,0 +1,99 @@
+# FAGEN Reborn — Competitor Implementation Audit v0.1
+
+**Date:** 30 November 2026  
+**Status:** Targeted source and primary-literature audit; not a systematic review.
+
+## Executive conclusion
+
+The broad autonomous multimodal planner, modality preference, alternative signal selection, abstract behaviour representation, cross-embodiment mapping, expressive motion template and automatic heterogeneous facial rigging ideas are all substantially represented in prior work.
+
+The most important finding is the combination of Bevacqua's 2009 thesis and public Greta source. The thesis describes a working listener system with a communicative-function lexicon, agent-specific modality/expressivity baselines, candidate combination selection, BML timing, conflict resolution, and Greta/AIBO output. Greta's public repository contains implementation classes attributable to Bevacqua and related selection machinery.
+
+Modern facial rigging is also not an open field for generic novelty claims: TopoRig and OmniFaceRig (2026) substantially advance FACS-conditioned rigging across heterogeneous topology.
+
+## Evidence ledger
+
+| Competitor | Primary source / code | What is established | What remains unverified |
+|---|---|---|---|
+| Bevacqua (2009) | [Doctoral thesis](https://paris8-omekas.s3.nl-ams.scw.cloud/original/b7bff0431aef136d75aa95904c42c3f65e2a170e.pdf); [Greta repository](https://github.com/isir/greta) | Backchannel lexicon; core/alternative signals; modality preferences; expressive baselines; candidate combination filtering; BML; FAP output; AIBO mapping described | Original AIBO mechanical adapter source; current build/reproduction of the historical application |
+| Greta | [BackchannelTrigger.java](https://github.com/isir/greta/blob/5737df1452e0be1c300f67aa512c0f685e91b3c9/core/ListenerIntentPlanner/src/greta/core/intentplanner/listener/BackchannelTrigger.java); [MultimodalSignalSelector.java](https://github.com/isir/greta/blob/5737df1452e0be1c300f67aa512c0f685e91b3c9/core/BehaviorPlanner/src/greta/core/behaviorplanner/MultimodalSignalSelector.java); [BehaviorSet.java](https://github.com/isir/greta/blob/5737df1452e0be1c300f67aa512c0f685e91b3c9/core/BehaviorPlanner/src/greta/core/behaviorplanner/lexicon/BehaviorSet.java); [DynamicLine.java](https://github.com/isir/greta/blob/5737df1452e0be1c300f67aa512c0f685e91b3c9/core/BehaviorPlanner/src/greta/core/behaviorplanner/baseline/DynamicLine.java) | Code implements rule-based triggers, modality-specific state, candidate signal combinations and resource/timing checks | Full modern Greta 2.0 runtime audit and controlled reproduction |
+| EVA (2014) | [Publisher article](https://doi.org/10.1080/08839514.2014.905819) | Hierarchical expressive motion templates, control-key composition, personality/communicative-function modulation, online interruption/override/recovery | Full implementation/source and exact facial-rig capability handling |
+| Kipp et al. (2010) | [Full paper](https://www.dfki.de/fileadmin/user_upload/import/5213_kipp_etal2010.pdf) | BML-to-executable realisation planning, lexicons, timing constraints, alternative physical realisations | Detailed implementation comparison |
+| AsapRealizer | [FaceBinding.java](https://github.com/ArticulatedSocialAgentsPlatform/AsapRealizer/blob/3fe04c64f4487ff5895c21031ad49c171f7ad8cd/Engines/AsapFaceEngine/src/asap/faceengine/facebinding/FaceBinding.java) | BML behaviours mapped through avatar-specific face bindings to face units; constraints and parameter mappings | Automated discovery of rig capabilities |
+| SmartBody | [bml_face.cpp](https://github.com/worldforge/smartbody/blob/2b0e1dd7e1e1a5c9d7546fd5be2e85f01ef56776/libs/smartbody/SmartBody-bml/src/bml/bml_face.cpp); [official site](https://smartbody.ict.usc.edu/about) | FACS/AU face request parsing and invalid-request rejection; project advertises retargeting and autorigging | Full source/build audit and semantic equivalence across rigs |
+| Zhu & Joslin (2024) | [Open-access paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC11653099/) | Semantic/anatomical facial motion retargeting across human-like and nonhuman faces | Conversational intent planning |
+| TopoRig (2026) | [Paper](https://arxiv.org/abs/2609.15746); [project](https://andrewjmfleet.github.io/TopoRig/); [code](https://github.com/TaatiTeam/TopoRig) | Topology-preserving FACS-conditioned deformation on unseen topologies, with public code and data | Conversational behaviour planning and human communicative-function interpretation |
+| OmniFaceRig (2026) | [Paper](https://arxiv.org/abs/2606.08043); [project](https://omnifacerig.github.io/); [code/data](https://github.com/facebookresearch/omnifacerig) | Automatic FACS rig construction across humans, humanoids and animals; public benchmark | Conversational behaviour planning and intent-preservation evaluation |
+
+## Critical Bevacqua details
+
+The thesis's behaviour-set representation contains:
+- a communicative-intention name;
+- candidate signals, potentially across modalities;
+- a mandatory core subset;
+- logical implications/constraints between signals.
+
+The example for refusal includes head shake, gaze, facial frown with alternatives such as lip tension, and a gesture. Alternative facial signals are not an invention of FAGEN Reborn. The planner enumerates combinations, filters those violating mandatory signals or logical constraints, and ranks the remainder according to agent modality preference.
+
+Agent baseline parameters include preference per modality and expressivity parameters for frequency, speed, spatial volume, energy, fluidity and repetitivity. The dynamic line combines this baseline with current intention/state.
+
+In the eNTERFACE application, the same BML head-nod/smile request was sent to Greta and AIBO. The planner translated it to MPEG-4 FAPs for Greta and mechanical actions for AIBO. The thesis calls the AIBO mapping ad hoc; smile was rendered as tail wagging, ear movement and lights.
+
+The thesis says the realiser synchronises modalities and resolves conflicts among signals using the same modality. Its Section 7.6 describes a conflict between a mimicked head nod and a response head shake; the reported implementation resolves this using the agent's mimicry-level threshold as a first approach. This limitation should be preserved in any comparison.
+
+## Implementation-level observations
+
+### Greta
+
+The public repository has:
+- configurable backchannel trigger rules;
+- a selector interface receiving intention, behaviour set, dynamic line and existing signals;
+- a multimodal selector that considers modality activation and available time where signals already occupy a modality;
+- behaviour sets storing signal combinations and logical constraints;
+- a dynamic line containing per-modality expressivity parameters.
+
+This verifies that substantial parts of the thesis's architecture are present in source code. It does not verify that the historical AIBO integration is in the public repository.
+
+### AsapRealizer
+
+The FaceBinding source explicitly states that different avatars have different face bindings because some support morphs and others FAPs. It checks behaviour type/namespace and constraints, creates the corresponding face unit and maps parameters. This is configured binding, not automatic capability discovery.
+
+### SmartBody
+
+The BML face parser accepts FACS requests, parses AU, weight and side, and rejects unsupported/invalid requests. This is a concrete control-level implementation, not proof of a generalized communicative-intent capability model.
+
+## Candidate thesis direction after this audit
+
+Do not make the thesis about:
+- inventing autonomous facial behaviour planning;
+- a general multimodal signal planner;
+- abstract behaviour-to-rig mapping;
+- personality-based expressive motion;
+- generic cross-embodiment behaviour;
+- automatic FACS rigging;
+- topology-agnostic facial deformation.
+
+The plausible remaining territory is at the intersection of modern conversational state and nonverbal animation, but it must be tested against Greta 2.0 and other current conversational agents. Candidate directions include:
+
+1. **Long-horizon coherence:** maintaining consistent yet context-sensitive nonverbal behaviour across extended interactions, not merely selecting a backchannel for the current event.
+2. **Interruption and recovery:** preserving or revising pending facial/head behaviour coherently when speech, turn-taking or task context changes.
+3. **Uncertainty-aware planning:** selecting, delaying or withholding nonverbal behaviour when dialogue interpretation is uncertain, and measuring the cost of false social signals.
+4. **Perceptual intent preservation:** separating planner success, rig execution and observer interpretation, with controlled cross-avatar evaluation.
+
+These are research hypotheses, not proven gaps. The next step is a focused comparison against Greta 2.0, Elckerlyc, EVA, SmartBody and recent generative conversational agents, followed by database-level systematic searches.
+
+## Reproducibility and resource notes
+
+- TopoRig publishes code and data. Check exact checkpoint/data sizes and dependencies before local installation.
+- OmniFaceRig's repository reports a 1,345-asset v1 release and a FAIR Noncommercial Research License. Do not assume unrestricted commercial or redistribution rights.
+- No code has been built or executed as part of this audit.
+- No human evaluation or original experiments have been performed.
+- No systematic database search has been completed.
+
+## References
+
+- Bevacqua, E. (2009). *Computational model of listener behavior for Embodied Conversational Agents*. Doctoral thesis. https://paris8-omekas.s3.nl-ams.scw.cloud/original/b7bff0431aef136d75aa95904c42c3f65e2a170e.pdf
+- Mlakar, I., Kačić, Z. & Rojc, M. (2014). “Describing and Animating Complex Communicative Verbal and Nonverbal Behavior Using Eva-Framework.” https://doi.org/10.1080/08839514.2014.905819
+- Zhu, C.-A. & Joslin, C. (2024). “A Facial Motion Retargeting Pipeline for Appearance Agnostic 3D Characters.” https://doi.org/10.1002/cav.70001
+- Fleet, A. et al. (2026). “TopoRig: Topology-Agnostic Facial Rigging via Multi-Source Supervision.” https://arxiv.org/abs/2609.15746
+- Wang, C. et al. (2026). “OmniFaceRig: Fully Automatic Inner-Mouth-Aware Face Rigging Across Diverse 3D Character Topologies.” https://doi.org/10.1145/3842582
