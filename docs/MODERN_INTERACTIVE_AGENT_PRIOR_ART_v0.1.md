@@ -1,0 +1,166 @@
+# FAGEN Reborn — Modern Interactive-Agent Prior Art Audit v0.1
+
+**Date:** 30 November 2026  
+**Status:** Targeted literature and public-project audit; exploratory, not a completed systematic review.
+
+## Executive finding
+
+The modern literature further weakens the broad FAGEN Reborn proposal. Recent systems already combine conversational semantics, multimodal perception, memory/state, LLM-based planning, real-time or streaming facial behaviour, turn-taking, feedback loops, personality adaptation and temporal coherence.
+
+The following directions are therefore not defensible as standalone novelty claims:
+- context-aware nonverbal behaviour generation;
+- LLM-guided conversational behaviour planning;
+- continuous feedback from interlocutor behaviour;
+- hierarchical or chunk-level semantic interpretation of speech;
+- multimodal facial behaviour synchronized with speech;
+- adaptive facial behaviour using user profiles or inferred readiness;
+- cognitive reasoning for context-sensitive head orientation;
+- persistent personality-consistent facial/nonverbal expression;
+- uncertainty conveyed through nonverbal cues.
+
+This does not prove that no doctoral contribution exists. It means the current integrated-framework concept is not a sufficient novelty statement. A specific unresolved failure mode, a new method, and a rigorous evaluation protocol must be identified before a proposal is revised.
+
+## 1. Closest modern competitors
+
+### 1.1 Greta 2.0 and Greta 2.1
+
+**Sources:** [Greta repository](https://github.com/isir/greta) · [Greta 2.0 paper](https://doi.org/10.1145/3717511.3747082) · [project documentation](https://greta-github.readthedocs.io/).
+
+The public repository README records the June 2025 Greta 2.0 release with:
+- SAIBA-based and frame-by-frame neural behaviour generation running in parallel;
+- ASR and LLM integration;
+- VAP-based turn management;
+- VAD-based backchannel generation;
+- MODIFF-8 facial expression generation.
+
+The current repository describes Greta 2.1 as combining Sam VAP turn-taking/backchannel behaviours with MODIFF VQ-VAE continuous, context-dependent facial dynamics, integrated through OpenFace features.
+
+**Implication:** a hybrid symbolic/neural architecture for conversational facial behaviour, real-time turn-taking and continuous facial dynamics is already implemented in a public research platform. FAGEN Reborn cannot claim that combination as new.
+
+### 1.2 Social Agent (SIGGRAPH Asia 2025)
+
+**Paper:** Zhang et al., “Social Agent: Mastering Dyadic Nonverbal Behavior Generation via Conversational LLM Agents.” DOI: https://doi.org/10.1145/3757377.3763879. [arXiv](https://arxiv.org/abs/2510.04637) · [project page](https://pku-mocca.github.io/Social-Agent-Page/).
+
+The system uses an LLM-driven Director to reason about conversational phases and social intentions, controls an autoregressive diffusion generator for two-person motion, and periodically observes interlocutor movement to infer intentions and update behaviour in a continuous feedback loop. Its project page describes a Scene Designer and a Dynamic Controller that interpret the current state and choose interactive behaviours.
+
+**Implication:** context-aware LLM planning plus low-level motion synthesis and feedback-driven adaptation are already directly represented. The paper focuses on dyadic full-body interaction, but its architecture is a close competitor to a broad autonomous social-agent proposal.
+
+### 1.3 MindFlow (2026)
+
+**Paper:** Chen et al., “MindFlow: Harmonizing Cognitive Semantics and Acoustic Dynamics for Facial Animation Generation in Dyadic Conversations.” [arXiv](https://arxiv.org/abs/2606.27779) · [project page](https://hejia.ch/MindFlow/). ECCV 2026.
+
+MindFlow uses:
+- a semantic Ventral pathway to derive context-aware evolving state from raw audio chunks;
+- a streaming Chain-of-State that aggregates historical chunks and states for temporal consistency;
+- a Dorsal pathway for high-frequency audio-conditioned facial motion;
+- adaptive acoustic selection based on whether the avatar is speaking or listening.
+
+The authors explicitly target the limitations of sentence-level semantic-to-action mapping and loss of prosodic information.
+
+**Implication:** context-sensitive facial behaviour with temporal state, chunk-level semantic interpretation and high-frequency audio synchronisation is already being addressed. These are not safe novelty claims.
+
+### 1.4 SCORE — cognitive reasoning for head rotation (SIGGRAPH Asia 2025)
+
+**Paper:** Hwang et al., “How Does a Virtual Agent Decide Where to Look? Symbolic Cognitive Reasoning for Embodied Head Rotation.” DOI: https://doi.org/10.1145/3757377.3763849. [arXiv](https://arxiv.org/abs/2508.08930).
+
+SCORE derives five motivational drivers from a VR study (N=20), uses VLM/LLM reasoning to plan time-stamped head orientations, stores relevant scene/action context in a bounded Foundational Memory Module, and validates planned actions with a lightweight online model before execution.
+
+**Implication:** context-aware head behaviour, explicit cognitive drivers, an offline deliberative planner, persistent short-horizon state and online validation already exist in a recent system.
+
+### 1.5 GenECA (Interspeech 2025)
+
+**Paper:** Patapati, Tatineni & Srinivasan, “GenECA: A General-Purpose Framework for Real-Time Adaptive Multimodal Embodied Conversational Agents.” [ISCA paper](https://www.isca-archive.org/interspeech_2025/patapati25_interspeech.pdf).
+
+GenECA combines audio/video perception of facial expressions, vocal tone, gaze and posture with dialogue history and LLM dialogue management, then synchronizes speech with gestures and backchannel facial animation in real time.
+
+**Implication:** the general multimodal, context-aware, real-time ECA framework concept is already explicitly claimed and demonstrated.
+
+### 1.6 Echo (SIGGRAPH Asia 2025)
+
+**Paper:** Xue et al., “Echo: Enhancing Conversational Behavior Generation via Hierarchical Semantic Comprehension with Large Language Models.” DOI: https://doi.org/10.1145/3757377.3763998.
+
+Bibliographic and venue records confirm the work. The full paper and implementation have not yet been inspected, so its exact architecture and evaluation remain open.
+
+**Implication:** it is a mandatory close competitor for any proposal based on hierarchical LLM semantic comprehension for conversational behaviour. Do not make a detailed comparison until the paper is inspected.
+
+### 1.7 Virtual Agent for Real-Time Motivational Interviewing
+
+The 2026 report describes a system using Greta 2.0, MODIFF facial behaviour generation adapted to user facial expressions and readiness to change, an LLM dialogue model, a motivational-interviewing dialogue manager with reinforcement learning, and adaptation to different user profiles. The platform is described as open source.
+
+**Implication:** even user-profile-aware dialogue and adaptive facial behaviour in a specific application domain have close contemporary implementations.
+
+## 2. Personality and identity consistency are not open by default
+
+Relevant prior art includes:
+- Sonlu, Güdükbay & Durupinar (2021), “A Conversational Agent Framework with Multi-modal Personality Expression,” DOI: https://doi.org/10.1145/3439795. It provides a multimodal personality framework using verbal and nonverbal behaviours.
+- “A Joint Personality-Emotion Framework for Personality-Consistent Conversational Agents” (IVA 2025), DOI: https://doi.org/10.1145/3717511.3747070. It explicitly models personality-emotion interaction over time to preserve coherent personality expression.
+- “Expressing Personality Through Non-verbal Behaviour in Real-Time Interaction” (2021), DOI: https://doi.org/10.3389/fpsyg.2021.660895. It presents a real-time model for personality through gaze, posture, gesture and facial behaviour.
+- “Designing Embodied Interactive Software Agents” (doctoral thesis, 2009) describes moderate global coherence across episodes and interactions, with persistent persona elements in conversation, gesture, facial expression and body language.
+- A 2026 master’s thesis, “One soul, many forms,” experimentally studies identity continuity across multiple VR interactions and reports effects on rapport, emotional connectedness and credibility.
+
+**Implication:** persistent behavioural identity, personality-conditioned expression and continuity across episodes have substantial prior art. A proposal must identify a narrower unsolved problem than “consistent avatar personality.”
+
+## 3. Uncertainty signalling is also established
+
+Prior work includes:
+- Oh & Stone (2007), “Understanding RUTH: Creating Believable Behaviors for a Virtual Human under Uncertainty,” which models and evaluates nonverbal cues communicating uncertainty.
+- Schmidt et al. (UIST 2024), “Natural Expression of a Machine Learning Model's Uncertainty Through Verbal and Non-Verbal Behaviors,” DOI: https://doi.org/10.1145/3654777.3676454. It collects, transfers, annotates and learns nonverbal uncertainty cues for virtual agents.
+- Research on situated assistants has used gaze, facial expression and posture to communicate uncertainty and coordinate repair.
+
+**Implication:** uncertainty-aware expression or simply making an avatar show uncertainty is not novel. A specific calibration, safety, robustness or cross-context problem would need to be established.
+
+## 4. Revised status of candidate research directions
+
+| Candidate | Prior-art status after this audit | Decision |
+|---|---|---|
+| General autonomous digital-human framework | Bevacqua, Greta, GenECA, Social Agent and others | Reject as a novelty claim |
+| LLM-guided context-aware behaviour planning | Social Agent, SCORE, GenECA, Greta 2.x | Reject as a novelty claim |
+| Streaming semantic facial behaviour | MindFlow, Greta MODIFF, other speech-driven work | Reject as a novelty claim |
+| Temporal coherence and interruption | Elckerlyc, EVA, MindFlow, Greta incremental systems | Reject as a standalone claim |
+| Persistent behavioural identity/personality | Bevacqua, EVA, RealAct, Sonlu et al., 2025 joint personality-emotion work | Reject as a standalone claim |
+| Uncertainty expressed through nonverbal behaviour | RUTH, UIST 2024, other ECA work | Reject as a standalone claim |
+| Cross-avatar FACS rigging/retargeting | Zhu & Joslin, TopoRig, OmniFaceRig, NFS and others | Reject as a standalone claim |
+| Evaluation of failure under uncertainty, user variation and changing embodiments | Relevant ingredients exist, but exact research gap not established | Investigate only after systematic review |
+| Longitudinal identity continuity of nonverbal behaviour across sessions and avatar transformations | Identity continuity and personality prior art exist; specific nonverbal behavioural continuity remains to be compared | Possible narrow hypothesis, not a gap claim |
+
+## 5. Research decision
+
+**Do not update the central doctoral proposal yet.** The current working title and broad architecture are useful as a project vision, but the combined feature list is not a defensible doctoral contribution.
+
+The next step should be a problem-first pivot:
+1. Define a specific failure or scientific question in conversational digital-human behaviour.
+2. Identify at least three strongest baselines that already address adjacent parts.
+3. Establish a measurable outcome not already covered by their evaluations.
+4. Confirm an available dataset or a feasible ethics-approved study.
+5. Only then define a method and thesis contribution.
+
+A possible direction to investigate—not claim as novel—is the **longitudinal evaluation of nonverbal behavioural identity continuity when an agent's appearance or embodiment changes**, separating:
+- identity continuity in the dialogue and interaction policy;
+- continuity of observable facial/head behaviour;
+- adaptation to immediate conversational context;
+- human perception of identity, rapport and behavioural consistency.
+
+This direction is only worth pursuing if a systematic review shows that prior identity-continuity studies do not already evaluate the nonverbal behaviour layer in this specific cross-embodiment setting. The 2026 master’s thesis and earlier global-coherence work are important counterexamples to broad claims.
+
+## 6. Audit limitations
+
+- This is targeted web discovery and selected primary-text review, not a systematic search of ACM DL, IEEE Xplore, Scopus or Web of Science.
+- Echo's full paper has not yet been inspected.
+- Greta 2.1 has been checked through current public repository documentation, not built or benchmarked.
+- MindFlow and Social Agent have been inspected at arXiv full-text level; their code has not been built or benchmarked.
+- The Motivational Interviewing implementation's full paper/code audit is outstanding.
+- No experiments or human-subject studies have been conducted.
+- No final novelty conclusion can be made from these searches alone.
+
+## References
+
+- Saga, T. et al. (2025). “Greta 2.0: Social Interactive Agent system, optimized for neural network integration.” https://doi.org/10.1145/3717511.3747082
+- Zhang, Z. et al. (2025). “Social Agent: Mastering Dyadic Nonverbal Behavior Generation via Conversational LLM Agents.” https://doi.org/10.1145/3757377.3763879
+- Chen, H. et al. (2026). “MindFlow: Harmonizing Cognitive Semantics and Acoustic Dynamics for Facial Animation Generation in Dyadic Conversations.” https://arxiv.org/abs/2606.27779
+- Hwang, J. et al. (2025). “How Does a Virtual Agent Decide Where to Look? Symbolic Cognitive Reasoning for Embodied Head Rotation.” https://doi.org/10.1145/3757377.3763849
+- Patapati, S. et al. (2025). “GenECA: A General-Purpose Framework for Real-Time Adaptive Multimodal Embodied Conversational Agents.” https://www.isca-archive.org/interspeech_2025/patapati25_interspeech.pdf
+- Xue, H. et al. (2025). “Echo: Enhancing Conversational Behavior Generation via Hierarchical Semantic Comprehension with Large Language Models.” https://doi.org/10.1145/3757377.3763998
+- Sonlu, S. et al. (2021). “A Conversational Agent Framework with Multi-modal Personality Expression.” https://doi.org/10.1145/3439795
+- “A Joint Personality-Emotion Framework for Personality-Consistent Conversational Agents” (2025). https://doi.org/10.1145/3717511.3747070
+- Schmidt, S. et al. (2024). “Natural Expression of a Machine Learning Model's Uncertainty Through Verbal and Non-Verbal Behaviors.” https://doi.org/10.1145/3654777.3676454
+- Oh, I. & Stone, M. (2007). “Understanding RUTH: Creating Believable Behaviors for a Virtual Human under Uncertainty.” https://people.cs.rutgers.edu/~mdstone/pubs/hcii07.pdf
