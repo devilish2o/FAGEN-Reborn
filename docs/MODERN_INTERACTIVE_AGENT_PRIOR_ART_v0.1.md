@@ -209,3 +209,69 @@ The repository README states that the master branch is GPL-3.0 and the master-lg
 A further audit identifies FacePlex, Moshi-Face, Avatar Forcing, EvolvingAvatar, AV-Flow and BASE as direct full-duplex avatar competitors. VideoFDB, Seamless Interaction and TurnBench provide complementary evaluation datasets/benchmarks. The detailed comparison and resource/licensing assessment are in [Full-Duplex Avatar Prior-Art Audit](FULL_DUPLEX_AVATAR_PRIOR_ART_v0.1.md).
 
 The remaining hypothesis is not a generic autonomous avatar framework. It is cross-embodiment functional equivalence for full-duplex nonverbal behaviour across heterogeneous photorealistic/stylised rigs. This remains unproven and must be systematically searched before proposal revision.
+
+
+## 8. Additional cross-temporal and continuous-interaction evidence — 30 November 2026
+
+### 8.1 Cross-Temporal Emotion Modeling (CHI 2026)
+
+**Citation:** Zheng et al. (2026), “Toward Natural and Companionable Virtual Agents via Cross-Temporal Emotional Modeling.” CHI 2026. DOI: https://doi.org/10.1145/3772318.3790917. [Microsoft Research publication page](https://www.microsoft.com/en-us/research/publication/toward-natural-and-companionable-virtual-agents-via-cross-temporal-emotional-modeling/).
+
+The paper argues that long-term conversational agents often lack continuity because past interactions do not meaningfully update their emotional state and that state does not shape subsequent behaviour. Its Cross-Temporal Emotion Modeling (CTEM) framework links long-term behavioural history to moment-to-moment expression: past experiences update an evolving state, the state conditions immediate interactions, and user feedback revises both memory and state. It instantiates the method in Auri and reports a 21-day in-the-wild study with improved perceived naturalness, coherence and emotional harmony.
+
+**Scope distinction:** the reported Auri implementation is an instant-messaging companion, not evidence of a 3D facial-animation controller or cross-rig avatar system. It nevertheless closes the broad claim that linking longitudinal interaction history to current expressive/emotional behaviour is itself novel.
+
+### 8.2 Elckerlyc: interruption and live-plan modification are established
+
+**Primary source:** van Welbergen, H. (2011), *Behavior Generation for Interpersonal Coordination with Virtual Humans: On Specifying, Scheduling and Realizing Multimodal Virtual Human Behavior*, University of Twente doctoral dissertation. [Full dissertation](https://ris.utwente.nl/ws/files/6035043/thesis_H_van_Welbergen.pdf).
+
+The dissertation's continuous-interaction requirements specify rapid, fine-grained interruption, changing parameter values during execution, activating pre-planned behaviours, interrupting running/scheduled behaviours, and adjusting timing without violating existing BML constraints. It also describes graceful continuation after interruption, including return-to-rest behaviour.
+
+**Implication:** interruption-aware and temporally constrained realisation cannot be claimed as new. A possible contribution would have to address a different scientific problem—such as preserving the communicative meaning and perceived identity of the revised behaviour after an interruption—not merely support interruption itself.
+
+### 8.3 Social Agent: explicit director and feedback loop
+
+The SIGGRAPH Asia 2025 project description identifies two LLM-agent roles:
+- a Scene Designer that establishes initial proxemic conditions before the conversation;
+- a Dynamic Controller activated each round to interpret current state and interlocutor intentions and determine interactive behaviour.
+
+The project describes LLM-derived interaction constraints feeding a dyadic motion generator, with a feedback-oriented process for context-aware behaviour. Its target is full-body dyadic motion, not a heterogeneous facial-rig interoperability system.
+
+**Implication:** an LLM director that reasons over conversational context and controls low-level nonverbal generation is established prior art. The remaining distinction cannot be a simple two-level planner/generator architecture.
+
+## 9. Updated candidate research decision
+
+The candidate directions now have the following status:
+
+| Candidate claim | Evidence now directly challenging it | Decision |
+|---|---|---|
+| Persistent interaction history shapes current expression | Bevacqua (2009), Greta 2.1, CTEM (CHI 2026) | Not novel alone |
+| Behaviour remains coherent over long periods | CTEM 21-day study; MindFlow historical state; prior global-coherence work | Not novel alone |
+| Ongoing behaviour can be interrupted and revised | Elckerlyc, AsapRealizer, EVA | Not novel alone |
+| LLM reasoning selects context-aware social motion | Social Agent, SCORE, Echo, GenECA | Not novel alone |
+| Real-time multimodal facial adaptation | Greta 2.1 MODIFF, GenECA, MindFlow and full-duplex systems | Not novel alone |
+| Cross-avatar semantic facial transfer | Existing retargeting, rig calibration and automatic FACS rigging systems | Not novel alone |
+
+**No positive novelty claim is established by this audit.** The most defensible next action is not to combine all these features into a larger architecture. It is to identify a concrete failure case where existing systems demonstrably fail, then test whether a new method can solve it.
+
+One candidate failure case worth investigating is **semantic continuity under interruption across heterogeneous facial embodiments**:
+- an agent has committed to a communicative action with a specific function;
+- new user input, turn-taking evidence or updated interpretation arrives while that action is pending or executing;
+- the action must be revised, interrupted or replaced;
+- the avatar's rig may lack the original control or have different expressive limits;
+- the revised motion must remain temporally feasible and be interpreted by observers as the intended communicative function, without breaking the agent's established behavioural identity.
+
+This is a problem formulation for testing, not a claim that prior art has failed to solve it. It combines known components, so the thesis would need a genuinely new formal model, algorithm or experimentally demonstrated insight—not merely an integration.
+
+## 10. Next mandatory work before proposal revision
+
+1. Inspect Echo's full paper and compare its semantic hierarchy and history representation against MindFlow and Greta 2.1.
+2. Inspect the complete CTEM paper and its evaluation measures; determine whether it models observable nonverbal actions or primarily conversational/emotional state.
+3. Compare Elckerlyc/Asap interruption semantics against the proposed interruption failure case.
+4. Search scholarly databases for interruption-aware facial animation, communicative-function preservation after interruption, and cross-embodiment semantic equivalence.
+5. Build a small failure-case taxonomy and map each case to the strongest baseline and an evaluation measure.
+6. Do not revise the central doctoral proposal or announce a research gap until this evidence matrix is complete.
+
+### Evidence limitations
+
+This update is targeted primary-source/project-page discovery. It is not a Scopus, Web of Science, ACM DL or IEEE Xplore systematic search. The CTEM paper was assessed from its official research page and DOI metadata; its complete experimental protocol and supplementary materials have not yet been audited. The Elckerlyc dissertation was inspected at full-text level for continuous-interaction requirements. No code was built or executed and no experiments were performed.
