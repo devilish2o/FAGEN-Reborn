@@ -282,3 +282,80 @@ This update is targeted primary-source/project-page discovery. It is not a Scopu
 ROSE (arXiv:2611.20950) learns an identity-independent shared facial-motion latent space across human, digital-human and robot observations, maps text/audio to motion and converts it to constrained robot actuation. Pose-Based Facial Animation Retargeting (2026) transfers FACS-pose weights from source rigs to target rigs with minimal target data. Blanco i Ribera et al. (2017) already preserve semantic facial-expression meaning when retargeting from real actors to stylised characters. Nyatsanga et al. (2025) empirically study how body/avatar retargeting affects functional and social communication.
 
 The possible remaining question is now narrowly about full-duplex conversational facial function, timing and perceived identity across heterogeneous photorealistic/stylised rigs. It is an unproven intersection hypothesis, not a novelty claim.
+
+
+## 11. Direct interruption and facial-reaction prior art — 30 November 2026
+
+This search materially weakens the proposed “semantic continuity under interruption” hypothesis.
+
+### 11.1 Cafaro, Ravenet & Pelachaud — nonverbal reactions to conversational interruptions
+
+**Citation:** Cafaro, A., Ravenet, B. & Pelachaud, C. (2019). “Exploiting evolutionary algorithms to model nonverbal reactions to conversational interruptions in user-agent interactions.” *IEEE Transactions on Affective Computing*. [Full paper PDF](https://www.angelocafaro.info/files/papers/journals/TAFFC19_Cafaro_etal_EvolutionaryAlgorithmsInterruptions.pdf).
+
+The full paper was inspected. It directly studies how an ECA should react nonverbally when a user interrupts it, including:
+- a taxonomy distinguishing cooperative and disruptive interruptions;
+- detection and annotation of user interruptions, with a distinction between backchannels and attempts to take the floor;
+- a model of multimodal nonverbal reactions expressing interpersonal friendliness or hostility;
+- a 16-gene representation of reactions including facial, eye, head and upper-body behaviours;
+- facial controls including smile and eyebrow raising, each with intensity and duration;
+- FML/BML descriptions rendered by the VIB/Greta platform;
+- an interactive evolutionary user study in which participants selected and rated interruption reactions.
+
+The study recruited 180 participants; 60 completed the process and selected a final solution. The resulting data included 60 usable genomes (26 friendly and 34 hostile). Example friendly reactions included longer smiles and raised eyebrows; hostile reactions included shorter, lower-intensity smiles and shorter gesture retraction.
+
+**Important limitations of the demonstrated study:** it focused on a constrained “halt” reaction and the friendly/hostile dimension; the authors identify additional interruption types and dominance/submission as future work. It did not demonstrate cross-rig facial realisation or general semantic-equivalence preservation across different avatar embodiments.
+
+**Implication:** facial and multimodal nonverbal reaction planning for conversational interruptions is established prior art. A claim about an agent preserving social meaning while reacting facially to interruptions is not new in general.
+
+### 11.2 Kim et al. — gesture-phase interruption recovery in conversational agents
+
+**Citation:** Kim, S., Chang, M., Kim, Y. & Lee, J. (2024). “Body Gesture Generation for Multimodal Conversational Agents.” SIGGRAPH Asia 2024 Conference Papers, Article 88, 1–11. DOI: https://doi.org/10.1145/3680528.3687648. [Publisher full text](https://doi.org/10.1145/3680528.3687648).
+
+The publisher full text was available through search indexing and was inspected. The system combines:
+- an LLM that emits conditional and triggering directives;
+- audio- and beat-conditioned co-speech gesture generation;
+- gesture phases (rest, stroke, hold and retraction);
+- motion matching and inertialization;
+- retraction-phase transitions to release a gesture smoothly after sudden user interruption;
+- restoration of the prior conditional state after the triggered gesture finishes.
+
+The authors manually annotate gesture phases. Their ablation compares phase-aware transition strategies with vanilla motion matching and a version without phase-based transitions. The reported implementation is focused on body gestures, not facial action-unit generation or cross-rig facial semantics.
+
+**Implication:** LLM directives, context-aware conversational body gesture generation, phase-aware interruption recovery and preserving the communicative stroke/hold portion of a gesture are established. The remaining distinction cannot be generic phase-aware interruption handling.
+
+### 11.3 Reidsma et al. — continuous interaction while the agent is speaking
+
+**Citation:** Reidsma, D. et al. (2011). “Continuous interaction with a virtual human.” *Journal on Multimodal User Interfaces*, 4, 97–118. DOI: https://doi.org/10.1007/s12193-011-0060-x. [Publisher full text](https://link.springer.com/article/10.1007/s12193-011-0060-x).
+
+The paper describes a virtual human that attends to its interaction partner while speaking and modifies its communicative behaviour on the fly based on observed partner behaviour. It reports scheduling and interrupting multimodal behaviour, automatic classification of listener responses, generation of response-eliciting behaviour, and strategies for reacting to listener responses, with two user studies.
+
+**Implication:** continuous adaptation while speaking, listener-response recognition and interruption-aware multimodal scheduling are established well before current LLM agents.
+
+### 11.4 Crook et al. — social-dialogue barge-in
+
+**Citation:** Crook, N. et al. (2010). “Handling User Interruptions in an Embodied Conversational Agent.” AAMAS 2010. [Full paper PDF](https://www.csc.kth.se/~jboye/publications/aamas2010_interruptions.pdf).
+
+The paper describes barge-in detection and management in a social conversational agent that produces long, affectively motivated utterances. It combines acoustic analysis, turn-taking, dialogue acts, sentiment analysis and emotional appraisal to decide how to respond when a user interrupts.
+
+**Implication:** affect-aware interruption management in social ECAs is established prior art; it is not a new contribution to add barge-in detection to a conversational avatar.
+
+## 12. Revised candidate decision after interruption literature
+
+| Candidate | Direct prior art | Remaining unverified distinction |
+|---|---|---|
+| Facial reaction to interruption | Cafaro et al. (2019), Bevacqua (2009), Reidsma et al. (2011) | Cross-rig functional preservation for a facial action whose original control is unavailable |
+| Gesture phase-aware recovery | Kim et al. (2024), Elckerlyc, AsapRealizer | Facial-specific semantic continuity across heterogeneous rigs, if not already covered elsewhere |
+| LLM-driven interruption response | Kim et al. (2024), Social Agent, Greta, GenECA | A measurable failure not already addressed by their semantic planning |
+| Continuous adaptation while speaking | Reidsma et al. (2011), Greta 2.x and full-duplex systems | Specific, validated cross-embodiment behaviour continuity under concurrent speaking/listening |
+| Friendly/hostile or social-attitude signalling after interruption | Cafaro et al. (2019) | More general communicative-function semantics, but the novelty and feasibility must be established |
+
+The intersection of facial-specific communicative-function preservation, real-time interruption, and heterogeneous facial rigs remains a possible research question. This search does **not** establish that it is a gap. Cafaro et al. already evaluate facial reactions to interruption, while earlier systems already support alternative facial controls and cross-embodiment mapping. A complete search must establish whether those strands have already been combined.
+
+**Updated position:** the proposed interruption-based pivot is not ready for a doctoral proposal. Do not frame it as novel. Continue with systematic searches and direct implementation comparison, and be prepared to reject it if the intersection is already covered or too narrow for a PhD.
+
+## References added
+
+- Cafaro, A., Ravenet, B. & Pelachaud, C. (2019). “Exploiting evolutionary algorithms to model nonverbal reactions to conversational interruptions in user-agent interactions.” *IEEE Transactions on Affective Computing*. https://www.angelocafaro.info/files/papers/journals/TAFFC19_Cafaro_etal_EvolutionaryAlgorithmsInterruptions.pdf
+- Kim, S., Chang, M., Kim, Y. & Lee, J. (2024). “Body Gesture Generation for Multimodal Conversational Agents.” SIGGRAPH Asia 2024. https://doi.org/10.1145/3680528.3687648
+- Reidsma, D. et al. (2011). “Continuous interaction with a virtual human.” https://doi.org/10.1007/s12193-011-0060-x
+- Crook, N. et al. (2010). “Handling User Interruptions in an Embodied Conversational Agent.” AAMAS 2010. https://www.csc.kth.se/~jboye/publications/aamas2010_interruptions.pdf
