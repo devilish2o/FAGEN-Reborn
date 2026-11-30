@@ -269,3 +269,20 @@ FAGEN Reborn should focus on **autonomous, context-aware and temporally coherent
 The candidate contribution is an integrated, inspectable and reproducibly evaluated architecture—not the invention of facial animation, MPEG-4 FAPs, PCA, speech-driven animation or facial retargeting.
 
 The research gap remains provisional until a systematic literature review and direct comparison with the closest integrated systems have been completed.
+
+
+## 16. Major prior-art update — 30 November 2026
+
+A second-stage search identified direct contemporary systems that overlap with most of the proposed integrated architecture:
+- Greta 2.0/2.1 combines SAIBA and neural generation, ASR, LLM, turn management, backchannels and MODIFF facial behaviour.
+- Social Agent combines LLM-directed social reasoning, dyadic motion synthesis and a feedback loop that infers interlocutor intentions.
+- MindFlow combines chunk-level semantic state, historical audio context and streaming facial animation.
+- SCORE combines symbolic cognitive drivers, VLM/LLM head planning, bounded memory and online validation.
+- GenECA combines multimodal perception, dialogue history, LLM dialogue management and real-time facial/gesture behaviour.
+- Personality consistency and nonverbal uncertainty communication have direct prior art.
+
+**Updated conclusion:** the proposed combination of context-aware planning, persistent behavioural state, temporal coherence, multimodal inputs and cross-avatar output is not a defensible novelty claim by itself. The central doctoral proposal is intentionally left unchanged until a specific unsolved problem is established.
+
+A possible narrow direction is longitudinal nonverbal behavioural identity continuity across avatar appearance/embodiment changes. This is not yet a demonstrated gap: earlier work on global coherence across episodes and recent identity-continuity studies are important counterexamples. The next phase must inspect these works and conduct systematic database searches before any proposal revision.
+
+See [Modern Interactive-Agent Prior-Art Audit](MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md).
