@@ -147,3 +147,12 @@ Therefore, generic cross-embodiment facial representations, FACS-based retargeti
 INFP (CVPR 2025) already generates a conversational head avatar from dual-track dyadic audio, switching dynamically between speaking and listening without explicit manual role switching. It introduces DyConv and reports over 40 FPS on a Tesla A10. This predates the 2026 full-duplex systems and must be treated as a direct baseline.
 
 EvolvingAvatar's test-time learning is conversation-local adaptation on recorded audiovisual data. The paper does not demonstrate a live user study in which participants respond to generated avatar motion; live interaction is identified as future work. This distinction prevents overstating its current autonomy.
+
+
+## 19. DIM, DiTaiListener, STEER and MagicPose
+
+DIM (ECCV 2024) jointly models speaker/listener motion and generates 3D listener facial motion from dyadic context. DiTaiListener (ICCV 2025) generates high-fidelity listener response videos from speaker audio and facial motion, with causal temporal conditioning and long-form transition refinement. MagicPose (ICML 2024) retargets human poses/facial expressions while preserving identity.
+
+**STEER (2026) is the closest direct competitor:** it combines partner-aware speaking/listening motion, explicit semantic controls for gaze/head rhythm/emotion, causal generation, a 61-D FLAME state and a learned bridge into a Universal Gaussian Head-Avatar Prior. It reports a 25 fps live deployment and releases inference code/annotations. Its current bridge targets a photorealistic Gaussian head prior; arbitrary heterogeneous/stylized rig interoperability is not demonstrated in the inspected materials.
+
+This closes the general claim that full-duplex semantic facial control plus an avatar adapter is novel. Any remaining thesis contribution must specifically test cross-rig generalization and perceptual function/identity preservation beyond STEER's demonstrated embodiment.
