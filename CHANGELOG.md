@@ -89,3 +89,12 @@ Added SEED-0036 after retrieving and inspecting the full doctoral thesis. The th
 - Published docs/COMPETITOR_IMPLEMENTATION_AUDIT_v0.1.md and expanded the capability-constrained prior-art assessment.
 - Revised the candidate research direction: automatic rigging is not a defensible standalone novelty claim; remaining candidates around long-horizon coherence, interruption/recovery and uncertainty-aware nonverbal planning remain unproven.
 - No source projects were built or executed; no experiments, human evaluations or systematic database searches are claimed.
+
+
+## 2026-11-30 — Modern interactive-agent prior-art audit
+- Added direct competitors: Greta 2.0/2.1, Social Agent (SIGGRAPH Asia 2025), MindFlow (2026), SCORE (SIGGRAPH Asia 2025), GenECA (Interspeech 2025) and Echo (SIGGRAPH Asia 2025).
+- Added prior art on personality-consistent conversational agents and nonverbal uncertainty signalling.
+- Concluded that the broad integrated framework feature set is not currently a defensible novelty claim.
+- Recorded a possible but unproven longitudinal nonverbal identity-continuity research hypothesis.
+- Added docs/MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md.
+- Kept the doctoral proposal unchanged pending a problem-first pivot and systematic database searches.
