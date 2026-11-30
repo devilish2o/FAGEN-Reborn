@@ -61,3 +61,8 @@ This is only an **intersection hypothesis**. A combination of existing component
 STEER (arXiv:2607.23840) combines dyadic partner-aware speaking/listening facial motion, explicit gaze/head-rhythm/emotion controls, a causal flow-matching generator, and a learned FLAME-to-Universal-Gaussian-Head-Avatar bridge. It includes an interactive 25 fps deployment and public inference code/annotations. Its current demonstrated avatar bridge is a photorealistic Gaussian head prior, not arbitrary heterogeneous or stylized facial rigs.
 
 This closes the general claim that a full-duplex semantic facial controller plus an avatar-driving adapter is novel. The remaining hypothesis is only whether communicative function, timing and perceived identity can be preserved across genuinely heterogeneous rig families and stylized/photorealistic styles. This is still unproven.
+
+
+## STEER and the narrowed boundary
+
+STEER (arXiv:2607.23840) combines dyadic partner-aware speaking/listening facial motion, explicit gaze/head-rhythm/emotion controls, causal generation and a learned FLAME-to-Universal-Gaussian-Head-Avatar bridge. It has an interactive 25 fps deployment and public inference code/annotations. Its demonstrated bridge is a photorealistic Gaussian head prior, not arbitrary heterogeneous or stylized facial rigs. This closes the general claim that a full-duplex semantic facial controller plus an avatar adapter is novel. The remaining hypothesis is only cross-rig/stylized generalization with perceptual preservation of communicative function, timing and identity; it remains unproven.
