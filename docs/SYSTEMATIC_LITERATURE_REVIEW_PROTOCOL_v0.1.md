@@ -456,3 +456,31 @@ Record:
 - whether the system evaluates transition continuity, latency and recovery from interrupted actions.
 
 **Status:** Q28–Q31 are proposed search families only. No formal scholarly database search has yet been executed. TopoRig has been added as SEED-0074; Choi et al. and Blanco i Ribera et al. were already represented in the seed register.
+
+
+## Protocol amendment v0.8 — cross-modal fallback and constrained expression recognition
+
+**Amendment date:** 30 November 2026  
+**Reason:** Schwarz et al. (2026) demonstrate automated blendshape-to-actuator transfer, simulation-in-the-loop constraint handling and human emotion-recognition evaluation on a robot and avatar. Axelsson et al. (2022) explicitly describe replacing facial feedback with a non-facial signal when the face modality is occupied by a higher-priority behaviour; Bevacqua (2009) implements related multimodal signal selection. The remaining candidate must therefore be framed more precisely than generic fallback.
+
+### Q32–Q34 — function-aware multimodal alternatives
+
+- **Q32 — Function-to-signal alternatives under modality conflict:** ("communicative function" OR backchannel OR feedback OR "social signal") AND (alternative OR substitution OR "signal selection" OR "modality preference") AND (conflict OR occupied OR unavailable OR priority) AND (face OR gaze OR gesture OR vocal).
+- **Q33 — Function preservation across alternative signals:** ("communicative function" OR "listener feedback" OR "social signal") AND (facial OR gaze OR gesture OR vocal OR multimodal) AND (recognition OR perception OR appropriateness OR "human evaluation").
+- **Q34 — Capability-aware online multimodal arbitration:** (multimodal OR "embodied conversational agent" OR "social robot") AND (capability OR constraint OR actuator OR embodiment) AND (arbitration OR planner OR selection OR fallback OR substitution) AND (online OR incremental OR real-time).
+
+### Critical comparator requirement
+
+The review must compare any proposed method against Bevacqua (2009) and the Axelsson et al. (2022) review at the level of:
+- whether a communicative function is selected before the concrete signal;
+- whether candidate signals are enumerated for the same function;
+- how mandatory and optional signals are filtered;
+- whether modality preferences, current modality occupancy and conflicts are modelled;
+- whether an alternative signal is selected when face cues are unavailable;
+- whether function preservation is empirically evaluated with human observers;
+- whether the process is incremental and revisable during ongoing interaction;
+- whether constraints are generic modality constraints or facial-rig-specific control feasibility and temporal constraints.
+
+A contribution cannot be claimed merely because an existing system's mapping is hand-authored. It must demonstrate a measurable improvement over its actual signal-selection and conflict-resolution behaviour.
+
+**Status:** Q32–Q34 are proposed search families only. No formal database search has yet been executed.
