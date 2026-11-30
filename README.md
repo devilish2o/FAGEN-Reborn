@@ -107,3 +107,15 @@ The full doctoral thesis is now in the pilot reference catalogue as SEED-0036. I
 - [Full-duplex avatar prior-art audit v0.1](docs/FULL_DUPLEX_AVATAR_PRIOR_ART_v0.1.md)
 
 - [Cross-embodiment functional equivalence audit v0.1](docs/CROSS_EMBODIMENT_FUNCTIONAL_EQUIVALENCE_AUDIT_v0.1.md)
+
+
+## Current research audit (30 November 2026)
+
+The central autonomous-agent architecture is not being treated as novel. The latest competitor audit includes STEER, ROSE, Zhu & Joslin, Omens et al., ProAct, DIM, DiTaiListener and Bevacqua.
+
+- [Direct Competitor Matrix](docs/DIRECT_COMPETITOR_MATRIX_v0.1.md)
+- [Modern Interactive-Agent Prior-Art Audit](docs/MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md)
+- [Systematic Literature Review Protocol](docs/SYSTEMATIC_LITERATURE_REVIEW_PROTOCOL_v0.1.md) — content amended to v0.6; formal database searches remain outstanding.
+- [Pilot Search Log and Seed Studies](docs/PILOT_SEARCH_LOG_AND_SEED_STUDIES_v0.1.md)
+
+Current candidate research direction: robust semantic facial control across heterogeneous rigs, with topology-agnostic capability inference and function-preserving constrained realisation. This is a hypothesis only, not a confirmed gap or novelty claim.
