@@ -267,3 +267,10 @@ New document: docs/CROSS_EMBODIMENT_FUNCTIONAL_EQUIVALENCE_AUDIT_v0.1.md.
 - ROSE's inspected evaluation does not establish autonomous conversational dialogue-state planning or human-validated preservation of specific communicative functions after interruption. This remains only a possible evaluation/problem intersection, not a research gap.
 - Updated `docs/MODERN_INTERACTIVE_AGENT_PRIOR_ART_v0.1.md`. Do not revise the central doctoral proposal until database searches and a full competitor matrix are complete.
 - ROSE is currently an arXiv preprint; no code build, reproduction or independent evaluation was performed.
+
+
+## 2026-11-30 — INFP and EvolvingAvatar clarification
+
+- Added INFP (CVPR 2025): dyadic-audio-driven head generation that dynamically alternates speaking/listening behaviour, with the DyConv dataset.
+- Clarified that EvolvingAvatar's conversation-local test-time adaptation is evaluated on recorded audiovisual conversations; live user-facing interaction and feedback from generated motion remain future work in the paper.
+- Updated the full-duplex and competitor audits, pilot log and reference catalogue.
