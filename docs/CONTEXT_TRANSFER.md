@@ -274,3 +274,13 @@ New document: docs/CROSS_EMBODIMENT_FUNCTIONAL_EQUIVALENCE_AUDIT_v0.1.md.
 - Added INFP (CVPR 2025): dyadic-audio-driven head generation that dynamically alternates speaking/listening behaviour, with the DyConv dataset.
 - Clarified that EvolvingAvatar's conversation-local test-time adaptation is evaluated on recorded audiovisual conversations; live user-facing interaction and feedback from generated motion remain future work in the paper.
 - Updated the full-duplex and competitor audits, pilot log and reference catalogue.
+
+
+## 2026-11-30 — Pilot seed register expansion
+
+- Added SEED-0064 CTEM (CHI 2026), SEED-0065 Cafaro et al. on nonverbal interruption reactions, SEED-0066 Kim et al. on gesture-phase recovery, SEED-0067 Reidsma et al. on continuous virtual-human interaction and SEED-0068 Crook et al. on affect-aware barge-in.
+- CSV register now has 68 seed IDs; deduplicated BibTeX has 67 entries. Formal systematic-review inclusion decisions remain separate and are not implied by seed registration.
+- Pilot search log records targeted discovery queries P-0005 to P-0009. No Scopus, Web of Science, ACM DL or IEEE Xplore systematic database search has yet been completed.
+- Direct prior art now covers facial interruption reactions, phase-aware recovery, continuous adaptation and affect-aware barge-in. Combined with ROSE, this leaves only an unproven question about function-level conversational evaluation across heterogeneous facial embodiments after interruption/replacement.
+- This candidate may be too narrow or already covered in other terminology. Do not force a PhD novelty claim; continue with formal database searching and a problem-first decision.
+- Central doctoral proposal remains unchanged. No code was built or experiments performed.
