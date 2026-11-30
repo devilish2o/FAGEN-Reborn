@@ -905,3 +905,8 @@ A combination of these components is not automatically a PhD contribution. The n
 **Finding:** Takes dual-track dyadic audio and a portrait image; dynamically generates speaking and listening head behaviour without manual role switching. Learns a low-dimensional facial communicative-motion space and maps dyadic audio to motion. Introduces the DyConv dataset; project reports over 40 FPS on Tesla A10.  
 **Implication:** Full-duplex speaker/listener head generation is already established in 2025. The model does not use partner visual behaviour and is not a general heterogeneous-rig adapter or LLM semantic planner.  
 **Outstanding:** Inspect dataset licence, code, training compute and human evaluation details.
+
+
+### SEED-0052 evidence boundary — EvolvingAvatar (30 November 2026)
+
+The full-text mirror and project page clarify an important distinction: EvolvingAvatar's fast-weight updates are performed using recorded audiovisual context from a conversation. The experiments evaluate how generated motion statistics change over conversation intervals, but do not demonstrate a live user-facing feedback loop in which a human reacts to the generated avatar and the model learns from that reaction. The paper identifies live interaction as future work. Do not describe this as a fully validated autonomous social feedback loop.
