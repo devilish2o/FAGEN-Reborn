@@ -1,6 +1,13 @@
+# FAGEN Reborn — Cross-Embodiment Functional Equivalence Audit v0.1
+
+**Date:** 30 November 2026  
+**Status:** Targeted primary-source audit; not a systematic review.
+
+This note isolates the remaining possible thesis direction after the broader autonomous-agent, full-duplex and facial-retargeting audits. It records direct prior art and the limits of the current novelty hypothesis.
 
 
-## 7. Cross-embodiment facial motion and communicative fidelity — additional prior art
+
+## 1. Cross-embodiment facial motion and communicative fidelity — additional prior art
 
 ### 7.1 ROSE (November 2026): shared facial-motion latent across human, digital-human and robot
 
@@ -34,7 +41,7 @@ Three studies investigate how retargeting between differently proportioned avata
 
 **Implication:** the social and functional consequences of retargeting are already empirically studied. The experiments focus on body/hand communication rather than full-duplex facial behaviour, but they make “human evaluation of communicative function after retargeting” a less novel general claim.
 
-## 8. Final narrowed hypothesis — still not a proven gap
+## 2. Final narrowed hypothesis — still not a proven gap
 
 The cross-embodiment hypothesis must now be narrowed further:
 
